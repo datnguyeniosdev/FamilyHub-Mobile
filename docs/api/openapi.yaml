@@ -1,0 +1,3554 @@
+openapi: 3.1.0
+info:
+  title: Family Hug API
+  version: 1.0.0-draft
+  description: 'Canonical contract. Errors carry stable machine-readable codes (docs/api/Error_Catalog.md); clients localize
+    by code. Draft: not yet validated against generated Dart/Swift/Kotlin clients.'
+servers:
+- url: http://127.0.0.1:8787/v1
+components:
+  securitySchemes:
+    bearer:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+  schemas:
+    Error:
+      type: object
+      properties:
+        error:
+          type: object
+          properties:
+            code:
+              type: string
+            message:
+              type: string
+            request_id:
+              type: string
+              format: uuid
+          required:
+          - code
+          - message
+          - request_id
+          additionalProperties: false
+      required:
+      - error
+      additionalProperties: false
+    User:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        display_name:
+          type: string
+        has_family:
+          type: boolean
+        role:
+          enum:
+          - organizer
+          - caregiver
+          - viewer
+          - ''
+      required:
+      - id
+      - display_name
+      - has_family
+      - role
+      additionalProperties: false
+    Tokens:
+      type: object
+      properties:
+        access_token:
+          type: string
+        refresh_token:
+          type: string
+        expires_in:
+          type: integer
+        session_id:
+          type: string
+          format: uuid
+      required:
+      - access_token
+      - refresh_token
+      - expires_in
+      - session_id
+      additionalProperties: false
+    PairedMember:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        display_name:
+          type: string
+        theme:
+          type: string
+        family_id:
+          type: string
+          format: uuid
+        family_name:
+          type: string
+      additionalProperties: false
+    PairResult:
+      type: object
+      properties:
+        access_token:
+          type: string
+        refresh_token:
+          type: string
+        expires_in:
+          type: integer
+        session_id:
+          type: string
+          format: uuid
+        member:
+          $ref: '#/components/schemas/PairedMember'
+      required:
+      - access_token
+      - refresh_token
+      - member
+      additionalProperties: false
+    EmergencyPolicy:
+      type: object
+      properties:
+        interval_seconds:
+          type: integer
+          minimum: 120
+          maximum: 600
+        escalate_to_nearby:
+          type: boolean
+        location_label:
+          oneOf:
+          - type: string
+          - type: 'null'
+        consented_member_ids:
+          type: array
+          items:
+            type: string
+            format: uuid
+          readOnly: true
+      required:
+      - interval_seconds
+      - escalate_to_nearby
+      additionalProperties: false
+    AuthReply:
+      type: object
+      properties:
+        access_token:
+          type: string
+        refresh_token:
+          type: string
+        expires_in:
+          type: integer
+        session_id:
+          type: string
+          format: uuid
+        user:
+          $ref: '#/components/schemas/User'
+      required:
+      - access_token
+      - refresh_token
+      - user
+      additionalProperties: false
+    Family:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        name:
+          type: string
+        role:
+          enum:
+          - organizer
+          - caregiver
+          - viewer
+      required:
+      - id
+      - name
+      - role
+      additionalProperties: false
+    Member:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        phone:
+          oneOf:
+          - type: string
+          - type: 'null'
+        display_name:
+          type: string
+        timezone:
+          type: string
+          description: IANA tz
+        language:
+          type: string
+        theme:
+          enum:
+          - standard
+          - senior
+          - kids
+          description: Presentation only; never grants permissions or implies age.
+      required:
+      - display_name
+      additionalProperties: false
+    Routine:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        family_id:
+          type: string
+          format: uuid
+        member_id:
+          type: string
+          format: uuid
+        type:
+          enum:
+          - daily_checkin
+          - good_morning
+          - good_night
+          - arrived_home
+          - arrived_school
+          - arrived_work
+          - arrived_safely
+          - meal
+          - medication
+          - water
+          - custom
+        title:
+          oneOf:
+          - type: string
+          - type: 'null'
+        local_time:
+          type: string
+          pattern: ^\d\d:\d\d$
+        timezone:
+          type: string
+        repeat_days:
+          type: array
+          items:
+            type: integer
+            minimum: 1
+            maximum: 7
+        start_date:
+          type: string
+          format: date
+        end_date:
+          oneOf:
+          - type: string
+            format: date
+          - type: 'null'
+        grace_minutes:
+          type: integer
+        expire_minutes:
+          type: integer
+        enabled:
+          type: boolean
+        schedule_version:
+          type: integer
+        paused:
+          type: boolean
+        paused_until:
+          oneOf:
+          - type: string
+            format: date-time
+          - type: 'null'
+      required:
+      - member_id
+      - type
+      additionalProperties: false
+    Occurrence:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        routine_id:
+          type: string
+          format: uuid
+        member_id:
+          type: string
+          format: uuid
+        type:
+          type: string
+        title:
+          oneOf:
+          - type: string
+          - type: 'null'
+        scheduled_at:
+          type: string
+          format: date-time
+        due_at:
+          type: string
+          format: date-time
+        expires_at:
+          type: string
+          format: date-time
+        state:
+          enum:
+          - scheduled
+          - pending
+          - confirmed
+          - overdue
+          - late_confirmed
+          - skipped
+          - cancelled
+          - expired
+          description: Effective state at read time. 'overdue' means not confirmed on time; it says nothing about safety.
+        confirmed_at:
+          oneOf:
+          - type: string
+            format: date-time
+          - type: 'null'
+      required:
+      - id
+      - state
+      additionalProperties: false
+    CheckinRequest:
+      type: object
+      properties:
+        occurrence_id:
+          type: string
+          format: uuid
+        client_event_id:
+          type: string
+          format: uuid
+        source:
+          enum:
+          - app
+          - ios_widget
+          - android_widget
+          - notification
+          - watch
+        client_occurred_at:
+          oneOf:
+          - type: string
+            format: date-time
+          - type: 'null'
+      required:
+      - occurrence_id
+      - client_event_id
+      - source
+      additionalProperties: false
+    CheckinResponse:
+      type: object
+      properties:
+        checkin_id:
+          type: string
+          format: uuid
+        occurrence_id:
+          type: string
+          format: uuid
+        state:
+          enum:
+          - confirmed
+          - late_confirmed
+        accepted_at:
+          type: string
+          format: date-time
+        duplicate:
+          type: boolean
+      required:
+      - checkin_id
+      - occurrence_id
+      - state
+      - accepted_at
+      - duplicate
+      additionalProperties: false
+    Checkin:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        occurrence_id:
+          type: string
+          format: uuid
+        member_id:
+          type: string
+          format: uuid
+        type:
+          type: string
+        late:
+          type: boolean
+        source:
+          type: string
+        accepted_at:
+          type: string
+          format: date-time
+      additionalProperties: false
+    EmergencyRequest:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        family_id:
+          type: string
+          format: uuid
+        member_id:
+          type: string
+          format: uuid
+        state:
+          enum:
+          - active
+          - acknowledged
+          - resolved
+          - cancelled
+        created_at:
+          type: string
+          format: date-time
+        acknowledged_at:
+          oneOf:
+          - type: string
+            format: date-time
+          - type: 'null'
+        resolved_at:
+          oneOf:
+          - type: string
+            format: date-time
+          - type: 'null'
+        cancelled_at:
+          oneOf:
+          - type: string
+            format: date-time
+          - type: 'null'
+        duplicate:
+          type: boolean
+        reopened:
+          type: boolean
+        tier:
+          type: integer
+        attempt:
+          type: integer
+        escalated_at:
+          oneOf:
+          - type: string
+            format: date-time
+          - type: 'null'
+        unanswered_at:
+          oneOf:
+          - type: string
+            format: date-time
+          - type: 'null'
+      required:
+      - id
+      - state
+      additionalProperties: false
+    Notification:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        category:
+          enum:
+          - routine_reminder
+          - checkin_overdue
+          - checkin_confirmed
+          - emergency_request
+          - emergency_acknowledged
+        family_id:
+          type: string
+          format: uuid
+        occurrence_id:
+          oneOf:
+          - type: string
+            format: uuid
+          - type: 'null'
+        created_at:
+          type: string
+          format: date-time
+        read_at:
+          oneOf:
+          - type: string
+            format: date-time
+          - type: 'null'
+      additionalProperties: false
+    Entitlements:
+      type: object
+      properties:
+        plan:
+          enum:
+          - free
+          - family_plus
+        status:
+          type: string
+        expires_at:
+          oneOf:
+          - type: string
+            format: date-time
+          - type: 'null'
+        max_families:
+          type: integer
+        history_days:
+          type: integer
+      required:
+      - plan
+      additionalProperties: false
+    PairingInvitation:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        qr_token:
+          type: string
+        manual_code:
+          type: string
+        expires_at:
+          type: string
+          format: date-time
+      additionalProperties: false
+    AdultInvite:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        token:
+          type: string
+        code:
+          type: string
+        role:
+          enum:
+          - caregiver
+          - viewer
+        expires_at:
+          type: string
+          format: date-time
+      additionalProperties: false
+  responses:
+    Error400:
+      description: Validation failed (VALIDATION_FAILED)
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+    Error401:
+      description: Unauthenticated, revoked or expired session (UNAUTHORIZED)
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+    Error403:
+      description: Wrong session kind/scope or role (FORBIDDEN, PLAN_LIMIT_REACHED)
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+    Error404:
+      description: Not found - also returned for resources of other families (NOT_FOUND)
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+    Error429:
+      description: Rate limited (RATE_LIMITED)
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+paths:
+  /health/live:
+    get:
+      tags:
+      - system
+      summary: Liveness
+      operationId: get_health_live
+      security: []
+      x-auth: none
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                additionalProperties: false
+        '400':
+          $ref: '#/components/responses/Error400'
+  /health/ready:
+    get:
+      tags:
+      - system
+      summary: Readiness (database ping)
+      operationId: get_health_ready
+      security: []
+      x-auth: none
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                additionalProperties: false
+        '400':
+          $ref: '#/components/responses/Error400'
+  /version:
+    get:
+      tags:
+      - system
+      summary: Build version
+      operationId: get_version
+      security: []
+      x-auth: none
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  version:
+                    type: string
+                additionalProperties: false
+        '400':
+          $ref: '#/components/responses/Error400'
+  /auth/register:
+    post:
+      tags:
+      - auth
+      summary: Register an adult account
+      operationId: post_auth_register
+      description: Returns IDENTIFIER_TAKEN (409) if registered; rate limited.
+      security: []
+      x-auth: none
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                identifier:
+                  type: string
+                  description: email or 10-digit phone starting with 0
+                email:
+                  type: string
+                  description: alias of identifier
+                password:
+                  type: string
+                  minLength: 8
+                  maxLength: 128
+                display_name:
+                  type: string
+              required:
+              - password
+              - display_name
+              additionalProperties: false
+      responses:
+        '201':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  account_id:
+                    type: string
+                    format: uuid
+                  tokens:
+                    $ref: '#/components/schemas/Tokens'
+                additionalProperties: false
+        '429':
+          $ref: '#/components/responses/Error429'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /auth/login:
+    post:
+      tags:
+      - auth
+      summary: Login
+      operationId: post_auth_login
+      security: []
+      x-auth: none
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                identifier:
+                  type: string
+                email:
+                  type: string
+                password:
+                  type: string
+              required:
+              - password
+              additionalProperties: false
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AuthReply'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '429':
+          $ref: '#/components/responses/Error429'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /auth/refresh:
+    post:
+      tags:
+      - auth
+      summary: Rotate refresh token
+      operationId: post_auth_refresh
+      description: Reuse of a rotated token revokes the session (REFRESH_TOKEN_REUSED).
+      security: []
+      x-auth: none
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                refresh_token:
+                  type: string
+              required:
+              - refresh_token
+              additionalProperties: false
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Tokens'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '429':
+          $ref: '#/components/responses/Error429'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /auth/logout:
+    post:
+      tags:
+      - auth
+      summary: Revoke current session
+      operationId: post_auth_logout
+      security:
+      - bearer: []
+      x-auth: any
+      responses:
+        '204':
+          description: OK
+        '401':
+          $ref: '#/components/responses/Error401'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /auth/password/forgot:
+    post:
+      tags:
+      - auth
+      summary: 'Password reset request (NOT_CONFIGURED: no email provider yet)'
+      operationId: post_auth_password_forgot
+      security: []
+      x-auth: none
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                email:
+                  type: string
+              additionalProperties: false
+      responses:
+        '204':
+          description: OK
+        '429':
+          $ref: '#/components/responses/Error429'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /auth/password/reset:
+    post:
+      tags:
+      - auth
+      summary: Password reset (NOT_CONFIGURED)
+      operationId: post_auth_password_reset
+      security: []
+      x-auth: none
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                token:
+                  type: string
+                password:
+                  type: string
+              additionalProperties: false
+      responses:
+        '204':
+          description: OK
+        '429':
+          $ref: '#/components/responses/Error429'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /auth/sessions:
+    get:
+      tags:
+      - auth
+      summary: List my active sessions
+      operationId: get_auth_sessions
+      security:
+      - bearer: []
+      x-auth: adult
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  sessions:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        id:
+                          type: string
+                          format: uuid
+                        created_at:
+                          type: string
+                          format: date-time
+                        expires_at:
+                          type: string
+                          format: date-time
+                      additionalProperties: false
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /auth/sessions/{sid}:
+    delete:
+      tags:
+      - auth
+      summary: Revoke one of my sessions
+      operationId: delete_auth_sessions_sid
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: sid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '204':
+          description: OK
+        '401':
+          $ref: '#/components/responses/Error401'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /me:
+    get:
+      tags:
+      - account
+      summary: My profile
+      operationId: get_me
+      security:
+      - bearer: []
+      x-auth: adult
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  id:
+                    type: string
+                    format: uuid
+                  email:
+                    oneOf:
+                    - type: string
+                    - type: 'null'
+                  display_name:
+                    type: string
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '400':
+          $ref: '#/components/responses/Error400'
+    patch:
+      tags:
+      - account
+      summary: Update display name
+      operationId: patch_me
+      security:
+      - bearer: []
+      x-auth: adult
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                display_name:
+                  type: string
+              required:
+              - display_name
+              additionalProperties: false
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  id:
+                    type: string
+                    format: uuid
+                  display_name:
+                    type: string
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '400':
+          $ref: '#/components/responses/Error400'
+    delete:
+      tags:
+      - account
+      summary: Delete my account (password re-auth)
+      operationId: delete_me
+      description: Anonymizes the account, revokes access, archives families where I am the only organizer; hard deletion
+        after the retention grace period.
+      security:
+      - bearer: []
+      x-auth: adult
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                password:
+                  type: string
+              required:
+              - password
+              additionalProperties: false
+      responses:
+        '204':
+          description: OK
+        '401':
+          $ref: '#/components/responses/Error401'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /me/data-export:
+    post:
+      tags:
+      - account
+      summary: Export my data (JSON)
+      operationId: post_me_data_export
+      security:
+      - bearer: []
+      x-auth: adult
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+        '401':
+          $ref: '#/components/responses/Error401'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /families:
+    post:
+      tags:
+      - family
+      summary: Create family
+      operationId: post_families
+      description: 403 PLAN_LIMIT_REACHED on the free plan after the first family.
+      security:
+      - bearer: []
+      x-auth: adult
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+              required:
+              - name
+              additionalProperties: false
+      responses:
+        '201':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Family'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '400':
+          $ref: '#/components/responses/Error400'
+    get:
+      tags:
+      - family
+      summary: List my families
+      operationId: get_families
+      security:
+      - bearer: []
+      x-auth: adult
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  families:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Family'
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /families/{fid}:
+    get:
+      tags:
+      - family
+      summary: Get family
+      operationId: get_families_fid
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Family'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+    patch:
+      tags:
+      - family
+      summary: Rename family
+      operationId: patch_families_fid
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+              required:
+              - name
+              additionalProperties: false
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Family'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+    delete:
+      tags:
+      - family
+      summary: Archive family (hard delete after grace)
+      operationId: delete_families_fid
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '204':
+          description: OK
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /families/{fid}/overview:
+    get:
+      tags:
+      - family
+      summary: Caregiver overview
+      operationId: get_families_fid_overview
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  members:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        member_id:
+                          type: string
+                          format: uuid
+                        display_name:
+                          type: string
+                        last_checkin_at:
+                          oneOf:
+                          - type: string
+                            format: date-time
+                          - type: 'null'
+                        overdue:
+                          type: array
+                          items:
+                            $ref: '#/components/schemas/Occurrence'
+                        next:
+                          oneOf:
+                          - $ref: '#/components/schemas/Occurrence'
+                          - type: 'null'
+                      additionalProperties: false
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /families/{fid}/activity:
+    get:
+      tags:
+      - family
+      summary: Check-in activity feed (cursor)
+      operationId: get_families_fid_activity
+      description: 'History window depends on plan (free: 30 days).'
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      - name: before
+        in: query
+        required: false
+        schema:
+          type: string
+      - name: limit
+        in: query
+        required: false
+        schema:
+          type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  checkins:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Checkin'
+                  next_before:
+                    type: string
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /families/{fid}/events:
+    get:
+      tags:
+      - family
+      summary: Family event feed (check-ins, overdue, assistance requests + acknowledgements, joins); cursor
+      operationId: get_families_fid_events
+      description: Ids are opaque and stable. History window depends on plan.
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      - name: before
+        in: query
+        required: false
+        schema:
+          type: string
+      - name: limit
+        in: query
+        required: false
+        schema:
+          type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  events:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        id:
+                          type: string
+                        kind:
+                          enum:
+                          - confirmed
+                          - overdue
+                          - sosSent
+                          - sosAcknowledged
+                          - joined
+                        member_id:
+                          type: string
+                          format: uuid
+                        at:
+                          type: string
+                          format: date-time
+                        read:
+                          type: boolean
+                        ref_id:
+                          oneOf:
+                          - type: string
+                          - type: 'null'
+                        note:
+                          oneOf:
+                          - type: string
+                          - type: 'null'
+                        acks:
+                          type: array
+                          items:
+                            type: object
+                            properties:
+                              account_id:
+                                type: string
+                                format: uuid
+                              at:
+                                type: string
+                                format: date-time
+                            additionalProperties: false
+                      additionalProperties: false
+                  next_before:
+                    type: string
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /families/{fid}/events/read:
+    post:
+      tags:
+      - family
+      summary: Mark events read (per caller)
+      operationId: post_families_fid_events_read
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                ids:
+                  type: array
+                  items:
+                    type: string
+              required:
+              - ids
+              additionalProperties: false
+      responses:
+        '204':
+          description: OK
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /families/{fid}/invitations:
+    post:
+      tags:
+      - family
+      summary: Invite an adult (caregiver/viewer)
+      operationId: post_families_fid_invitations
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                role:
+                  enum:
+                  - caregiver
+                  - viewer
+              required:
+              - role
+              additionalProperties: false
+      responses:
+        '201':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AdultInvite'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /invitations/preview:
+    post:
+      tags:
+      - family
+      summary: Show family/admin/role of an unused adult invitation, without consuming it
+      operationId: post_invitations_preview
+      security:
+      - bearer: []
+      x-auth: adult
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                token:
+                  type: string
+                code:
+                  type: string
+              additionalProperties: false
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  family_name:
+                    type: string
+                  member_count:
+                    type: integer
+                  admin_name:
+                    type: string
+                  role:
+                    type: string
+                  expires_at:
+                    type: string
+                    format: date-time
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '429':
+          $ref: '#/components/responses/Error429'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /invitations/{iid}:
+    delete:
+      tags:
+      - family
+      summary: Revoke an unused adult invitation
+      operationId: delete_invitations_iid
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: iid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '204':
+          description: OK
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /invitations/redeem:
+    post:
+      tags:
+      - family
+      summary: Redeem an adult invitation (token or 8-char code)
+      operationId: post_invitations_redeem
+      security:
+      - bearer: []
+      x-auth: adult
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                token:
+                  type: string
+                code:
+                  type: string
+              additionalProperties: false
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Family'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '429':
+          $ref: '#/components/responses/Error429'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /families/{fid}/leave:
+    post:
+      tags:
+      - family
+      summary: Leave family
+      operationId: post_families_fid_leave
+      description: LAST_ORGANIZER (409) unless ownership was transferred.
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '204':
+          description: OK
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /families/{fid}/transfer:
+    post:
+      tags:
+      - family
+      summary: Transfer organizer role
+      operationId: post_families_fid_transfer
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                account_id:
+                  type: string
+                  format: uuid
+              required:
+              - account_id
+              additionalProperties: false
+      responses:
+        '204':
+          description: OK
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /families/{fid}/members:
+    post:
+      tags:
+      - member
+      summary: Create managed member profile
+      operationId: post_families_fid_members
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Member'
+      responses:
+        '201':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Member'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+    get:
+      tags:
+      - member
+      summary: List members
+      operationId: get_families_fid_members
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  members:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Member'
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /families/{fid}/members/{mid}:
+    get:
+      tags:
+      - member
+      summary: Get member
+      operationId: get_families_fid_members_mid
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      - name: mid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Member'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+    patch:
+      tags:
+      - member
+      summary: Update member
+      operationId: patch_families_fid_members_mid
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      - name: mid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                display_name:
+                  type: string
+                timezone:
+                  type: string
+                language:
+                  type: string
+                theme:
+                  type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Member'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+    delete:
+      tags:
+      - member
+      summary: Remove member (access revoked now, data deleted after grace)
+      operationId: delete_families_fid_members_mid
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      - name: mid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '204':
+          description: OK
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /families/{fid}/members/{mid}/remind:
+    post:
+      tags:
+      - member
+      summary: Remind a member now (push; idempotent per 5-minute window)
+      operationId: post_families_fid_members_mid_remind
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      - name: mid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  sent_at:
+                    type: string
+                    format: date-time
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /families/{fid}/members/{mid}/pairing:
+    post:
+      tags:
+      - pairing
+      summary: Create pairing invitation (QR token + manual code)
+      operationId: post_families_fid_members_mid_pairing
+      description: Secrets are returned once; only digests are stored. 15-minute single-use.
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      - name: mid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                replace_devices:
+                  type: boolean
+      responses:
+        '201':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PairingInvitation'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /pairing/redeem:
+    post:
+      tags:
+      - pairing
+      summary: Redeem invitation, obtain a device-bound member session
+      operationId: post_pairing_redeem
+      description: Exactly one of token/code. notice_version records the privacy notice the member/guardian accepted. Failure
+        is always PAIRING_INVALID (422).
+      security: []
+      x-auth: none
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                token:
+                  type: string
+                code:
+                  type: string
+                platform:
+                  type: string
+                notice_version:
+                  type: string
+              required:
+              - notice_version
+              additionalProperties: false
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PairResult'
+        '429':
+          $ref: '#/components/responses/Error429'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /pairing/preview:
+    post:
+      tags:
+      - pairing
+      summary: Show who an unused invitation is for, without consuming it
+      operationId: post_pairing_preview
+      description: Same secret and rate limit as redeem; failure is PAIRING_INVALID (422).
+      security: []
+      x-auth: none
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                token:
+                  type: string
+                code:
+                  type: string
+              additionalProperties: false
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  member:
+                    $ref: '#/components/schemas/PairedMember'
+                  expires_at:
+                    type: string
+                    format: date-time
+                additionalProperties: false
+        '429':
+          $ref: '#/components/responses/Error429'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /families/{fid}/adults:
+    get:
+      tags:
+      - family
+      summary: Adult accounts of the family with roles
+      operationId: get_families_fid_adults
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  adults:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        account_id:
+                          type: string
+                          format: uuid
+                        display_name:
+                          type: string
+                        role:
+                          type: string
+                      additionalProperties: false
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /pairing/{pid}:
+    delete:
+      tags:
+      - pairing
+      summary: Revoke unredeemed invitation
+      operationId: delete_pairing_pid
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: pid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '204':
+          description: OK
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /families/{fid}/devices:
+    get:
+      tags:
+      - device
+      summary: List active paired devices
+      operationId: get_families_fid_devices
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  devices:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        id:
+                          type: string
+                          format: uuid
+                        member_id:
+                          type: string
+                          format: uuid
+                        platform:
+                          type: string
+                      additionalProperties: false
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /devices/{did}:
+    delete:
+      tags:
+      - device
+      summary: Revoke device (kills its sessions)
+      operationId: delete_devices_did
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: did
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '204':
+          description: OK
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /devices/push-token:
+    post:
+      tags:
+      - device
+      summary: Register push token (adult or member device)
+      operationId: post_devices_push_token
+      security:
+      - bearer: []
+      x-auth: any
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                token:
+                  type: string
+                platform:
+                  enum:
+                  - ios
+                  - android
+              required:
+              - token
+              - platform
+              additionalProperties: false
+      responses:
+        '204':
+          description: OK
+        '401':
+          $ref: '#/components/responses/Error401'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /routine-templates:
+    get:
+      tags:
+      - routine
+      summary: Canonical routine types with defaults
+      operationId: get_routine_templates
+      security:
+      - bearer: []
+      x-auth: adult
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  templates:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        type:
+                          type: string
+                        default_time:
+                          type: string
+                        default_grace_minutes:
+                          type: integer
+                      additionalProperties: false
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /families/{fid}/routines:
+    post:
+      tags:
+      - routine
+      summary: Create routine
+      operationId: post_families_fid_routines
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Routine'
+      responses:
+        '201':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Routine'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+    get:
+      tags:
+      - routine
+      summary: List routines
+      operationId: get_families_fid_routines
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  routines:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Routine'
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /routines/{rid}:
+    get:
+      tags:
+      - routine
+      summary: Get routine
+      operationId: get_routines_rid
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: rid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Routine'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+    patch:
+      tags:
+      - routine
+      summary: Update routine (schedule change bumps schedule_version)
+      operationId: patch_routines_rid
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: rid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Routine'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+    delete:
+      tags:
+      - routine
+      summary: Delete routine
+      operationId: delete_routines_rid
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: rid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '204':
+          description: OK
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /routines/{rid}/pause:
+    post:
+      tags:
+      - routine
+      summary: Pause (optional until)
+      operationId: post_routines_rid_pause
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: rid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                until:
+                  type: string
+                  format: date-time
+      responses:
+        '204':
+          description: OK
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /routines/{rid}/resume:
+    post:
+      tags:
+      - routine
+      summary: Resume
+      operationId: post_routines_rid_resume
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: rid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '204':
+          description: OK
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /routines/{rid}/occurrences:
+    get:
+      tags:
+      - routine
+      summary: Occurrences (cursor)
+      operationId: get_routines_rid_occurrences
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: rid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      - name: before
+        in: query
+        required: false
+        schema:
+          type: string
+      - name: limit
+        in: query
+        required: false
+        schema:
+          type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  occurrences:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Occurrence'
+                  next_before:
+                    type: string
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /member/occurrences:
+    get:
+      tags:
+      - member-experience
+      summary: My occurrences (-24h..+24h)
+      operationId: get_member_occurrences
+      security:
+      - bearer: []
+      x-auth: member
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  occurrences:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Occurrence'
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /member/occurrences/next:
+    get:
+      tags:
+      - member-experience
+      summary: Next actionable occurrence
+      operationId: get_member_occurrences_next
+      security:
+      - bearer: []
+      x-auth: member
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  occurrence:
+                    oneOf:
+                    - $ref: '#/components/schemas/Occurrence'
+                    - type: 'null'
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /member/checkins:
+    post:
+      tags:
+      - member-experience
+      summary: One-tap check-in (app, widget, notification action)
+      operationId: post_member_checkins
+      description: 'Identity comes from the session. Success only after commit. Replays with the same Idempotency-Key return
+        the stored result; a different key for an already-confirmed occurrence returns the original with duplicate=true. Errors:
+        OCCURRENCE_NOT_DUE, OCCURRENCE_EXPIRED, OCCURRENCE_CLOSED, IDEMPOTENCY_KEY_REUSED.'
+      security:
+      - bearer: []
+      x-auth: member-or-widget
+      parameters:
+      - name: Idempotency-Key
+        in: header
+        required: true
+        schema:
+          type: string
+          format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CheckinRequest'
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckinResponse'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+    get:
+      tags:
+      - member-experience
+      summary: My check-in history (cursor)
+      operationId: get_member_checkins
+      security:
+      - bearer: []
+      x-auth: member
+      parameters:
+      - name: before
+        in: query
+        required: false
+        schema:
+          type: string
+      - name: limit
+        in: query
+        required: false
+        schema:
+          type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  checkins:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Checkin'
+                  next_before:
+                    type: string
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /member/occurrences/{oid}:
+    get:
+      tags:
+      - member-experience
+      summary: One of my occurrences (deep link / notification tap) with recipient names
+      operationId: get_member_occurrences_oid
+      security:
+      - bearer: []
+      x-auth: member
+      parameters:
+      - name: oid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                allOf:
+                - $ref: '#/components/schemas/Occurrence'
+                - type: object
+                  properties:
+                    recipients:
+                      type: array
+                      items:
+                        type: string
+                  additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /widgets/credential:
+    post:
+      tags:
+      - widget
+      summary: Issue narrow widget credential (checkin.create + widget.read only)
+      operationId: post_widgets_credential
+      description: Separate session on the same device; revoked with the device.
+      security:
+      - bearer: []
+      x-auth: member
+      responses:
+        '201':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Tokens'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /widgets/member/next-action:
+    get:
+      tags:
+      - widget
+      summary: Compact next action (ETag / If-None-Match -> 304)
+      operationId: get_widgets_member_next_action
+      security:
+      - bearer: []
+      x-auth: member-or-widget
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  occurrence:
+                    oneOf:
+                    - type: object
+                      properties:
+                        id:
+                          type: string
+                          format: uuid
+                        type:
+                          type: string
+                        state:
+                          type: string
+                        scheduled_at:
+                          type: string
+                          format: date-time
+                        due_at:
+                          type: string
+                          format: date-time
+                      additionalProperties: false
+                    - type: 'null'
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /widgets/member/overview:
+    get:
+      tags:
+      - widget
+      summary: Compact member overview (ETag)
+      operationId: get_widgets_member_overview
+      security:
+      - bearer: []
+      x-auth: member-or-widget
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  next:
+                    oneOf:
+                    - type: object
+                    - type: 'null'
+                  last_checkin_at:
+                    oneOf:
+                    - type: string
+                      format: date-time
+                    - type: 'null'
+                  open_count:
+                    type: integer
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /widgets/caregiver/overview:
+    get:
+      tags:
+      - widget
+      summary: Compact caregiver overview (ETag)
+      operationId: get_widgets_caregiver_overview
+      security:
+      - bearer: []
+      x-auth: adult
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+        '401':
+          $ref: '#/components/responses/Error401'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /notifications:
+    get:
+      tags:
+      - notification
+      summary: My notifications (cursor)
+      operationId: get_notifications
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: before
+        in: query
+        required: false
+        schema:
+          type: string
+      - name: limit
+        in: query
+        required: false
+        schema:
+          type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  notifications:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Notification'
+                  next_before:
+                    type: string
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /notifications/{nid}/read:
+    post:
+      tags:
+      - notification
+      summary: Mark read
+      operationId: post_notifications_nid_read
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: nid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '204':
+          description: OK
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /notifications/read-all:
+    post:
+      tags:
+      - notification
+      summary: Mark all read
+      operationId: post_notifications_read_all
+      security:
+      - bearer: []
+      x-auth: adult
+      responses:
+        '204':
+          description: OK
+        '401':
+          $ref: '#/components/responses/Error401'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /notification-preferences:
+    get:
+      tags:
+      - notification
+      summary: Get preferences
+      operationId: get_notification_preferences
+      security:
+      - bearer: []
+      x-auth: adult
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success_notifications:
+                    type: boolean
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '400':
+          $ref: '#/components/responses/Error400'
+    patch:
+      tags:
+      - notification
+      summary: Update preferences
+      operationId: patch_notification_preferences
+      security:
+      - bearer: []
+      x-auth: adult
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                success_notifications:
+                  type: boolean
+              required:
+              - success_notifications
+              additionalProperties: false
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success_notifications:
+                    type: boolean
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /emergency/requests:
+    post:
+      tags:
+      - emergency
+      summary: Create family assistance request (member)
+      operationId: post_emergency_requests
+      description: Idempotent per client_event_id and collapses onto the member's single open request. This is NOT an emergency-services
+        dispatch.
+      security:
+      - bearer: []
+      x-auth: member
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                client_event_id:
+                  type: string
+                  format: uuid
+              required:
+              - client_event_id
+              additionalProperties: false
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/EmergencyRequest'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '429':
+          $ref: '#/components/responses/Error429'
+        '400':
+          $ref: '#/components/responses/Error400'
+    get:
+      tags:
+      - emergency
+      summary: 'List requests (adult: all my families; member: own)'
+      operationId: get_emergency_requests
+      security:
+      - bearer: []
+      x-auth: any
+      parameters:
+      - name: open
+        in: query
+        required: false
+        schema:
+          type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  requests:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/EmergencyRequest'
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /emergency/requests/{rid}:
+    get:
+      tags:
+      - emergency
+      summary: Get request
+      operationId: get_emergency_requests_rid
+      security:
+      - bearer: []
+      x-auth: any
+      parameters:
+      - name: rid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/EmergencyRequest'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /emergency/requests/{rid}/acknowledge:
+    post:
+      tags:
+      - emergency
+      summary: Acknowledge (organizer/caregiver)
+      operationId: post_emergency_requests_rid_acknowledge
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: rid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/EmergencyRequest'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /emergency/requests/{rid}/helper-info:
+    get:
+      tags:
+      - emergency
+      summary: 'For an accepted nearby helper: who needs help and the location label (tier 2 only)'
+      operationId: get_emergency_requests_rid_helper_info
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: rid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  request_id:
+                    type: string
+                    format: uuid
+                  member_name:
+                    type: string
+                  location_label:
+                    oneOf:
+                    - type: string
+                    - type: 'null'
+                  state:
+                    type: string
+                  created_at:
+                    type: string
+                    format: date-time
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /families/{fid}/emergency-policy:
+    get:
+      tags:
+      - emergency
+      summary: Escalation policy
+      operationId: get_families_fid_emergency_policy
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/EmergencyPolicy'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+    put:
+      tags:
+      - emergency
+      summary: Set escalation policy (interval 120-600 s; nearby escalation off by default)
+      operationId: put_families_fid_emergency_policy
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/EmergencyPolicy'
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/EmergencyPolicy'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /families/{fid}/members/{mid}/sos-consent:
+    post:
+      tags:
+      - emergency
+      summary: Record consent for nearby-helper escalation (member or guardian)
+      operationId: post_families_fid_members_mid_sos_consent
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      - name: mid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                notice_version:
+                  type: string
+              required:
+              - notice_version
+              additionalProperties: false
+      responses:
+        '204':
+          description: OK
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+    delete:
+      tags:
+      - emergency
+      summary: Withdraw that consent (stops tier 2 at once)
+      operationId: delete_families_fid_members_mid_sos_consent
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      - name: mid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '204':
+          description: OK
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /families/{fid}/emergency-contacts:
+    post:
+      tags:
+      - emergency
+      summary: Designate a nearby helper (they must accept with the code)
+      operationId: post_families_fid_emergency_contacts
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                display_name:
+                  type: string
+                priority:
+                  type: integer
+              required:
+              - display_name
+              additionalProperties: false
+      responses:
+        '201':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  id:
+                    type: string
+                    format: uuid
+                  display_name:
+                    type: string
+                  status:
+                    type: string
+                  priority:
+                    type: integer
+                  accepted_at:
+                    oneOf:
+                    - type: string
+                      format: date-time
+                    - type: 'null'
+                  code:
+                    type: string
+                  expires_at:
+                    type: string
+                    format: date-time
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+    get:
+      tags:
+      - emergency
+      summary: List nearby helpers
+      operationId: get_families_fid_emergency_contacts
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: fid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  contacts:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        id:
+                          type: string
+                          format: uuid
+                        display_name:
+                          type: string
+                        status:
+                          type: string
+                        priority:
+                          type: integer
+                        accepted_at:
+                          oneOf:
+                          - type: string
+                            format: date-time
+                          - type: 'null'
+                      additionalProperties: false
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /emergency-contacts/{cid}:
+    delete:
+      tags:
+      - emergency
+      summary: Revoke a helper (organizer, or the helper leaving)
+      operationId: delete_emergency_contacts_cid
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: cid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '204':
+          description: OK
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /emergency-contacts/redeem:
+    post:
+      tags:
+      - emergency
+      summary: Accept the nearby-helper role with the code
+      operationId: post_emergency_contacts_redeem
+      security:
+      - bearer: []
+      x-auth: adult
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                code:
+                  type: string
+                notice_version:
+                  type: string
+              required:
+              - code
+              - notice_version
+              additionalProperties: false
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  family_id:
+                    type: string
+                    format: uuid
+                additionalProperties: false
+        '401':
+          $ref: '#/components/responses/Error401'
+        '429':
+          $ref: '#/components/responses/Error429'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /emergency/requests/{rid}/resolve:
+    post:
+      tags:
+      - emergency
+      summary: Resolve (organizer/caregiver)
+      operationId: post_emergency_requests_rid_resolve
+      security:
+      - bearer: []
+      x-auth: adult
+      parameters:
+      - name: rid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/EmergencyRequest'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /emergency/requests/{rid}/cancel:
+    post:
+      tags:
+      - emergency
+      summary: Cancel (requesting member or organizer/caregiver)
+      operationId: post_emergency_requests_rid_cancel
+      security:
+      - bearer: []
+      x-auth: any
+      parameters:
+      - name: rid
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/EmergencyRequest'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '403':
+          $ref: '#/components/responses/Error403'
+        '404':
+          $ref: '#/components/responses/Error404'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /subscriptions/entitlements:
+    get:
+      tags:
+      - subscription
+      summary: Effective entitlements (server-derived)
+      operationId: get_subscriptions_entitlements
+      security:
+      - bearer: []
+      x-auth: adult
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Entitlements'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /subscriptions/verify:
+    post:
+      tags:
+      - subscription
+      summary: Verify store purchase (NOT_CONFIGURED until store credentials/catalog exist)
+      operationId: post_subscriptions_verify
+      security:
+      - bearer: []
+      x-auth: adult
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '204':
+          description: OK
+        '401':
+          $ref: '#/components/responses/Error401'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /webhooks/apple:
+    post:
+      tags:
+      - subscription
+      summary: Apple server notification (verified before processing)
+      operationId: post_webhooks_apple
+      security: []
+      x-auth: none
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '204':
+          description: OK
+        '401':
+          $ref: '#/components/responses/Error401'
+        '400':
+          $ref: '#/components/responses/Error400'
+  /webhooks/google:
+    post:
+      tags:
+      - subscription
+      summary: Google RTDN (verified before processing)
+      operationId: post_webhooks_google
+      security: []
+      x-auth: none
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '204':
+          description: OK
+        '401':
+          $ref: '#/components/responses/Error401'
+        '400':
+          $ref: '#/components/responses/Error400'

@@ -1,0 +1,19 @@
+/* Push notification texts. The server sends only these keys (notif_<category>_title / _body): no names, no addresses. */
+"notif_emergency_request_title" = "Someone needs help";
+"notif_emergency_request_body" = "A family member sent a request for help. Open to see it and confirm you received it.";
+"notif_emergency_nearby_title" = "Someone near you needs help";
+"notif_emergency_nearby_body" = "A family asked you to be a nearby helper. Open to see who needs help and confirm.";
+"notif_emergency_cancelled_title" = "Request for help cancelled";
+"notif_emergency_cancelled_body" = "Help is no longer needed. There is nothing more for you to do.";
+"notif_emergency_acknowledged_title" = "Someone received it";
+"notif_emergency_acknowledged_body" = "A family member received your request.";
+"notif_emergency_unanswered_title" = "Nobody has responded yet";
+"notif_emergency_unanswered_body" = "Call a family member directly or call your local emergency number.";
+"notif_checkin_overdue_title" = "No check-in received";
+"notif_checkin_overdue_body" = "A family member has not checked in on time. Open to see.";
+"notif_routine_reminder_title" = "Time to check in";
+"notif_routine_reminder_body" = "Tap to confirm.";
+"notif_caregiver_nudge_title" = "A family member is reminding you";
+"notif_caregiver_nudge_body" = "Open to check in.";
+"notif_checkin_confirmed_title" = "Checked in";
+"notif_checkin_confirmed_body" = "A family member checked in.";

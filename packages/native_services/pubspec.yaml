@@ -1,0 +1,20 @@
+name: native_services
+description: Ports (interfaces) and adapters for notifications, home-screen widgets and Bluetooth.
+publish_to: none
+resolution: workspace
+environment:
+  sdk: ^3.10.0
+  flutter: ">=3.38.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  core:
+  watch_bridge:
+  flutter_local_notifications: ^19.0.0
+  home_widget: ^0.7.0
+  flutter_blue_plus: ^1.35.0
+  shared_preferences: ^2.3.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0

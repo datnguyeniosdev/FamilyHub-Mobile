@@ -1,0 +1,763 @@
+{
+ "version": 1,
+ "styleVersion": "modern-care-soft-v1",
+ "source": "implemented 2026-12-05 (Lucide ISC glyphs added, stroke 1.75); status: done / decision / todo (no glyph yet)",
+ "icons": [
+  {
+   "id": "nav.home",
+   "category": "navigation",
+   "current": "home",
+   "proposedGlyph": "house",
+   "status": "done",
+   "note": "",
+   "appIcon": "home"
+  },
+  {
+   "id": "nav.routines",
+   "category": "navigation",
+   "current": "calendar",
+   "proposedGlyph": "calendar-days",
+   "status": "done",
+   "note": "",
+   "appIcon": "calendar"
+  },
+  {
+   "id": "nav.family",
+   "category": "navigation",
+   "current": "users",
+   "proposedGlyph": "users-round",
+   "status": "done",
+   "note": "",
+   "appIcon": "users"
+  },
+  {
+   "id": "nav.settings",
+   "category": "navigation",
+   "current": "user",
+   "proposedGlyph": "user-round",
+   "status": "done",
+   "note": "Decided 2026-12-05: keep the person icon",
+   "appIcon": "user"
+  },
+  {
+   "id": "nav.notifications",
+   "category": "navigation",
+   "current": "bell",
+   "proposedGlyph": "bell",
+   "status": "done",
+   "note": "",
+   "appIcon": "bell"
+  },
+  {
+   "id": "nav.history",
+   "category": "navigation",
+   "current": "clock",
+   "proposedGlyph": "history",
+   "status": "done",
+   "note": "Clock is also used for \"pending\"",
+   "appIcon": "clock"
+  },
+  {
+   "id": "nav.back",
+   "category": "navigation",
+   "current": null,
+   "proposedGlyph": "chevron-left",
+   "status": "done",
+   "note": "App bar uses the platform back arrow; AppIcon.chevronLeft exists but is unused",
+   "appIcon": "chevronLeft"
+  },
+  {
+   "id": "nav.forward",
+   "category": "navigation",
+   "current": "chevronRight",
+   "proposedGlyph": "chevron-right",
+   "status": "done",
+   "note": "",
+   "appIcon": "chevronRight"
+  },
+  {
+   "id": "nav.close",
+   "category": "navigation",
+   "current": "x",
+   "proposedGlyph": "x",
+   "status": "done",
+   "note": "Debug panel uses Material Icons.close",
+   "appIcon": "x"
+  },
+  {
+   "id": "action.add",
+   "category": "action",
+   "current": "plus",
+   "proposedGlyph": "plus",
+   "status": "done",
+   "note": "",
+   "appIcon": "plus"
+  },
+  {
+   "id": "action.edit",
+   "category": "action",
+   "current": "edit",
+   "proposedGlyph": "pencil",
+   "status": "done",
+   "note": "",
+   "appIcon": "edit"
+  },
+  {
+   "id": "action.delete",
+   "category": "action",
+   "current": "trash",
+   "proposedGlyph": "trash-2",
+   "status": "done",
+   "note": "",
+   "appIcon": "trash"
+  },
+  {
+   "id": "action.more",
+   "category": "action",
+   "current": null,
+   "proposedGlyph": "ellipsis",
+   "status": "done",
+   "note": "Material Icons.more_horiz used in 2 places; AppIcon.more unused",
+   "appIcon": "more"
+  },
+  {
+   "id": "action.search",
+   "category": "action",
+   "current": null,
+   "proposedGlyph": "search",
+   "status": "todo",
+   "note": "missing",
+   "appIcon": null
+  },
+  {
+   "id": "action.filter",
+   "category": "action",
+   "current": "sliders",
+   "proposedGlyph": "sliders-horizontal",
+   "status": "done",
+   "note": "AppIcon.filter exists but unused; sliders used instead",
+   "appIcon": "filter"
+  },
+  {
+   "id": "action.share",
+   "category": "action",
+   "current": "share",
+   "proposedGlyph": "share-2",
+   "status": "done",
+   "note": "",
+   "appIcon": "share"
+  },
+  {
+   "id": "action.copy",
+   "category": "action",
+   "current": "copy",
+   "proposedGlyph": "copy",
+   "status": "done",
+   "note": "",
+   "appIcon": "copy"
+  },
+  {
+   "id": "action.refresh",
+   "category": "action",
+   "current": null,
+   "proposedGlyph": "refresh-cw",
+   "status": "todo",
+   "note": "missing",
+   "appIcon": null
+  },
+  {
+   "id": "action.retry",
+   "category": "action",
+   "current": "repeat",
+   "proposedGlyph": "rotate-cw",
+   "status": "done",
+   "note": "",
+   "appIcon": "repeat"
+  },
+  {
+   "id": "action.save",
+   "category": "action",
+   "current": "check",
+   "proposedGlyph": "check",
+   "status": "done",
+   "note": "",
+   "appIcon": "check"
+  },
+  {
+   "id": "action.cancel",
+   "category": "action",
+   "current": "x",
+   "proposedGlyph": "x",
+   "status": "done",
+   "note": "",
+   "appIcon": "x"
+  },
+  {
+   "id": "action.pause",
+   "category": "action",
+   "current": null,
+   "proposedGlyph": "pause",
+   "status": "done",
+   "note": "AppIcon.pause exists but unused",
+   "appIcon": "pause"
+  },
+  {
+   "id": "action.resume",
+   "category": "action",
+   "current": null,
+   "proposedGlyph": "play",
+   "status": "todo",
+   "note": "missing",
+   "appIcon": null
+  },
+  {
+   "id": "action.expand",
+   "category": "action",
+   "current": null,
+   "proposedGlyph": "chevron-down",
+   "status": "done",
+   "note": "AppIcon.chevronDown exists but unused",
+   "appIcon": "chevronDown"
+  },
+  {
+   "id": "action.collapse",
+   "category": "action",
+   "current": null,
+   "proposedGlyph": "chevron-up",
+   "status": "todo",
+   "note": "missing",
+   "appIcon": null
+  },
+  {
+   "id": "action.external",
+   "category": "action",
+   "current": null,
+   "proposedGlyph": "external-link",
+   "status": "todo",
+   "note": "missing",
+   "appIcon": null
+  },
+  {
+   "id": "identity.account",
+   "category": "identity",
+   "current": "user",
+   "proposedGlyph": "user-round",
+   "status": "done",
+   "note": "",
+   "appIcon": "user"
+  },
+  {
+   "id": "identity.organizer",
+   "category": "identity",
+   "current": null,
+   "proposedGlyph": "user-round-cog",
+   "status": "done",
+   "note": "missing",
+   "appIcon": "userRoundCog"
+  },
+  {
+   "id": "identity.caregiver",
+   "category": "identity",
+   "current": null,
+   "proposedGlyph": "hand-heart",
+   "status": "done",
+   "note": "missing",
+   "appIcon": "handHeart"
+  },
+  {
+   "id": "identity.member",
+   "category": "identity",
+   "current": "user",
+   "proposedGlyph": "user-round",
+   "status": "done",
+   "note": "",
+   "appIcon": "user"
+  },
+  {
+   "id": "identity.invite",
+   "category": "identity",
+   "current": null,
+   "proposedGlyph": "user-round-plus",
+   "status": "done",
+   "note": "missing",
+   "appIcon": "userRoundPlus"
+  },
+  {
+   "id": "identity.group",
+   "category": "identity",
+   "current": "users",
+   "proposedGlyph": "users-round",
+   "status": "done",
+   "note": "",
+   "appIcon": "users"
+  },
+  {
+   "id": "identity.device",
+   "category": "identity",
+   "current": null,
+   "proposedGlyph": "smartphone",
+   "status": "done",
+   "note": "missing",
+   "appIcon": "smartphone"
+  },
+  {
+   "id": "identity.pairing",
+   "category": "identity",
+   "current": "qr",
+   "proposedGlyph": "qr-code",
+   "status": "done",
+   "note": "",
+   "appIcon": "qr"
+  },
+  {
+   "id": "identity.scan",
+   "category": "identity",
+   "current": "qr",
+   "proposedGlyph": "scan-line",
+   "status": "done",
+   "note": "Scan button reuses the QR icon; needs its own scan frame",
+   "appIcon": "scan"
+  },
+  {
+   "id": "identity.code",
+   "category": "identity",
+   "current": null,
+   "proposedGlyph": "key-round",
+   "status": "done",
+   "note": "missing",
+   "appIcon": "keyRound"
+  },
+  {
+   "id": "identity.logout",
+   "category": "identity",
+   "current": "logout",
+   "proposedGlyph": "log-out",
+   "status": "done",
+   "note": "",
+   "appIcon": "logout"
+  },
+  {
+   "id": "settings.appearance",
+   "category": "settings",
+   "current": null,
+   "proposedGlyph": "palette",
+   "status": "todo",
+   "note": "missing (sliders used)",
+   "appIcon": null
+  },
+  {
+   "id": "settings.accessibility",
+   "category": "settings",
+   "current": "eye",
+   "proposedGlyph": "accessibility",
+   "status": "done",
+   "note": "eye used today",
+   "appIcon": "eye"
+  },
+  {
+   "id": "settings.textSize",
+   "category": "settings",
+   "current": null,
+   "proposedGlyph": "case-sensitive",
+   "status": "done",
+   "note": "AppIcon.type exists but unused",
+   "appIcon": "type"
+  },
+  {
+   "id": "settings.language",
+   "category": "settings",
+   "current": null,
+   "proposedGlyph": "languages",
+   "status": "done",
+   "note": "AppIcon.globe exists but unused",
+   "appIcon": "globe"
+  },
+  {
+   "id": "settings.sound",
+   "category": "settings",
+   "current": null,
+   "proposedGlyph": "volume-2",
+   "status": "done",
+   "note": "AppIcon.vol exists but unused",
+   "appIcon": "vol"
+  },
+  {
+   "id": "settings.voice",
+   "category": "settings",
+   "current": null,
+   "proposedGlyph": "audio-lines",
+   "status": "todo",
+   "note": "missing",
+   "appIcon": null
+  },
+  {
+   "id": "settings.haptics",
+   "category": "settings",
+   "current": null,
+   "proposedGlyph": "vibrate",
+   "status": "todo",
+   "note": "missing",
+   "appIcon": null
+  },
+  {
+   "id": "settings.motion",
+   "category": "settings",
+   "current": null,
+   "proposedGlyph": "activity",
+   "status": "done",
+   "note": "AppIcon.motion exists but unused",
+   "appIcon": "motion"
+  },
+  {
+   "id": "settings.notification",
+   "category": "settings",
+   "current": "bell",
+   "proposedGlyph": "bell-ring",
+   "status": "done",
+   "note": "",
+   "appIcon": "bell"
+  },
+  {
+   "id": "settings.privacy",
+   "category": "settings",
+   "current": "shield",
+   "proposedGlyph": "shield-check",
+   "status": "done",
+   "note": "",
+   "appIcon": "shield"
+  },
+  {
+   "id": "settings.security",
+   "category": "settings",
+   "current": "lock",
+   "proposedGlyph": "lock",
+   "status": "done",
+   "note": "",
+   "appIcon": "lock"
+  },
+  {
+   "id": "settings.subscription",
+   "category": "settings",
+   "current": null,
+   "proposedGlyph": "crown",
+   "status": "todo",
+   "note": "only if subscription exists (not in V3 scope)",
+   "appIcon": null
+  },
+  {
+   "id": "settings.support",
+   "category": "settings",
+   "current": null,
+   "proposedGlyph": "circle-help",
+   "status": "todo",
+   "note": "missing",
+   "appIcon": null
+  },
+  {
+   "id": "settings.about",
+   "category": "settings",
+   "current": "info",
+   "proposedGlyph": "info",
+   "status": "done",
+   "note": "",
+   "appIcon": "info"
+  },
+  {
+   "id": "routine.dailyCheckin",
+   "category": "routine",
+   "current": "heart",
+   "proposedGlyph": "heart",
+   "status": "done",
+   "note": "Template `health`. Hero button shows the house-heart for every routine today",
+   "appIcon": "heart"
+  },
+  {
+   "id": "routine.goodMorning",
+   "category": "routine",
+   "current": null,
+   "proposedGlyph": "sun",
+   "status": "done",
+   "note": "missing",
+   "appIcon": "sun"
+  },
+  {
+   "id": "routine.goodNight",
+   "category": "routine",
+   "current": "clock",
+   "proposedGlyph": "moon",
+   "status": "done",
+   "note": "Template `sleep` uses a clock: wrong meaning",
+   "appIcon": "moon"
+  },
+  {
+   "id": "routine.arrivedHome",
+   "category": "routine",
+   "current": "home",
+   "proposedGlyph": "house",
+   "status": "done",
+   "note": "Template `home`",
+   "appIcon": "home"
+  },
+  {
+   "id": "routine.arrivedSchool",
+   "category": "routine",
+   "current": "book",
+   "proposedGlyph": "school",
+   "status": "done",
+   "note": "Template `school` uses a book",
+   "appIcon": "school"
+  },
+  {
+   "id": "routine.arrivedWork",
+   "category": "routine",
+   "current": "pin",
+   "proposedGlyph": "briefcase",
+   "status": "done",
+   "note": "Template `work` shares the pin with `arrival`: duplicate",
+   "appIcon": "briefcase"
+  },
+  {
+   "id": "routine.arrivedSafely",
+   "category": "routine",
+   "current": "pin",
+   "proposedGlyph": "map-pin",
+   "status": "done",
+   "note": "Template `arrival`",
+   "appIcon": "mapPin"
+  },
+  {
+   "id": "routine.meal",
+   "category": "routine",
+   "current": "smile",
+   "proposedGlyph": "utensils",
+   "status": "done",
+   "note": "Template `meal` uses a smile: wrong meaning",
+   "appIcon": "utensils"
+  },
+  {
+   "id": "routine.medication",
+   "category": "routine",
+   "current": "pill",
+   "proposedGlyph": "pill",
+   "status": "done",
+   "note": "Template `medicine`. Self-reported only",
+   "appIcon": "pill"
+  },
+  {
+   "id": "routine.water",
+   "category": "routine",
+   "current": null,
+   "proposedGlyph": "glass-water",
+   "status": "done",
+   "note": "missing",
+   "appIcon": "glassWater"
+  },
+  {
+   "id": "routine.callMe",
+   "category": "routine",
+   "current": "phone",
+   "proposedGlyph": "phone",
+   "status": "done",
+   "note": "",
+   "appIcon": "phone"
+  },
+  {
+   "id": "routine.needHelp",
+   "category": "routine",
+   "current": "sos",
+   "proposedGlyph": "hand-helping",
+   "status": "done",
+   "note": "sos.svg is a lifebuoy",
+   "appIcon": "handHelping"
+  },
+  {
+   "id": "routine.custom",
+   "category": "routine",
+   "current": "edit",
+   "proposedGlyph": "sparkles",
+   "status": "done",
+   "note": "Template `custom` uses a pencil",
+   "appIcon": "sparkles"
+  },
+  {
+   "id": "status.scheduled",
+   "category": "status",
+   "current": null,
+   "proposedGlyph": "calendar-clock",
+   "status": "done",
+   "note": "missing",
+   "appIcon": "calendarClock"
+  },
+  {
+   "id": "status.pending",
+   "category": "status",
+   "current": "clock",
+   "proposedGlyph": "clock",
+   "status": "done",
+   "note": "",
+   "appIcon": "clock"
+  },
+  {
+   "id": "status.confirmed",
+   "category": "status",
+   "current": "check",
+   "proposedGlyph": "circle-check",
+   "status": "done",
+   "note": "plain check today",
+   "appIcon": "circleCheck"
+  },
+  {
+   "id": "status.lateConfirmed",
+   "category": "status",
+   "current": null,
+   "proposedGlyph": "check-check",
+   "status": "done",
+   "note": "missing",
+   "appIcon": "checkCheck"
+  },
+  {
+   "id": "status.overdue",
+   "category": "status",
+   "current": "alert",
+   "proposedGlyph": "circle-alert",
+   "status": "done",
+   "note": "triangle alert today",
+   "appIcon": "circleAlert"
+  },
+  {
+   "id": "status.offline",
+   "category": "status",
+   "current": "wifiOff",
+   "proposedGlyph": "wifi-off",
+   "status": "done",
+   "note": "",
+   "appIcon": "wifiOff"
+  },
+  {
+   "id": "status.syncing",
+   "category": "status",
+   "current": "repeat",
+   "proposedGlyph": "refresh-cw",
+   "status": "done",
+   "note": "shares retry icon",
+   "appIcon": "repeat"
+  },
+  {
+   "id": "status.failed",
+   "category": "status",
+   "current": null,
+   "proposedGlyph": "circle-x",
+   "status": "done",
+   "note": "missing (x used)",
+   "appIcon": "circleX"
+  },
+  {
+   "id": "status.paused",
+   "category": "status",
+   "current": null,
+   "proposedGlyph": "circle-pause",
+   "status": "done",
+   "note": "AppIcon.pause exists but unused",
+   "appIcon": "circlePause"
+  },
+  {
+   "id": "status.skipped",
+   "category": "status",
+   "current": null,
+   "proposedGlyph": "skip-forward",
+   "status": "done",
+   "note": "missing",
+   "appIcon": "skipForward"
+  },
+  {
+   "id": "status.cancelled",
+   "category": "status",
+   "current": null,
+   "proposedGlyph": "calendar-x",
+   "status": "done",
+   "note": "missing",
+   "appIcon": "calendarX"
+  },
+  {
+   "id": "status.expired",
+   "category": "status",
+   "current": null,
+   "proposedGlyph": "timer-off",
+   "status": "done",
+   "note": "missing",
+   "appIcon": "timerOff"
+  },
+  {
+   "id": "status.disabled",
+   "category": "status",
+   "current": "lock",
+   "proposedGlyph": "lock",
+   "status": "done",
+   "note": "",
+   "appIcon": "lock"
+  },
+  {
+   "id": "status.read",
+   "category": "status",
+   "current": "check",
+   "proposedGlyph": "check",
+   "status": "done",
+   "note": "",
+   "appIcon": "check"
+  },
+  {
+   "id": "status.unread",
+   "category": "status",
+   "current": null,
+   "proposedGlyph": "dot",
+   "status": "todo",
+   "note": "drawn shape, not an icon",
+   "appIcon": null
+  },
+  {
+   "id": "emergency.sos",
+   "category": "emergency",
+   "current": "sos",
+   "proposedGlyph": "siren",
+   "status": "done",
+   "note": "Decided 2026-12-05: siren (sos.svg is now the Lucide siren)",
+   "appIcon": "sos"
+  },
+  {
+   "id": "emergency.call",
+   "category": "emergency",
+   "current": "phone",
+   "proposedGlyph": "phone",
+   "status": "done",
+   "note": "",
+   "appIcon": "phone"
+  },
+  {
+   "id": "emergency.requestHelp",
+   "category": "emergency",
+   "current": null,
+   "proposedGlyph": "hand-helping",
+   "status": "done",
+   "note": "missing",
+   "appIcon": "handHelping"
+  },
+  {
+   "id": "emergency.acknowledged",
+   "category": "emergency",
+   "current": "shield",
+   "proposedGlyph": "shield-check",
+   "status": "done",
+   "note": "",
+   "appIcon": "shield"
+  },
+  {
+   "id": "emergency.contact",
+   "category": "emergency",
+   "current": null,
+   "proposedGlyph": "contact",
+   "status": "todo",
+   "note": "missing",
+   "appIcon": null
+  }
+ ]
+}

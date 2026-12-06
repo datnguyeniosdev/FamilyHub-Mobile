@@ -1,0 +1,6 @@
+<resources>
+    <!-- Swipe-to-dismiss is off: horizontal swipes belong to the page pager. Exit with the hardware button. -->
+    <style name="Theme.FamilyHugWear" parent="@android:style/Theme.DeviceDefault">
+        <item name="android:windowSwipeToDismiss">false</item>
+    </style>
+</resources>

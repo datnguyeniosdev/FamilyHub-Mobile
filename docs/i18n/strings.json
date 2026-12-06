@@ -1,0 +1,4526 @@
+{
+ "10_minutes": {
+  "vi": "10 phút",
+  "en": "10 minutes",
+  "ja": "10分",
+  "ko": "10분"
+ },
+ "2_minutes": {
+  "vi": "2 phút",
+  "en": "2 minutes",
+  "ja": "2分",
+  "ko": "2분"
+ },
+ "3_minutes": {
+  "vi": "3 phút",
+  "en": "3 minutes",
+  "ja": "3分",
+  "ko": "3분"
+ },
+ "5_minutes": {
+  "vi": "5 phút",
+  "en": "5 minutes",
+  "ja": "5分",
+  "ko": "5분"
+ },
+ "6_digit_code": {
+  "vi": "Mã 6 số",
+  "en": "6-digit code",
+  "ja": "6桁のコード",
+  "ko": "6자리 코드"
+ },
+ "7_days": {
+  "vi": "7 ngày",
+  "en": "7 days",
+  "ja": "7日間",
+  "ko": "7일"
+ },
+ "8_character_code": {
+  "vi": "Mã 8 ký tự",
+  "en": "8-character code",
+  "ja": "8文字のコード",
+  "ko": "8자리 코드"
+ },
+ "a11y_adding_please_wait": {
+  "vi": "Đang thêm, vui lòng chờ",
+  "en": "Adding, please wait",
+  "ja": "追加しています。しばらくお待ちください",
+  "ko": "추가하는 중이에요. 잠시만 기다려 주세요"
+ },
+ "a11y_all_marked_as_read": {
+  "vi": "Đã đánh dấu tất cả là đã đọc",
+  "en": "All marked as read",
+  "ja": "すべて既読にしました",
+  "ko": "모두 읽음으로 표시했어요"
+ },
+ "a11y_always_on_cannot_be": {
+  "vi": "Luôn bật, không thể tắt",
+  "en": "Always on, cannot be turned off",
+  "ja": "常にオンです。オフにはできません",
+  "ko": "항상 켜져 있어요. 끌 수 없어요"
+ },
+ "a11y_asks_again_before_deleting": {
+  "vi": "Hỏi lại trước khi xóa",
+  "en": "Asks again before deleting",
+  "ja": "削除の前にもう一度確認します",
+  "ko": "삭제하기 전에 한 번 더 확인해요"
+ },
+ "a11y_asks_again_before_deleting_this": {
+  "vi": "Sẽ hỏi lại trước khi xóa. Không thể hoàn tác.",
+  "en": "Asks again before deleting. This cannot be undone.",
+  "ja": "削除の前にもう一度確認します。元に戻せません。",
+  "ko": "삭제하기 전에 한 번 더 확인해요. 되돌릴 수 없어요."
+ },
+ "a11y_asks_again_before_handing": {
+  "vi": "Sẽ hỏi lại trước khi chuyển",
+  "en": "Asks again before handing over",
+  "ja": "引き継ぐ前にもう一度確認します",
+  "ko": "넘기기 전에 한 번 더 확인해요"
+ },
+ "a11y_asks_again_before_leaving": {
+  "vi": "Sẽ hỏi lại trước khi rời",
+  "en": "Asks again before leaving",
+  "ja": "退出の前にもう一度確認します",
+  "ko": "나가기 전에 한 번 더 확인해요"
+ },
+ "a11y_buys_this_plan_you": {
+  "vi": "Mua gói này. Cần xác nhận bằng Apple ID.",
+  "en": "Buys this plan. You confirm with your Apple ID.",
+  "ja": "このプランを購入します。Apple IDで確認します。",
+  "ko": "이 요금제를 구매해요. Apple ID로 확인해요."
+ },
+ "a11y_choose_another_time": {
+  "vi": "Chọn giờ khác",
+  "en": "Choose another time",
+  "ja": "別の時間を選ぶ",
+  "ko": "다른 시간 선택"
+ },
+ "a11y_choose_this_family": {
+  "vi": "Chọn gia đình này",
+  "en": "Choose this family",
+  "ja": "このファミリーを選ぶ",
+  "ko": "이 가족 선택"
+ },
+ "a11y_code_copied": {
+  "vi": "Đã sao chép mã",
+  "en": "Code copied",
+  "ja": "コードをコピーしました",
+  "ko": "코드를 복사했어요"
+ },
+ "a11y_confirmed_family_knows_someone": {
+  "vi": "Đã xác nhận. Gia đình đã biết có người nhận tin.",
+  "en": "Confirmed. The family knows someone received it.",
+  "ja": "確認しました。誰かが受け取ったことが家族に伝わります。",
+  "ko": "확인했어요. 누군가 받았다는 것을 가족이 알게 돼요."
+ },
+ "a11y_copies_to_clipboard": {
+  "vi": "Chép vào bộ nhớ tạm của máy",
+  "en": "Copies to the clipboard",
+  "ja": "クリップボードにコピーします",
+  "ko": "클립보드에 복사해요"
+ },
+ "a11y_could_not_load_tap": {
+  "vi": "Không tải được. Chạm Thử lại để tải lại.",
+  "en": "Could not load. Tap Try again to reload.",
+  "ja": "読み込めませんでした。「もう一度試す」をタップして再読み込みしてください。",
+  "ko": "불러오지 못했어요. 「다시 시도」를 눌러 다시 불러오세요."
+ },
+ "a11y_could_not_mark_as": {
+  "vi": "Chưa đánh dấu được. Thử lại",
+  "en": "Could not mark as read. Try again",
+  "ja": "既読にできませんでした。もう一度お試しください",
+  "ko": "읽음으로 표시하지 못했어요. 다시 시도해 주세요"
+ },
+ "a11y_could_not_remind_value": {
+  "vi": "Chưa nhắc được %@. Thử lại.",
+  "en": "Could not remind %@. Try again.",
+  "ja": "%@に通知できませんでした。もう一度お試しください。",
+  "ko": "%@님에게 알리지 못했어요. 다시 시도해 주세요."
+ },
+ "a11y_double_tap_to_go": {
+  "vi": "Chạm hai lần để sang bước tiếp theo",
+  "en": "Double-tap to go to the next step",
+  "ja": "ダブルタップで次のステップへ進みます",
+  "ko": "두 번 탭하면 다음 단계로 가요"
+ },
+ "a11y_double_tap_to_open": {
+  "vi": "Chạm hai lần để mở",
+  "en": "Double-tap to open",
+  "ja": "ダブルタップで開きます",
+  "ko": "두 번 탭하면 열려요"
+ },
+ "a11y_double_tap_to_skip": {
+  "vi": "Chạm hai lần để bỏ qua phần giới thiệu",
+  "en": "Double-tap to skip the introduction",
+  "ja": "ダブルタップで紹介をスキップします",
+  "ko": "두 번 탭하면 소개를 건너뛰어요"
+ },
+ "a11y_double_tap_to_start": {
+  "vi": "Chạm hai lần để mở cuộc gọi",
+  "en": "Double-tap to start the call",
+  "ja": "ダブルタップで通話を開始します",
+  "ko": "두 번 탭하면 전화를 걸어요"
+ },
+ "a11y_double_tap_to_start_using": {
+  "vi": "Chạm hai lần để bắt đầu dùng ứng dụng",
+  "en": "Double-tap to start using the app",
+  "ja": "ダブルタップでアプリを使い始めます",
+  "ko": "두 번 탭하면 앱을 시작해요"
+ },
+ "a11y_example_family_code": {
+  "vi": "Ví dụ: NGUYEN24",
+  "en": "e.g. NGUYEN24",
+  "ja": "例：NGUYEN24",
+  "ko": "예: NGUYEN24"
+ },
+ "a11y_example_family_name": {
+  "vi": "Ví dụ: Gia đình Nguyễn",
+  "en": "e.g. The Nguyen Family",
+  "ja": "例：グエン家",
+  "ko": "예: 응우옌 가족"
+ },
+ "a11y_family_has_been_told": {
+  "vi": "Đã báo gia đình bạn đã nhận tin",
+  "en": "The family has been told you received it",
+  "ja": "受け取ったことを家族に伝えました",
+  "ko": "받았다는 것을 가족에게 알렸어요"
+ },
+ "a11y_filters": {
+  "vi": "Bộ lọc",
+  "en": "Filters",
+  "ja": "フィルター",
+  "ko": "필터"
+ },
+ "a11y_filters_list": {
+  "vi": "Lọc danh sách",
+  "en": "Filters the list",
+  "ja": "リストを絞り込みます",
+  "ko": "목록을 걸러서 보여줘요"
+ },
+ "a11y_found_value_members_read": {
+  "vi": "Tìm thấy %@, %lld thành viên. Đọc thông tin rồi chọn Đồng ý tham gia.",
+  "en": "Found %@, %lld members. Read the information, then choose Agree and join.",
+  "ja": "%@が見つかりました。メンバーは%lld人です。内容を読んで、「同意して参加」を選んでください。",
+  "ko": "%@ 가족을 찾았어요. 구성원은 %lld명이에요. 내용을 읽고 「동의하고 참여」를 선택해 주세요."
+ },
+ "a11y_hand_over_to_value": {
+  "vi": "Chuyển quyền cho %@",
+  "en": "Hand over to %@",
+  "ja": "%@に引き継ぐ",
+  "ko": "%@님에게 넘기기"
+ },
+ "a11y_if_account_exists_instructions": {
+  "vi": "Nếu tài khoản tồn tại, hướng dẫn đã được gửi.",
+  "en": "If the account exists, the instructions were sent.",
+  "ja": "アカウントがある場合は、手順を送信しました。",
+  "ko": "계정이 있다면 안내를 보냈어요."
+ },
+ "a11y_in_use": {
+  "vi": "Đang dùng",
+  "en": "In use",
+  "ja": "使用中",
+  "ko": "사용 중"
+ },
+ "a11y_invitation_copied": {
+  "vi": "Đã sao chép lời mời",
+  "en": "Invitation copied",
+  "ja": "招待をコピーしました",
+  "ko": "초대를 복사했어요"
+ },
+ "a11y_invite_code_revoked": {
+  "vi": "Đã thu hồi mã mời",
+  "en": "Invite code revoked",
+  "ja": "招待コードを無効にしました",
+  "ko": "초대 코드를 취소했어요"
+ },
+ "a11y_loading": {
+  "vi": "Đang tải",
+  "en": "Loading",
+  "ja": "読み込み中",
+  "ko": "불러오는 중"
+ },
+ "a11y_looks_for_plans_bought": {
+  "vi": "Tìm các gói đã mua bằng Apple ID này",
+  "en": "Looks for plans bought with this Apple ID",
+  "ja": "このApple IDで購入したプランを探します",
+  "ko": "이 Apple ID로 구매한 요금제를 찾아요"
+ },
+ "a11y_main_sections": {
+  "vi": "Các mục chính",
+  "en": "Main sections",
+  "ja": "メインメニュー",
+  "ko": "주요 메뉴"
+ },
+ "a11y_marks_it_as_read": {
+  "vi": "Đánh dấu đã đọc",
+  "en": "Marks it as read",
+  "ja": "既読にします",
+  "ko": "읽음으로 표시해요"
+ },
+ "a11y_new_code_created": {
+  "vi": "Đã tạo mã mới",
+  "en": "New code created",
+  "ja": "新しいコードを作成しました",
+  "ko": "새 코드를 만들었어요"
+ },
+ "a11y_new_sign_in_code": {
+  "vi": "Đã tạo mã đăng nhập mới",
+  "en": "New sign-in code created",
+  "ja": "新しいサインインコードを作成しました",
+  "ko": "새 로그인 코드를 만들었어요"
+ },
+ "a11y_not_sent_call_directly": {
+  "vi": "Chưa gửi được. Hãy gọi trực tiếp, hoặc chạm để thử lại",
+  "en": "Not sent. Call directly, or tap to try again",
+  "ja": "送信できませんでした。直接電話するか、タップして再試行してください",
+  "ko": "보내지 못했어요. 직접 전화하거나 탭해서 다시 시도해 주세요"
+ },
+ "a11y_now_viewing_value": {
+  "vi": "Đang xem %@",
+  "en": "Now viewing %@",
+  "ja": "%@を表示中",
+  "ko": "%@ 보는 중"
+ },
+ "a11y_opens_details": {
+  "vi": "Mở chi tiết",
+  "en": "Opens the details",
+  "ja": "詳細を開きます",
+  "ko": "자세한 내용을 열어요"
+ },
+ "a11y_opens_list_overdue_people": {
+  "vi": "Mở danh sách người quá hạn",
+  "en": "Opens the list of overdue people",
+  "ja": "期限を過ぎた人の一覧を開きます",
+  "ko": "기한이 지난 사람 목록을 열어요"
+ },
+ "a11y_opens_member_details": {
+  "vi": "Mở chi tiết thành viên",
+  "en": "Opens member details",
+  "ja": "メンバーの詳細を開きます",
+  "ko": "구성원 정보를 열어요"
+ },
+ "a11y_opens_phone_app": {
+  "vi": "Mở ứng dụng gọi điện",
+  "en": "Opens the phone app",
+  "ja": "電話アプリを開きます",
+  "ko": "전화 앱을 열어요"
+ },
+ "a11y_opens_phone_app_nothing": {
+  "vi": "Mở ứng dụng gọi điện. Chưa gọi cho đến khi bạn bấm gọi.",
+  "en": "Opens the phone app. Nothing is dialled until you press call.",
+  "ja": "電話アプリを開きます。通話ボタンを押すまで発信されません。",
+  "ko": "전화 앱을 열어요. 통화 버튼을 누를 때까지 전화가 걸리지 않아요."
+ },
+ "a11y_opens_phone_app_to": {
+  "vi": "Mở ứng dụng gọi điện để gọi 115. Chưa gọi cho đến khi bạn bấm gọi.",
+  "en": "Opens the phone app to call 115. Nothing is dialled until you press call.",
+  "ja": "電話アプリを開いて115にかけます。通話ボタンを押すまで発信されません。",
+  "ko": "전화 앱을 열어 115로 걸어요. 통화 버튼을 누를 때까지 전화가 걸리지 않아요."
+ },
+ "a11y_opens_routine_details": {
+  "vi": "Mở chi tiết lịch",
+  "en": "Opens routine details",
+  "ja": "ルーティンの詳細を開きます",
+  "ko": "루틴 정보를 열어요"
+ },
+ "a11y_opens_status_details": {
+  "vi": "Mở chi tiết trạng thái",
+  "en": "Opens status details",
+  "ja": "状況の詳細を開きます",
+  "ko": "상태 정보를 열어요"
+ },
+ "a11y_peace_mind_selected": {
+  "vi": "Đã chọn Peace of Mind",
+  "en": "Peace of Mind selected",
+  "ja": "「安心」を選択中",
+  "ko": "「안심」 선택됨"
+ },
+ "a11y_profile_saved": {
+  "vi": "Đã lưu hồ sơ",
+  "en": "Profile saved",
+  "ja": "プロフィールを保存しました",
+  "ko": "프로필을 저장했어요"
+ },
+ "a11y_question_required": {
+  "vi": "Câu hỏi, bắt buộc",
+  "en": "Question, required",
+  "ja": "質問、必須",
+  "ko": "질문, 필수"
+ },
+ "a11y_remove_value": {
+  "vi": "Thu hồi %@",
+  "en": "Remove %@",
+  "ja": "%@を削除",
+  "ko": "%@ 삭제"
+ },
+ "a11y_role_changed_to_value": {
+  "vi": "Vai trò đã đổi thành %@",
+  "en": "Role changed to %@",
+  "ja": "役割を%@に変更しました",
+  "ko": "역할을 %@(으)로 바꿨어요"
+ },
+ "a11y_routine_details_value": {
+  "vi": "Chi tiết lịch %@ %@",
+  "en": "Routine details %@ %@",
+  "ja": "ルーティンの詳細 %@ %@",
+  "ko": "루틴 정보 %@ %@"
+ },
+ "a11y_routine_paused": {
+  "vi": "Đã tạm dừng lịch",
+  "en": "Routine paused",
+  "ja": "ルーティンを一時停止しました",
+  "ko": "루틴을 일시 중지했어요"
+ },
+ "a11y_routine_restored": {
+  "vi": "Đã khôi phục lịch",
+  "en": "Routine restored",
+  "ja": "ルーティンを元に戻しました",
+  "ko": "루틴을 복원했어요"
+ },
+ "a11y_routine_resumed": {
+  "vi": "Đã bật lại lịch",
+  "en": "Routine resumed",
+  "ja": "ルーティンを再開しました",
+  "ko": "루틴을 다시 시작했어요"
+ },
+ "a11y_saves_new_member": {
+  "vi": "Lưu thành viên mới",
+  "en": "Saves the new member",
+  "ja": "新しいメンバーを保存します",
+  "ko": "새 구성원을 저장해요"
+ },
+ "a11y_send_value_reminder_to": {
+  "vi": "Gửi thông báo nhắc %@ xác nhận",
+  "en": "Send %@ a reminder to confirm",
+  "ja": "%@に確認のリマインダーを送る",
+  "ko": "%@님에게 확인 알림 보내기"
+ },
+ "a11y_sends_this_person_reminder": {
+  "vi": "Gửi lời nhắc xác nhận cho người này",
+  "en": "Sends this person a reminder to check in",
+  "ja": "この人にチェックインのリマインダーを送ります",
+  "ko": "이 사람에게 체크인 알림을 보내요"
+ },
+ "a11y_server_time_and_event": {
+  "vi": "Giờ máy chủ và mã sự kiện",
+  "en": "Server time and event ID",
+  "ja": "サーバー時刻とイベントID",
+  "ko": "서버 시간과 이벤트 ID"
+ },
+ "a11y_stay_connected_selected": {
+  "vi": "Đã chọn Stay Connected",
+  "en": "Stay Connected selected",
+  "ja": "「つながる」を選択中",
+  "ko": "「연결 유지」 선택됨"
+ },
+ "a11y_step_value": {
+  "vi": "Bước %lld trên %lld",
+  "en": "Step %lld of %lld",
+  "ja": "ステップ %lld／%lld",
+  "ko": "%lld/%lld단계"
+ },
+ "a11y_style_changed_to_value": {
+  "vi": "Đã đổi kiểu thành %@",
+  "en": "Style changed to %@",
+  "ja": "スタイルを%@に変更しました",
+  "ko": "스타일을 %@(으)로 바꿨어요"
+ },
+ "a11y_switched_to_value": {
+  "vi": "Đã chuyển sang %@",
+  "en": "Switched to %@",
+  "ja": "%@に切り替えました",
+  "ko": "%@(으)로 전환했어요"
+ },
+ "a11y_tap_to_select": {
+  "vi": "Chạm để chọn",
+  "en": "Tap to select",
+  "ja": "タップして選択",
+  "ko": "탭해서 선택"
+ },
+ "a11y_tap_to_select_or": {
+  "vi": "Chạm để chọn hoặc bỏ chọn",
+  "en": "Tap to select or deselect",
+  "ja": "タップして選択または解除",
+  "ko": "탭해서 선택 또는 해제"
+ },
+ "a11y_tells_family_you_received": {
+  "vi": "Báo cho gia đình biết bạn đã nhận tin cần giúp",
+  "en": "Tells the family you received the call for help",
+  "ja": "助けを求める連絡を受け取ったことを家族に伝えます",
+  "ko": "도움 요청을 받았다는 것을 가족에게 알려요"
+ },
+ "a11y_tells_family_you_received_it": {
+  "vi": "Báo cho gia đình biết bạn đã nhận tin. Không có nghĩa là bạn phải đến.",
+  "en": "Tells the family you received it. It does not mean you have to go.",
+  "ja": "受け取ったことを家族に伝えます。行かなければならないという意味ではありません。",
+  "ko": "받았다는 것을 가족에게 알려요. 가야 한다는 뜻은 아니에요."
+ },
+ "a11y_tells_your_family_you": {
+  "vi": "Báo cho người thân trong gia đình biết bạn cần giúp. Không gọi cấp cứu.",
+  "en": "Tells your family you need help. It does not call emergency services.",
+  "ja": "助けが必要なことを家族に伝えます。救急などの緊急通報にはつながりません。",
+  "ko": "도움이 필요하다는 것을 가족에게 알려요. 응급 신고로는 연결되지 않아요."
+ },
+ "a11y_this_code_is_for": {
+  "vi": "Mã này dành cho %@. Chạm Đăng nhập để tiếp tục.",
+  "en": "This code is for %@. Tap Sign in to continue.",
+  "ja": "このコードは%@さん用です。「サインイン」をタップして続けてください。",
+  "ko": "이 코드는 %@님의 코드예요. 「로그인」을 눌러 계속하세요."
+ },
+ "a11y_time_value_tap_to": {
+  "vi": "Giờ %@, chạm để đổi",
+  "en": "Time %@, tap to change",
+  "ja": "時刻 %@、タップして変更",
+  "ko": "시간 %@, 탭해서 변경"
+ },
+ "a11y_up_to_60_characters": {
+  "vi": "Tối đa 60 ký tự",
+  "en": "Up to 60 characters",
+  "ja": "60文字まで",
+  "ko": "60자까지"
+ },
+ "a11y_value_added_code_is": {
+  "vi": "Đã thêm %@. Mã hiện ở bên dưới.",
+  "en": "%@ added. The code is shown below.",
+  "ja": "%@を追加しました。コードは下に表示されます。",
+  "ko": "%@님을 추가했어요. 코드는 아래에 표시돼요."
+ },
+ "a11y_value_deleted_choose_undo": {
+  "vi": "Đã xóa %@. Chọn Hoàn tác để khôi phục.",
+  "en": "%@ deleted. Choose Undo to restore.",
+  "ja": "%@を削除しました。元に戻すには「元に戻す」を選んでください。",
+  "ko": "%@ 항목을 삭제했어요. 되돌리려면 「실행 취소」를 선택하세요."
+ },
+ "a11y_value_is_now_main": {
+  "vi": "%@ là số chính",
+  "en": "%@ is now the main number",
+  "ja": "%@をメインの番号にしました",
+  "ko": "%@ 번호를 대표 번호로 설정했어요"
+ },
+ "a11y_value_main_number": {
+  "vi": "%@, số chính",
+  "en": "%@, main number",
+  "ja": "%@、メインの番号",
+  "ko": "%@, 대표 번호"
+ },
+ "a11y_value_not_selected": {
+  "vi": "%@, bỏ chọn",
+  "en": "%@, not selected",
+  "ja": "%@、未選択",
+  "ko": "%@, 선택 안 됨"
+ },
+ "a11y_value_people": {
+  "vi": "%@: %lld người",
+  "en": "%@: %lld people",
+  "ja": "%@：%lld人",
+  "ko": "%@: %lld명"
+ },
+ "a11y_value_removed": {
+  "vi": "Đã thu hồi %@",
+  "en": "%@ removed",
+  "ja": "%@を削除しました",
+  "ko": "%@ 삭제했어요"
+ },
+ "a11y_value_required": {
+  "vi": "%@, bắt buộc",
+  "en": "%@, required",
+  "ja": "%@、必須",
+  "ko": "%@, 필수"
+ },
+ "a11y_value_restored": {
+  "vi": "Đã khôi phục %@",
+  "en": "%@ restored",
+  "ja": "%@を元に戻しました",
+  "ko": "%@ 복원했어요"
+ },
+ "a11y_value_routines": {
+  "vi": "%@: %lld lịch",
+  "en": "%@: %lld routines",
+  "ja": "%@：ルーティン%lld件",
+  "ko": "%@: 루틴 %lld개"
+ },
+ "a11y_value_selected": {
+  "vi": "%@, đã chọn",
+  "en": "%@, selected",
+  "ja": "%@、選択中",
+  "ko": "%@, 선택됨"
+ },
+ "a11y_value_style_selected": {
+  "vi": "Đã chọn kiểu giao diện %@",
+  "en": "%@ style selected",
+  "ja": "%@スタイルを選択中",
+  "ko": "%@ 스타일 선택됨"
+ },
+ "a11y_value_working": {
+  "vi": "%@, đang xử lý",
+  "en": "%@, working",
+  "ja": "%@、処理中",
+  "ko": "%@, 처리 중"
+ },
+ "a11y_view_history_value": {
+  "vi": "Xem lịch sử của %@",
+  "en": "View history of %@",
+  "ja": "%@の履歴を見る",
+  "ko": "%@님의 기록 보기"
+ },
+ "a11y_working": {
+  "vi": "Đang xử lý",
+  "en": "Working",
+  "ja": "処理中",
+  "ko": "처리 중"
+ },
+ "a11y_your_family_has_been": {
+  "vi": "Đã báo gia đình. Chưa ai xác nhận đã đọc. Chưa gọi cấp cứu, hãy gọi trực tiếp nếu cần.",
+  "en": "Your family has been told. Nobody has confirmed reading it yet. Emergency services have not been called: call directly if needed.",
+  "ja": "家族に伝えました。まだ誰も読んだことを確認していません。救急などの緊急通報はしていません。必要なときは直接電話してください。",
+  "ko": "가족에게 알렸어요. 아직 아무도 읽었다고 확인하지 않았어요. 응급 신고는 하지 않았어요. 필요하면 직접 전화해 주세요."
+ },
+ "accept_role": {
+  "vi": "Nhận vai trò",
+  "en": "Accept role",
+  "ja": "役割を受ける",
+  "ko": "역할 수락"
+ },
+ "accept_role_with_familys": {
+  "vi": "Nhận vai trò bằng mã của một gia đình",
+  "en": "Accept a role with a family's code",
+  "ja": "ファミリーのコードで役割を受ける",
+  "ko": "가족 코드로 역할 수락"
+ },
+ "accessibility": {
+  "vi": "Trợ năng",
+  "en": "Accessibility",
+  "ja": "アクセシビリティ",
+  "ko": "접근성"
+ },
+ "account_not_found_check": {
+  "vi": "Không tìm thấy tài khoản này. Kiểm tra lại hoặc tạo tài khoản mới.",
+  "en": "Account not found. Check it or create a new account.",
+  "ja": "アカウントが見つかりません。確認するか、新しいアカウントを作成してください。",
+  "ko": "계정을 찾을 수 없어요. 확인하거나 새 계정을 만들어 주세요."
+ },
+ "active": {
+  "vi": "Đang hoạt động",
+  "en": "Active",
+  "ja": "有効",
+  "ko": "사용 중"
+ },
+ "add": {
+  "vi": "Thêm",
+  "en": "Add",
+  "ja": "追加",
+  "ko": "추가"
+ },
+ "add_at_least_one": {
+  "vi": "Thêm ít nhất một người để gọi nhanh.",
+  "en": "Add at least one person to call quickly.",
+  "ja": "すぐに電話できるよう、1人以上追加してください。",
+  "ko": "바로 전화할 수 있도록 한 사람 이상 추가해 주세요."
+ },
+ "add_contact": {
+  "vi": "Thêm liên hệ",
+  "en": "Add contact",
+  "ja": "連絡先を追加",
+  "ko": "연락처 추가"
+ },
+ "add_helper": {
+  "vi": "Thêm người hỗ trợ",
+  "en": "Add a helper",
+  "ja": "協力者を追加",
+  "ko": "도우미 추가"
+ },
+ "add_member": {
+  "vi": "Thêm thành viên",
+  "en": "Add member",
+  "ja": "メンバーを追加",
+  "ko": "구성원 추가"
+ },
+ "add_number": {
+  "vi": "Thêm số",
+  "en": "Add number",
+  "ja": "番号を追加",
+  "ko": "번호 추가"
+ },
+ "add_relatives_and_routines": {
+  "vi": "Thêm người thân và lịch để bắt đầu.",
+  "en": "Add relatives and routines to get started.",
+  "ja": "家族とルーティンを追加して始めましょう。",
+  "ko": "가족과 루틴을 추가해서 시작해 보세요."
+ },
+ "address_family_entered": {
+  "vi": "Địa chỉ gia đình ghi",
+  "en": "Address the family entered",
+  "ja": "家族が入力した住所",
+  "ko": "가족이 입력한 주소"
+ },
+ "address_for_helpers_optional": {
+  "vi": "Địa chỉ cho người hỗ trợ (tùy chọn)",
+  "en": "Address for helpers (optional)",
+  "ja": "協力者向けの住所（任意）",
+  "ko": "도우미에게 알려줄 주소(선택)"
+ },
+ "address_is_only_shown": {
+  "vi": "Địa chỉ chỉ hiện cho người hỗ trợ đã nhận vai trò, sau khi họ mở cảnh báo.",
+  "en": "The address is only shown to helpers who accepted the role, after they open the alert.",
+  "ja": "住所は、役割を受けた協力者がアラートを開いた後にだけ表示されます。",
+  "ko": "주소는 역할을 수락한 도우미가 알림을 연 뒤에만 보여요."
+ },
+ "admin_can_see_everyones": {
+  "vi": "Quản trị viên có thể thấy trạng thái xác nhận của mọi người. Gia đình luôn cần ít nhất một quản trị viên.",
+  "en": "The admin can see everyone's check-in status. A family always needs at least one admin.",
+  "ja": "管理者は全員のチェックイン状況を見られます。ファミリーには常に1人以上の管理者が必要です。",
+  "ko": "관리자는 모든 사람의 체크인 상태를 볼 수 있어요. 가족에는 항상 관리자가 한 명 이상 있어야 해요."
+ },
+ "adults_join_with_invite": {
+  "vi": "Người lớn tham gia bằng mã mời. Dùng \"Mời người thân bằng mã\".",
+  "en": "Adults join with an invite code. Use \"Invite relatives with a code\".",
+  "ja": "大人は招待コードで参加します。「コードで家族を招待」を使ってください。",
+  "ko": "성인은 초대 코드로 참여해요. 「코드로 가족 초대」를 사용하세요."
+ },
+ "adults_leave_on_their": {
+  "vi": "Người lớn tự rời nhóm bằng \"Rời gia đình\" trong Cá nhân.",
+  "en": "Adults leave on their own with \"Leave family\" in Profile.",
+  "ja": "大人は、プロフィールの「ファミリーを退出」から自分で退出します。",
+  "ko": "성인은 프로필의 「가족 나가기」로 직접 나가요."
+ },
+ "adults_role_only_changes": {
+  "vi": "Vai trò người lớn chỉ đổi bằng cách chuyển quyền chủ nhóm hoặc mời lại với vai trò khác.",
+  "en": "An adult's role only changes by transferring ownership or inviting again with another role.",
+  "ja": "大人の役割は、所有権の移譲か、別の役割での再招待でのみ変更できます。",
+  "ko": "성인의 역할은 소유권을 넘기거나 다른 역할로 다시 초대할 때만 바뀌어요."
+ },
+ "advanced": {
+  "vi": "Nâng cao",
+  "en": "Advanced",
+  "ja": "詳細設定",
+  "ko": "고급"
+ },
+ "agree_and_join": {
+  "vi": "Đồng ý tham gia",
+  "en": "Agree and join",
+  "ja": "同意して参加",
+  "ko": "동의하고 참여"
+ },
+ "agreed": {
+  "vi": "Đã đồng ý",
+  "en": "Agreed",
+  "ja": "同意済み",
+  "ko": "동의함"
+ },
+ "alert_nearby_helpers": {
+  "vi": "Báo người hỗ trợ gần",
+  "en": "Alert nearby helpers",
+  "ja": "近くの協力者に知らせる",
+  "ko": "근처 도우미에게 알리기"
+ },
+ "alert_neighbour_when_your": {
+  "vi": "Báo hàng xóm khi người thân chưa phản hồi",
+  "en": "Alert a neighbour when your relative has not replied",
+  "ja": "家族から返事がないとき、近所の人に知らせる",
+  "ko": "가족이 답하지 않을 때 이웃에게 알리기"
+ },
+ "alert_when_check_in": {
+  "vi": "Báo khi đến giờ xác nhận",
+  "en": "Alert when a check-in is due",
+  "ja": "チェックインの時間に通知する",
+  "ko": "체크인 시간에 알림"
+ },
+ "alert_when_someone_has": {
+  "vi": "Báo khi có người chưa xác nhận đúng giờ",
+  "en": "Alert when someone has not confirmed on time",
+  "ja": "時間内に確認がないときに通知する",
+  "ko": "제때 확인하지 않으면 알림"
+ },
+ "all": {
+  "vi": "Tất cả",
+  "en": "All",
+  "ja": "すべて",
+  "ko": "전체"
+ },
+ "all_features_navigation_bar": {
+  "vi": "Đầy đủ chức năng, thanh điều hướng phía dưới",
+  "en": "All features, navigation bar at the bottom",
+  "ja": "すべての機能、ナビゲーションバーは下部",
+  "ko": "모든 기능, 내비게이션 바는 아래쪽"
+ },
+ "also_alert_each_time": {
+  "vi": "Báo thêm mỗi khi có người xác nhận. Bảng tổng quan luôn cập nhật.",
+  "en": "Also alert each time someone confirms. The overview always updates.",
+  "ja": "誰かが確認するたびにも通知します。一覧は常に更新されます。",
+  "ko": "누군가 확인할 때마다 알림도 보내요. 현황은 항상 업데이트돼요."
+ },
+ "always_on_so_you": {
+  "vi": "Luôn bật để không bỏ lỡ khẩn cấp",
+  "en": "Always on so you never miss an emergency",
+  "ja": "緊急時を見逃さないよう、常にオンです",
+  "ko": "긴급 상황을 놓치지 않도록 항상 켜져 있어요"
+ },
+ "anyone_who_has_not": {
+  "vi": "Người chưa tham gia sẽ không dùng được nữa",
+  "en": "Anyone who has not joined can no longer use it",
+  "ja": "まだ参加していない人は使えなくなります",
+  "ko": "아직 참여하지 않은 사람은 더 이상 사용할 수 없어요"
+ },
+ "appearance": {
+  "vi": "Giao diện",
+  "en": "Appearance",
+  "ja": "外観",
+  "ko": "화면 스타일"
+ },
+ "are_you_going_to": {
+  "vi": "Bạn chuẩn bị đi ngủ chưa?",
+  "en": "Are you going to bed?",
+  "ja": "もう寝ますか？",
+  "ko": "이제 주무실 건가요?"
+ },
+ "are_you_home": {
+  "vi": "Bạn đã về nhà chưa?",
+  "en": "Are you home?",
+  "ja": "ご自宅にいますか？",
+  "ko": "집에 계신가요?"
+ },
+ "are_you_well_today": {
+  "vi": "Hôm nay có khỏe không?",
+  "en": "Are you well today?",
+  "ja": "今日はお元気ですか？",
+  "ko": "오늘 잘 지내고 계신가요?"
+ },
+ "arrive": {
+  "vi": "Đến nơi",
+  "en": "Arrive",
+  "ja": "到着",
+  "ko": "도착"
+ },
+ "arrive_at_school": {
+  "vi": "Đến trường",
+  "en": "Arrive at school",
+  "ja": "学校に到着",
+  "ko": "학교 도착"
+ },
+ "arrive_at_work": {
+  "vi": "Đến công ty",
+  "en": "Arrive at work",
+  "ja": "職場に到着",
+  "ko": "직장 도착"
+ },
+ "ask_for_help": {
+  "vi": "Gửi yêu cầu giúp đỡ",
+  "en": "Ask for help",
+  "ja": "助けを求める",
+  "ko": "도움 요청"
+ },
+ "ask_for_help_when": {
+  "vi": "Nhờ giúp khi cần",
+  "en": "Ask for help when needed",
+  "ja": "必要なときに助けを求める",
+  "ko": "필요할 때 도움 요청"
+ },
+ "at_least_8_characters": {
+  "vi": "Ít nhất 8 ký tự",
+  "en": "At least 8 characters",
+  "ja": "8文字以上",
+  "ko": "8자 이상"
+ },
+ "at_least_one_admin": {
+  "vi": "Cần ít nhất một quản trị viên. Hãy chọn người khác làm quản trị trước.",
+  "en": "At least one admin is required. Make someone else an admin first.",
+  "ja": "管理者は1人以上必要です。先に別の人を管理者にしてください。",
+  "ko": "관리자가 한 명 이상 있어야 해요. 먼저 다른 사람을 관리자로 지정해 주세요."
+ },
+ "at_most_value_emergency": {
+  "vi": "Tối đa %lld liên hệ khẩn cấp.",
+  "en": "At most %lld emergency contacts.",
+  "ja": "緊急連絡先は最大%lld件です。",
+  "ko": "긴급 연락처는 최대 %lld개예요."
+ },
+ "at_set_time_tap": {
+  "vi": "Đến giờ hẹn, chạm một lần để cả nhà biết bạn vẫn khỏe.",
+  "en": "At the set time, tap once so your family knows you are well.",
+  "ja": "決めた時間に1回タップして、元気なことを家族に伝えましょう。",
+  "ko": "정해진 시간에 한 번 탭해서 잘 지낸다고 가족에게 알려 주세요."
+ },
+ "at_value": {
+  "vi": "lúc %@",
+  "en": "at %@",
+  "ja": "%@に",
+  "ko": "%@에"
+ },
+ "back_to_sign_in": {
+  "vi": "Về đăng nhập",
+  "en": "Back to sign in",
+  "ja": "サインインに戻る",
+  "ko": "로그인으로 돌아가기"
+ },
+ "bedtime": {
+  "vi": "Đi ngủ",
+  "en": "Bedtime",
+  "ja": "就寝",
+  "ko": "취침"
+ },
+ "bright_colors_big_buttons": {
+  "vi": "Màu tươi, nút lớn, ít chữ",
+  "en": "Bright colors, big buttons, little text",
+  "ja": "明るい色、大きなボタン、少ない文字",
+  "ko": "밝은 색, 큰 버튼, 적은 글자"
+ },
+ "call": {
+  "vi": "Gọi",
+  "en": "Call",
+  "ja": "電話",
+  "ko": "전화"
+ },
+ "call_115": {
+  "vi": "Gọi 115",
+  "en": "Call 115",
+  "ja": "115に電話",
+  "ko": "115에 전화"
+ },
+ "call_115_call_relative": {
+  "vi": "Gọi 115, gọi người thân, gửi yêu cầu giúp đỡ",
+  "en": "Call 115, call a relative, send a request for help",
+  "ja": "115に電話、家族に電話、助けを求める連絡を送る",
+  "ko": "115에 전화, 가족에게 전화, 도움 요청 보내기"
+ },
+ "call_directly_or_double": {
+  "vi": "Hãy gọi trực tiếp, hoặc chạm hai lần để thử lại",
+  "en": "Call directly, or double-tap to try again",
+  "ja": "直接電話するか、ダブルタップで再試行してください",
+  "ko": "직접 전화하거나 두 번 탭해서 다시 시도해 주세요"
+ },
+ "call_directly_or_tap": {
+  "vi": "Hãy gọi trực tiếp, hoặc chạm để thử lại",
+  "en": "Call directly, or tap to try again",
+  "ja": "直接電話するか、タップして再試行してください",
+  "ko": "직접 전화하거나 탭해서 다시 시도해 주세요"
+ },
+ "call_family": {
+  "vi": "Gọi người thân",
+  "en": "Call family",
+  "ja": "家族に電話",
+  "ko": "가족에게 전화"
+ },
+ "call_or_remind_now": {
+  "vi": "Gọi hoặc nhắc ngay",
+  "en": "Call or remind now",
+  "ja": "今すぐ電話またはリマインド",
+  "ko": "지금 전화하거나 알림 보내기"
+ },
+ "call_value": {
+  "vi": "Gọi %@",
+  "en": "Call %@",
+  "ja": "%@に電話",
+  "ko": "%@님에게 전화"
+ },
+ "cancel": {
+  "vi": "Hủy",
+  "en": "Cancel",
+  "ja": "キャンセル",
+  "ko": "취소"
+ },
+ "caregiver": {
+  "vi": "Người chăm sóc",
+  "en": "Caregiver",
+  "ja": "ケアする人",
+  "ko": "돌봄 담당자"
+ },
+ "change_filter_to_see": {
+  "vi": "Đổi bộ lọc để xem lịch khác.",
+  "en": "Change the filter to see other routines.",
+  "ja": "フィルターを変えると他のルーティンを見られます。",
+  "ko": "필터를 바꾸면 다른 루틴을 볼 수 있어요."
+ },
+ "change_to_value": {
+  "vi": "Đổi thành %@",
+  "en": "Change to %@",
+  "ja": "%@に変更",
+  "ko": "%@(으)로 변경"
+ },
+ "changes_saved": {
+  "vi": "Đã lưu thay đổi",
+  "en": "Changes saved",
+  "ja": "変更を保存しました",
+  "ko": "변경 사항을 저장했어요"
+ },
+ "check_code": {
+  "vi": "Kiểm tra mã",
+  "en": "Check code",
+  "ja": "コードを確認",
+  "ko": "코드 확인"
+ },
+ "check_in_reminders": {
+  "vi": "Nhắc xác nhận",
+  "en": "Check-in reminders",
+  "ja": "チェックインのリマインダー",
+  "ko": "체크인 알림"
+ },
+ "check_in_routines": {
+  "vi": "Lịch xác nhận",
+  "en": "Check-in routines",
+  "ja": "チェックインのルーティン",
+  "ko": "체크인 루틴"
+ },
+ "check_in_time_has": {
+  "vi": "Đã quá hạn xác nhận.",
+  "en": "The check-in time has passed.",
+  "ja": "チェックインの時間を過ぎました。",
+  "ko": "체크인 시간이 지났어요."
+ },
+ "check_in_type": {
+  "vi": "Loại xác nhận",
+  "en": "Check-in type",
+  "ja": "チェックインの種類",
+  "ko": "체크인 종류"
+ },
+ "check_name_and_phone": {
+  "vi": "Kiểm tra lại tên và số điện thoại.",
+  "en": "Check the name and phone number.",
+  "ja": "名前と電話番号を確認してください。",
+  "ko": "이름과 전화번호를 확인해 주세요."
+ },
+ "check_network_and_try": {
+  "vi": "Kiểm tra mạng rồi thử lại. Chưa có gì được gửi đi.",
+  "en": "Check the network and try again. Nothing was sent.",
+  "ja": "ネットワークを確認して、もう一度お試しください。何も送信されていません。",
+  "ko": "네트워크를 확인하고 다시 시도해 주세요. 아무것도 보내지지 않았어요."
+ },
+ "check_network_and_try_again": {
+  "vi": "Kiểm tra mạng rồi thử lại. Dữ liệu đã có vẫn được giữ.",
+  "en": "Check the network and try again. Your existing data is kept.",
+  "ja": "ネットワークを確認して、もう一度お試しください。既存のデータは保持されています。",
+  "ko": "네트워크를 확인하고 다시 시도해 주세요. 기존 데이터는 그대로 유지돼요."
+ },
+ "choose_dates": {
+  "vi": "Chọn ngày",
+  "en": "Choose dates",
+  "ja": "日付を選ぶ",
+  "ko": "날짜 선택"
+ },
+ "choose_member": {
+  "vi": "Chọn một thành viên",
+  "en": "Choose a member",
+  "ja": "メンバーを選ぶ",
+  "ko": "구성원 선택"
+ },
+ "choose_person": {
+  "vi": "Chọn một người",
+  "en": "Choose a person",
+  "ja": "人を選ぶ",
+  "ko": "사람 선택"
+ },
+ "choose_routine": {
+  "vi": "Chọn một lịch",
+  "en": "Choose a routine",
+  "ja": "ルーティンを選ぶ",
+  "ko": "루틴 선택"
+ },
+ "choose_time": {
+  "vi": "Chọn giờ",
+  "en": "Choose time",
+  "ja": "時間を選ぶ",
+  "ko": "시간 선택"
+ },
+ "choose_who_becomes_admin": {
+  "vi": "Chọn người sẽ làm quản trị viên. Bạn sẽ trở thành thành viên thường.",
+  "en": "Choose who becomes the admin. You will become a regular member.",
+  "ja": "管理者になる人を選んでください。あなたは一般メンバーになります。",
+  "ko": "관리자가 될 사람을 선택해 주세요. 나는 일반 구성원이 돼요."
+ },
+ "close": {
+  "vi": "Đóng",
+  "en": "Close",
+  "ja": "閉じる",
+  "ko": "닫기"
+ },
+ "code_and_qr_for": {
+  "vi": "Mã và QR, dùng cho người chưa có tài khoản",
+  "en": "Code and QR, for people without an account",
+  "ja": "コードとQR、アカウントがない人向け",
+  "ko": "코드와 QR, 계정이 없는 사람용"
+ },
+ "code_cannot_be_used": {
+  "vi": "Mã không dùng được (sai, hết hạn hoặc đã dùng). Nhờ chủ nhóm tạo mã mới.",
+  "en": "The code cannot be used (wrong, expired or already used). Ask the organizer for a new code.",
+  "ja": "このコードは使えません（間違い、期限切れ、または使用済み）。主催者に新しいコードを頼んでください。",
+  "ko": "이 코드는 사용할 수 없어요(잘못되었거나 만료되었거나 이미 사용됨). 주최자에게 새 코드를 요청해 주세요."
+ },
+ "code_expired_ask_manager": {
+  "vi": "Mã đã hết hạn. Nhờ người quản lý tạo mã mới.",
+  "en": "The code expired. Ask the manager for a new one.",
+  "ja": "コードの期限が切れました。管理者に新しいコードを頼んでください。",
+  "ko": "코드가 만료되었어요. 관리자에게 새 코드를 요청해 주세요."
+ },
+ "code_expired_or_was": {
+  "vi": "Mã đã hết hạn hoặc đã được dùng. Nhờ người mời gửi mã mới.",
+  "en": "The code expired or was already used. Ask the inviter for a new one.",
+  "ja": "コードの期限が切れたか、使用済みです。招待した人に新しいコードを頼んでください。",
+  "ko": "코드가 만료되었거나 이미 사용되었어요. 초대한 사람에게 새 코드를 요청해 주세요."
+ },
+ "code_for_value": {
+  "vi": "Mã cho %@",
+  "en": "Code for %@",
+  "ja": "%@用のコード",
+  "ko": "%@님의 코드"
+ },
+ "code_is_wrong_or": {
+  "vi": "Mã không đúng hoặc đã hết hạn. Kiểm tra lại hoặc nhờ người mời gửi mã mới.",
+  "en": "The code is wrong or expired. Check it or ask the inviter for a new one.",
+  "ja": "コードが間違っているか、期限切れです。確認するか、招待した人に新しいコードを頼んでください。",
+  "ko": "코드가 잘못되었거나 만료되었어요. 확인하거나 초대한 사람에게 새 코드를 요청해 주세요."
+ },
+ "code_not_found_check": {
+  "vi": "Không tìm thấy mã này. Kiểm tra lại các số.",
+  "en": "Code not found. Check the digits.",
+  "ja": "コードが見つかりません。数字を確認してください。",
+  "ko": "코드를 찾을 수 없어요. 숫자를 확인해 주세요."
+ },
+ "code_value": {
+  "vi": "Mã %@",
+  "en": "Code %@",
+  "ja": "コード %@",
+  "ko": "코드 %@"
+ },
+ "completed": {
+  "vi": "Hoàn thành",
+  "en": "Done",
+  "ja": "完了",
+  "ko": "완료"
+ },
+ "confirm": {
+  "vi": "Xác nhận",
+  "en": "Confirm",
+  "ja": "確認する",
+  "ko": "확인"
+ },
+ "confirmed": {
+  "vi": "Đã xác nhận",
+  "en": "Confirmed",
+  "ja": "確認済み",
+  "ko": "확인됨"
+ },
+ "confirmed_at_value": {
+  "vi": "Đã xác nhận lúc %@",
+  "en": "Confirmed at %@",
+  "ja": "%@に確認",
+  "ko": "%@에 확인함"
+ },
+ "continue": {
+  "vi": "Tiếp tục",
+  "en": "Continue",
+  "ja": "続ける",
+  "ko": "계속"
+ },
+ "copied": {
+  "vi": "Đã sao chép",
+  "en": "Copied",
+  "ja": "コピーしました",
+  "ko": "복사됨"
+ },
+ "copy_code": {
+  "vi": "Sao chép mã",
+  "en": "Copy code",
+  "ja": "コードをコピー",
+  "ko": "코드 복사"
+ },
+ "copy_your_profile_and": {
+  "vi": "Sao chép hồ sơ và lịch sử của bạn (JSON)",
+  "en": "Copy your profile and history (JSON)",
+  "ja": "プロフィールと履歴をコピー（JSON）",
+  "ko": "프로필과 기록 복사(JSON)"
+ },
+ "could_not_add_member": {
+  "vi": "Chưa thêm được thành viên. Thử lại sau.",
+  "en": "Could not add the member. Try again later.",
+  "ja": "メンバーを追加できませんでした。後でもう一度お試しください。",
+  "ko": "구성원을 추가하지 못했어요. 나중에 다시 시도해 주세요."
+ },
+ "could_not_buy_right": {
+  "vi": "Không mua được lúc này. Thử lại sau.",
+  "en": "Could not buy right now. Try again later.",
+  "ja": "今は購入できません。後でもう一度お試しください。",
+  "ko": "지금은 구매할 수 없어요. 나중에 다시 시도해 주세요."
+ },
+ "could_not_do_that": {
+  "vi": "Chưa thực hiện được.",
+  "en": "Could not do that.",
+  "ja": "実行できませんでした。",
+  "ko": "실행하지 못했어요."
+ },
+ "could_not_reach_app": {
+  "vi": "Không kết nối được App Store. Thử lại sau.",
+  "en": "Could not reach the App Store. Try again later.",
+  "ja": "App Storeに接続できません。後でもう一度お試しください。",
+  "ko": "App Store에 연결할 수 없어요. 나중에 다시 시도해 주세요."
+ },
+ "could_not_reach_server": {
+  "vi": "Không kết nối được máy chủ. Hãy thử lại.",
+  "en": "Could not reach the server. Please try again.",
+  "ja": "サーバーに接続できません。もう一度お試しください。",
+  "ko": "서버에 연결할 수 없어요. 다시 시도해 주세요."
+ },
+ "could_not_remind_try": {
+  "vi": "Chưa nhắc được. Thử lại",
+  "en": "Could not remind. Try again",
+  "ja": "通知できませんでした。もう一度お試しください",
+  "ko": "알리지 못했어요. 다시 시도해 주세요"
+ },
+ "could_not_remind_value": {
+  "vi": "Chưa nhắc được %@. Thử lại",
+  "en": "Could not remind %@. Try again",
+  "ja": "%@に通知できませんでした。もう一度お試しください",
+  "ko": "%@님에게 알리지 못했어요. 다시 시도해 주세요"
+ },
+ "could_not_save": {
+  "vi": "Chưa lưu được.",
+  "en": "Could not save.",
+  "ja": "保存できませんでした。",
+  "ko": "저장하지 못했어요."
+ },
+ "could_not_send": {
+  "vi": "Chưa gửi được",
+  "en": "Could not send",
+  "ja": "送信できませんでした",
+  "ko": "보내지 못했어요"
+ },
+ "could_not_send_confirmation": {
+  "vi": "Chưa gửi được xác nhận. Kiểm tra mạng rồi thử lại.",
+  "en": "Could not send the confirmation. Check the network and try again.",
+  "ja": "確認を送信できませんでした。ネットワークを確認して、もう一度お試しください。",
+  "ko": "확인을 보내지 못했어요. 네트워크를 확인하고 다시 시도해 주세요."
+ },
+ "could_not_send_it": {
+  "vi": "Chưa gửi được. Sẽ gửi lại khi có mạng.",
+  "en": "Could not send. It will be sent again when online.",
+  "ja": "送信できませんでした。オンラインになったら再送します。",
+  "ko": "보내지 못했어요. 온라인이 되면 다시 보낼게요."
+ },
+ "could_not_send_please": {
+  "vi": "Chưa gửi được. Hãy gọi trực tiếp cho người thân.",
+  "en": "Could not send. Please call a relative directly.",
+  "ja": "送信できませんでした。家族に直接電話してください。",
+  "ko": "보내지 못했어요. 가족에게 직접 전화해 주세요."
+ },
+ "could_not_send_tap": {
+  "vi": "Chưa gửi được. Chạm để thử lại.",
+  "en": "Could not send. Tap to try again.",
+  "ja": "送信できませんでした。タップして再試行してください。",
+  "ko": "보내지 못했어요. 탭해서 다시 시도해 주세요."
+ },
+ "create_account": {
+  "vi": "Tạo tài khoản",
+  "en": "Create account",
+  "ja": "アカウントを作成",
+  "ko": "계정 만들기"
+ },
+ "create_family": {
+  "vi": "Tạo gia đình",
+  "en": "Create family",
+  "ja": "ファミリーを作成",
+  "ko": "가족 만들기"
+ },
+ "create_family_first": {
+  "vi": "Hãy tạo gia đình trước.",
+  "en": "Create a family first.",
+  "ja": "先にファミリーを作成してください。",
+  "ko": "먼저 가족을 만들어 주세요."
+ },
+ "create_family_group_and": {
+  "vi": "Tạo nhóm gia đình và mời những người bạn muốn hỏi thăm mỗi ngày.",
+  "en": "Create a family group and invite the people you want to check on every day.",
+  "ja": "ファミリーグループを作成して、毎日見守りたい人を招待しましょう。",
+  "ko": "가족 그룹을 만들고 매일 안부를 확인하고 싶은 사람을 초대해 보세요."
+ },
+ "create_new_family": {
+  "vi": "Tạo gia đình mới",
+  "en": "Create a new family",
+  "ja": "新しいファミリーを作成",
+  "ko": "새 가족 만들기"
+ },
+ "create_one": {
+  "vi": "Tạo mới",
+  "en": "Create one",
+  "ja": "作成する",
+  "ko": "만들기"
+ },
+ "create_routine_to_remind": {
+  "vi": "Tạo lịch để nhắc người thân xác nhận mỗi ngày.",
+  "en": "Create a routine to remind family to check in each day.",
+  "ja": "家族が毎日チェックインするよう、リマインドするルーティンを作成します。",
+  "ko": "가족이 매일 체크인하도록 알려 주는 루틴을 만들어 보세요."
+ },
+ "create_sign_in_code": {
+  "vi": "Tạo mã đăng nhập",
+  "en": "Create sign-in code",
+  "ja": "サインインコードを作成",
+  "ko": "로그인 코드 만들기"
+ },
+ "current_plan": {
+  "vi": "Gói hiện tại",
+  "en": "Current plan",
+  "ja": "現在のプラン",
+  "ko": "현재 요금제"
+ },
+ "current_plan_limits_value": {
+  "vi": "Gói hiện tại: %@. Thành viên bạn thêm: %@, gia đình: %@, lưu lịch sử: %@.",
+  "en": "Current plan: %@. Members you add: %@, families: %@, history kept: %@.",
+  "ja": "現在のプラン：%@。追加できるメンバー：%@、ファミリー：%@、履歴の保存期間：%@。",
+  "ko": "현재 요금제: %@. 추가할 수 있는 구성원: %@, 가족: %@, 기록 보관: %@."
+ },
+ "current_plan_value_members": {
+  "vi": "Gói hiện tại: %@. Thành viên bạn thêm: %lld, gia đình: %lld, lưu lịch sử %lld ngày.",
+  "en": "Current plan: %@. Members you add: %lld, families: %lld, history kept %lld days.",
+  "ja": "現在のプラン：%@。追加したメンバー：%lld人、ファミリー：%lld、履歴の保存期間：%lld日。",
+  "ko": "현재 요금제: %@. 추가한 구성원: %lld명, 가족: %lld개, 기록 보관: %lld일."
+ },
+ "custom": {
+  "vi": "Tùy chỉnh",
+  "en": "Custom",
+  "ja": "カスタム",
+  "ko": "사용자 지정"
+ },
+ "dark": {
+  "vi": "Tối",
+  "en": "Dark",
+  "ja": "ダーク",
+  "ko": "다크"
+ },
+ "data": {
+  "vi": "Dữ liệu",
+  "en": "Data",
+  "ja": "データ",
+  "ko": "데이터"
+ },
+ "data_not_found": {
+  "vi": "Không tìm thấy dữ liệu.",
+  "en": "Data not found.",
+  "ja": "データが見つかりません。",
+  "ko": "데이터를 찾을 수 없어요."
+ },
+ "default": {
+  "vi": "Mặc định",
+  "en": "Default",
+  "ja": "標準",
+  "ko": "기본"
+ },
+ "delete_account": {
+  "vi": "Xóa tài khoản",
+  "en": "Delete account",
+  "ja": "アカウントを削除",
+  "ko": "계정 삭제"
+ },
+ "delete_routine": {
+  "vi": "Xóa lịch",
+  "en": "Delete routine",
+  "ja": "ルーティンを削除",
+  "ko": "루틴 삭제"
+ },
+ "delete_this_routine": {
+  "vi": "Xóa lịch này?",
+  "en": "Delete this routine?",
+  "ja": "このルーティンを削除しますか？",
+  "ko": "이 루틴을 삭제할까요?"
+ },
+ "delete_value": {
+  "vi": "Xóa %@",
+  "en": "Delete %@",
+  "ja": "%@を削除",
+  "ko": "%@ 삭제"
+ },
+ "delete_your_profile_and": {
+  "vi": "Xóa hồ sơ và cài đặt trên máy này. Không thể hoàn tác.",
+  "en": "Delete your profile and settings on this device. This cannot be undone.",
+  "ja": "この端末のプロフィールと設定を削除します。元に戻せません。",
+  "ko": "이 기기의 프로필과 설정을 삭제해요. 되돌릴 수 없어요."
+ },
+ "detail_shows_here": {
+  "vi": "Chi tiết hiện ở đây.",
+  "en": "The detail shows here.",
+  "ja": "詳細はここに表示されます。",
+  "ko": "자세한 내용이 여기에 표시돼요."
+ },
+ "devices": {
+  "vi": "Thiết bị",
+  "en": "Devices",
+  "ja": "端末",
+  "ko": "기기"
+ },
+ "did_you_take_your": {
+  "vi": "Bạn đã uống thuốc chưa?",
+  "en": "Did you take your medicine?",
+  "ja": "お薬を飲みましたか？",
+  "ko": "약을 드셨나요?"
+ },
+ "discard": {
+  "vi": "Bỏ thay đổi",
+  "en": "Discard",
+  "ja": "破棄",
+  "ko": "버리기"
+ },
+ "discard_changes": {
+  "vi": "Bỏ thay đổi?",
+  "en": "Discard changes?",
+  "ja": "変更を破棄しますか？",
+  "ko": "변경 사항을 버릴까요?"
+ },
+ "display_name": {
+  "vi": "Tên gọi",
+  "en": "Display name",
+  "ja": "表示名",
+  "ko": "표시 이름"
+ },
+ "done": {
+  "vi": "Hoàn tất",
+  "en": "Done",
+  "ja": "完了",
+  "ko": "완료"
+ },
+ "done_short": {
+  "vi": "Xong",
+  "en": "Done",
+  "ja": "完了",
+  "ko": "완료"
+ },
+ "done_value": {
+  "vi": "Xong %lld",
+  "en": "Done %lld",
+  "ja": "完了 %lld",
+  "ko": "완료 %lld"
+ },
+ "double_tap_to_send": {
+  "vi": "Chạm hai lần để gửi lại",
+  "en": "Double-tap to send again",
+  "ja": "ダブルタップで再送します",
+  "ko": "두 번 탭해서 다시 보내기"
+ },
+ "double_tap_to_tell": {
+  "vi": "Chạm hai lần để báo cho gia đình",
+  "en": "Double-tap to tell your family you are well",
+  "ja": "ダブルタップで元気なことを家族に伝えます",
+  "ko": "두 번 탭해서 잘 지낸다고 가족에게 알리기"
+ },
+ "double_tap_to_tell_your": {
+  "vi": "Chạm hai lần để báo cho gia đình bạn cần giúp",
+  "en": "Double-tap to tell your family you need help",
+  "ja": "ダブルタップで助けが必要なことを家族に伝えます",
+  "ko": "두 번 탭해서 도움이 필요하다고 가족에게 알리기"
+ },
+ "double_tap_to_try": {
+  "vi": "Chạm hai lần để thử lại",
+  "en": "Double-tap to try again",
+  "ja": "ダブルタップで再試行します",
+  "ko": "두 번 탭해서 다시 시도"
+ },
+ "each_person_or_their": {
+  "vi": "Mỗi người (hoặc người giám hộ) phải đồng ý thì mới được báo người hỗ trợ gần.",
+  "en": "Each person (or their guardian) must agree before nearby helpers can be alerted.",
+  "ja": "近くの協力者に知らせる前に、本人（または保護者）の同意が必要です。",
+  "ko": "근처 도우미에게 알리기 전에 본인(또는 보호자)의 동의가 필요해요."
+ },
+ "each_persons_consent": {
+  "vi": "Đồng ý của từng người",
+  "en": "Each person's consent",
+  "ja": "本人の同意",
+  "ko": "본인 동의"
+ },
+ "edit": {
+  "vi": "Chỉnh sửa",
+  "en": "Edit",
+  "ja": "編集",
+  "ko": "편집"
+ },
+ "edit_profile": {
+  "vi": "Chỉnh sửa hồ sơ",
+  "en": "Edit profile",
+  "ja": "プロフィールを編集",
+  "ko": "프로필 편집"
+ },
+ "edit_routine": {
+  "vi": "Chỉnh sửa lịch",
+  "en": "Edit routine",
+  "ja": "ルーティンを編集",
+  "ko": "루틴 편집"
+ },
+ "email_or_phone_number": {
+  "vi": "Email hoặc số điện thoại",
+  "en": "Email or phone number",
+  "ja": "メールアドレスまたは電話番号",
+  "ko": "이메일 또는 전화번호"
+ },
+ "emergency_contacts": {
+  "vi": "Liên hệ khẩn cấp",
+  "en": "Emergency contacts",
+  "ja": "緊急連絡先",
+  "ko": "긴급 연락처"
+ },
+ "emergency_help": {
+  "vi": "Trợ giúp khẩn cấp",
+  "en": "Emergency help",
+  "ja": "緊急時の助け",
+  "ko": "긴급 도움 요청"
+ },
+ "enter_6_digits_family": {
+  "vi": "Nhập 6 số người quản lý gia đình đã đưa cho bạn.",
+  "en": "Enter the 6 digits the family manager gave you.",
+  "ja": "ファミリー管理者から伝えられた6桁の数字を入力してください。",
+  "ko": "가족 관리자가 알려 준 6자리 숫자를 입력해 주세요."
+ },
+ "enter_another_code": {
+  "vi": "Nhập mã khác",
+  "en": "Enter another code",
+  "ja": "別のコードを入力",
+  "ko": "다른 코드 입력"
+ },
+ "enter_email_or_10": {
+  "vi": "Nhập email hoặc số điện thoại 10 số",
+  "en": "Enter an email or a 10-digit phone number",
+  "ja": "メールアドレスか10桁の電話番号を入力してください",
+  "ko": "이메일 또는 10자리 전화번호를 입력해 주세요"
+ },
+ "enter_helpers_name": {
+  "vi": "Nhập tên người hỗ trợ.",
+  "en": "Enter the helper's name.",
+  "ja": "協力者の名前を入力してください。",
+  "ko": "도우미의 이름을 입력해 주세요."
+ },
+ "enter_name_at_least": {
+  "vi": "Nhập tên (ít nhất 2 ký tự)",
+  "en": "Enter a name (at least 2 characters)",
+  "ja": "名前を入力してください（2文字以上）",
+  "ko": "이름을 입력해 주세요(2자 이상)"
+ },
+ "enter_name_at_least_2": {
+  "vi": "Nhập tên gọi (ít nhất 2 ký tự)",
+  "en": "Enter a name (at least 2 characters)",
+  "ja": "名前を入力してください（2文字以上）",
+  "ko": "이름을 입력해 주세요(2자 이상)"
+ },
+ "enter_password": {
+  "vi": "Nhập mật khẩu",
+  "en": "Enter password",
+  "ja": "パスワードを入力",
+  "ko": "비밀번호 입력"
+ },
+ "enter_question_at_least": {
+  "vi": "Nhập câu hỏi (ít nhất 3 ký tự)",
+  "en": "Enter a question (at least 3 characters)",
+  "ja": "質問を入力してください（3文字以上）",
+  "ko": "질문을 입력해 주세요(3자 이상)"
+ },
+ "enter_your_name_at": {
+  "vi": "Nhập tên của bạn (ít nhất 2 ký tự)",
+  "en": "Enter your name (at least 2 characters)",
+  "ja": "お名前を入力してください（2文字以上）",
+  "ko": "이름을 입력해 주세요(2자 이상)"
+ },
+ "enter_your_password_to": {
+  "vi": "Nhập mật khẩu để xóa",
+  "en": "Enter your password to delete",
+  "ja": "削除するにはパスワードを入力してください",
+  "ko": "삭제하려면 비밀번호를 입력해 주세요"
+ },
+ "enter_your_registered_email": {
+  "vi": "Nhập email hoặc số điện thoại đã đăng ký. Chúng tôi sẽ gửi hướng dẫn đặt lại mật khẩu.",
+  "en": "Enter your registered email or phone. We will send reset instructions.",
+  "ja": "登録したメールアドレスまたは電話番号を入力してください。再設定の手順をお送りします。",
+  "ko": "가입한 이메일 또는 전화번호를 입력해 주세요. 재설정 안내를 보내 드려요."
+ },
+ "error_cancelled": {
+  "vi": "Đã hủy",
+  "en": "Cancelled",
+  "ja": "キャンセルしました",
+  "ko": "취소됨"
+ },
+ "error_cannot_reach_server_check": {
+  "vi": "Không kết nối được máy chủ. Kiểm tra mạng rồi thử lại.",
+  "en": "Cannot reach the server. Check your connection and try again.",
+  "ja": "サーバーに接続できません。接続を確認して、もう一度お試しください。",
+  "ko": "서버에 연결할 수 없어요. 연결을 확인하고 다시 시도해 주세요."
+ },
+ "error_code_is_wrong_expired": {
+  "vi": "Mã không đúng, đã hết hạn hoặc đã được dùng.",
+  "en": "The code is wrong, expired or already used.",
+  "ja": "コードが間違っているか、期限切れ、または使用済みです。",
+  "ko": "코드가 잘못되었거나 만료되었거나 이미 사용되었어요."
+ },
+ "error_could_not_reach_server": {
+  "vi": "Không kết nối được máy chủ. Hãy kiểm tra mạng rồi thử lại.",
+  "en": "Could not reach the server. Check the network and try again.",
+  "ja": "サーバーに接続できません。ネットワークを確認して、もう一度お試しください。",
+  "ko": "서버에 연결할 수 없어요. 네트워크를 확인하고 다시 시도해 주세요."
+ },
+ "error_duplicate_request_try_again": {
+  "vi": "Yêu cầu bị trùng. Thử lại sau.",
+  "en": "Duplicate request. Try again later.",
+  "ja": "重複したリクエストです。後でもう一度お試しください。",
+  "ko": "중복된 요청이에요. 나중에 다시 시도해 주세요."
+ },
+ "error_expired": {
+  "vi": "Đã hết hạn.",
+  "en": "Expired.",
+  "ja": "期限切れです。",
+  "ko": "만료되었어요."
+ },
+ "error_handled": {
+  "vi": "Đã xử lý xong",
+  "en": "Handled",
+  "ja": "対応済み",
+  "ko": "처리됨"
+ },
+ "error_information_is_not_valid": {
+  "vi": "Thông tin chưa hợp lệ. Kiểm tra lại rồi thử lại.",
+  "en": "The information is not valid. Check it and try again.",
+  "ja": "情報が正しくありません。確認して、もう一度お試しください。",
+  "ko": "정보가 올바르지 않아요. 확인하고 다시 시도해 주세요."
+ },
+ "error_loading": {
+  "vi": "Đang tải…",
+  "en": "Loading…",
+  "ja": "読み込み中…",
+  "ko": "불러오는 중…"
+ },
+ "error_nearby_helpers_alerted": {
+  "vi": "Đã báo người hỗ trợ gần",
+  "en": "Nearby helpers alerted",
+  "ja": "近くの協力者に知らせました",
+  "ko": "근처 도우미에게 알렸어요"
+ },
+ "error_nobody_has_received_it": {
+  "vi": "Chưa ai nhận tin. Hãy gọi trực tiếp hoặc gọi 115",
+  "en": "Nobody has received it. Call directly or call 115",
+  "ja": "誰も受け取っていません。直接電話するか、115に電話してください",
+  "ko": "아직 아무도 받지 않았어요. 직접 전화하거나 115에 전화해 주세요"
+ },
+ "error_not_found_it_may": {
+  "vi": "Không tìm thấy. Có thể đã bị xóa.",
+  "en": "Not found. It may have been deleted.",
+  "ja": "見つかりません。削除された可能性があります。",
+  "ko": "찾을 수 없어요. 삭제되었을 수 있어요."
+ },
+ "error_sent_2nd_time_nobody": {
+  "vi": "Đã gửi lần 2, chưa ai nhận tin",
+  "en": "Sent a 2nd time, nobody has received it",
+  "ja": "2回目を送信しました。まだ誰も受け取っていません",
+  "ko": "두 번째로 보냈어요. 아직 아무도 받지 않았어요"
+ },
+ "error_sent_3rd_time_nobody": {
+  "vi": "Đã gửi lần 3, chưa ai nhận tin",
+  "en": "Sent a 3rd time, nobody has received it",
+  "ja": "3回目を送信しました。まだ誰も受け取っていません",
+  "ko": "세 번째로 보냈어요. 아직 아무도 받지 않았어요"
+ },
+ "error_sent_to_your_relatives": {
+  "vi": "Đã gửi cho người thân",
+  "en": "Sent to your relatives",
+  "ja": "家族に送信しました",
+  "ko": "가족에게 보냈어요"
+ },
+ "error_server_error_value_please": {
+  "vi": "Máy chủ báo lỗi (%@). Hãy thử lại.",
+  "en": "Server error (%@). Please try again.",
+  "ja": "サーバーエラー（%@）。もう一度お試しください。",
+  "ko": "서버 오류(%@). 다시 시도해 주세요."
+ },
+ "error_server_error_value_try": {
+  "vi": "Máy chủ báo lỗi (%@). Thử lại sau.",
+  "en": "Server error (%@). Try again later.",
+  "ja": "サーバーエラー（%@）。後でもう一度お試しください。",
+  "ko": "서버 오류(%@). 나중에 다시 시도해 주세요."
+ },
+ "error_server_sent_data_that": {
+  "vi": "Máy chủ trả về dữ liệu không đọc được. Thử lại sau.",
+  "en": "The server sent data that could not be read. Try again later.",
+  "ja": "サーバーから読み取れないデータが届きました。後でもう一度お試しください。",
+  "ko": "서버에서 읽을 수 없는 데이터가 왔어요. 나중에 다시 시도해 주세요."
+ },
+ "error_someone_has_confirmed": {
+  "vi": "Có người đã xác nhận",
+  "en": "Someone has confirmed",
+  "ja": "誰かが確認しました",
+  "ko": "누군가 확인했어요"
+ },
+ "error_someone_has_not_confirmed": {
+  "vi": "Có người chưa xác nhận",
+  "en": "Someone has not confirmed",
+  "ja": "まだ確認していない人がいます",
+  "ko": "아직 확인하지 않은 사람이 있어요"
+ },
+ "error_someone_received_it": {
+  "vi": "Có người đã nhận tin",
+  "en": "Someone received it",
+  "ja": "誰かが受け取りました",
+  "ko": "누군가 받았어요"
+ },
+ "error_someone_received_sos": {
+  "vi": "Đã có người nhận tin SOS",
+  "en": "Someone received the SOS",
+  "ja": "誰かがSOSを受け取りました",
+  "ko": "누군가 SOS를 받았어요"
+ },
+ "error_something_went_wrong_try": {
+  "vi": "Có lỗi không xác định. Thử lại sau.",
+  "en": "Something went wrong. Try again later.",
+  "ja": "問題が発生しました。後でもう一度お試しください。",
+  "ko": "문제가 생겼어요. 나중에 다시 시도해 주세요."
+ },
+ "error_this_data_was_not": {
+  "vi": "Không tìm thấy dữ liệu này.",
+  "en": "This data was not found.",
+  "ja": "このデータは見つかりませんでした。",
+  "ko": "이 데이터를 찾을 수 없었어요."
+ },
+ "error_this_feature_is_not": {
+  "vi": "Tính năng này chưa khả dụng.",
+  "en": "This feature is not available yet.",
+  "ja": "この機能はまだ利用できません。",
+  "ko": "이 기능은 아직 사용할 수 없어요."
+ },
+ "error_too_many_attempts_wait": {
+  "vi": "Bạn thử quá nhiều lần. Chờ một lúc rồi thử lại.",
+  "en": "Too many attempts. Wait a moment and try again.",
+  "ja": "試行回数が多すぎます。しばらく待ってから、もう一度お試しください。",
+  "ko": "시도 횟수가 너무 많아요. 잠시 기다린 후 다시 시도해 주세요."
+ },
+ "error_transfer_ownership_to_someone": {
+  "vi": "Hãy chuyển quyền chủ nhóm cho người khác trước khi rời.",
+  "en": "Transfer ownership to someone else before leaving.",
+  "ja": "退出する前に、所有権を別の人に移してください。",
+  "ko": "나가기 전에 소유권을 다른 사람에게 넘겨 주세요."
+ },
+ "error_wrong_account_or_password": {
+  "vi": "Sai tài khoản hoặc mật khẩu.",
+  "en": "Wrong account or password.",
+  "ja": "アカウントまたはパスワードが違います。",
+  "ko": "계정 또는 비밀번호가 올바르지 않아요."
+ },
+ "error_you_do_not_have": {
+  "vi": "Bạn không có quyền làm việc này.",
+  "en": "You do not have permission to do this.",
+  "ja": "この操作を行う権限がありません。",
+  "ko": "이 작업을 할 권한이 없어요."
+ },
+ "error_your_current_plans_limit": {
+  "vi": "Đã đạt giới hạn của gói hiện tại.",
+  "en": "Your current plan's limit was reached.",
+  "ja": "現在のプランの上限に達しました。",
+  "ko": "현재 요금제의 한도에 도달했어요."
+ },
+ "event_details": {
+  "vi": "Chi tiết sự kiện",
+  "en": "Event details",
+  "ja": "イベントの詳細",
+  "ko": "이벤트 정보"
+ },
+ "event_id": {
+  "vi": "Mã sự kiện",
+  "en": "Event ID",
+  "ja": "イベントID",
+  "ko": "이벤트 ID"
+ },
+ "event_not_found": {
+  "vi": "Không tìm thấy sự kiện",
+  "en": "Event not found",
+  "ja": "イベントが見つかりません",
+  "ko": "이벤트를 찾을 수 없어요"
+ },
+ "every_day": {
+  "vi": "Mỗi ngày",
+  "en": "Every day",
+  "ja": "毎日",
+  "ko": "매일"
+ },
+ "every_value_min": {
+  "vi": "Mỗi %lld phút",
+  "en": "Every %lld min",
+  "ja": "%lld分ごと",
+  "ko": "%lld분마다"
+ },
+ "everyone": {
+  "vi": "Mọi người",
+  "en": "Everyone",
+  "ja": "全員",
+  "ko": "모두"
+ },
+ "everyone_confirmed_or_is": {
+  "vi": "Mọi người đã xác nhận hoặc chưa đến giờ.",
+  "en": "Everyone confirmed or is not due yet.",
+  "ja": "全員が確認済みか、まだ時間前です。",
+  "ko": "모두 확인했거나 아직 시간이 되지 않았어요."
+ },
+ "expired": {
+  "vi": "Đã hết hạn",
+  "en": "Expired",
+  "ja": "期限切れ",
+  "ko": "만료됨"
+ },
+ "expires_in_value_h": {
+  "vi": "Hết hạn sau %lld giờ",
+  "en": "Expires in %lld h",
+  "ja": "あと%lld時間で期限切れ",
+  "ko": "%lld시간 후 만료"
+ },
+ "expires_value": {
+  "vi": "Hết hạn %@",
+  "en": "Expires %@",
+  "ja": "%@まで",
+  "ko": "%@까지"
+ },
+ "export_my_data": {
+  "vi": "Xuất dữ liệu của tôi",
+  "en": "Export my data",
+  "ja": "データを書き出す",
+  "ko": "내 데이터 내보내기"
+ },
+ "extra_large": {
+  "vi": "Rất lớn",
+  "en": "Extra large",
+  "ja": "特大",
+  "ko": "매우 크게"
+ },
+ "family": {
+  "vi": "Gia đình",
+  "en": "Family",
+  "ja": "ファミリー",
+  "ko": "가족"
+ },
+ "family_hug_is_not": {
+  "vi": "Family Hug không phải dịch vụ cấp cứu và không gọi giúp ai. Bạn chỉ nhận tin khi người thân của họ chưa phản hồi.",
+  "en": "Family Hug is not an emergency service and does not call anyone for you. You only get this when their relatives have not replied.",
+  "ja": "Family Hugは緊急サービスではなく、代わりに誰かへ連絡することもありません。家族から返事がないときにだけ、この通知が届きます。",
+  "ko": "Family Hug는 응급 서비스가 아니며 대신 누군가에게 연락하지도 않아요. 가족이 답하지 않을 때만 이 알림을 받아요."
+ },
+ "family_knows_someone_received": {
+  "vi": "Gia đình đã biết có người nhận tin. Việc xác nhận không có nghĩa là bạn phải đến.",
+  "en": "The family knows someone received it. Confirming does not mean you have to go.",
+  "ja": "誰かが受け取ったことが家族に伝わります。確認しても、行かなければならないわけではありません。",
+  "ko": "누군가 받았다는 것을 가족이 알게 돼요. 확인한다고 해서 꼭 가야 하는 것은 아니에요."
+ },
+ "family_name": {
+  "vi": "Tên gia đình",
+  "en": "Family name",
+  "ja": "ファミリー名",
+  "ko": "가족 이름"
+ },
+ "family_notified": {
+  "vi": "Đã báo gia đình",
+  "en": "Family notified",
+  "ja": "家族に通知しました",
+  "ko": "가족에게 알렸어요"
+ },
+ "family_overdue_value": {
+  "vi": "Quá hạn %@ · %@",
+  "en": "Overdue %@ · %@",
+  "ja": "期限切れ %@ · %@",
+  "ko": "기한 지남 %@ · %@"
+ },
+ "family_told_value": {
+  "vi": "Đã báo gia đình, %@",
+  "en": "Family told, %@",
+  "ja": "家族に伝えました、%@",
+  "ko": "가족에게 알렸어요, %@"
+ },
+ "filter": {
+  "vi": "Lọc",
+  "en": "Filter",
+  "ja": "フィルター",
+  "ko": "필터"
+ },
+ "first_number_is_main": {
+  "vi": "Số đầu tiên là số chính: nút Gọi ở màn hình chính sẽ gọi số này.",
+  "en": "The first number is the main one: the Call button on Home dials it.",
+  "ja": "最初の番号がメインです。ホームの「電話」ボタンはこの番号にかけます。",
+  "ko": "첫 번째 번호가 대표 번호예요. 홈의 「전화」 버튼이 이 번호로 걸어요."
+ },
+ "for_safety_please_sign": {
+  "vi": "Vì an toàn, hãy đăng nhập lại.",
+  "en": "For safety, please sign in again.",
+  "ja": "安全のため、もう一度サインインしてください。",
+  "ko": "안전을 위해 다시 로그인해 주세요."
+ },
+ "forgot_password": {
+  "vi": "Quên mật khẩu?",
+  "en": "Forgot password?",
+  "ja": "パスワードをお忘れですか？",
+  "ko": "비밀번호를 잊으셨나요?"
+ },
+ "free": {
+  "vi": "Miễn phí",
+  "en": "Free",
+  "ja": "無料",
+  "ko": "무료"
+ },
+ "friday": {
+  "vi": "Thứ Sáu",
+  "en": "Friday",
+  "ja": "金曜日",
+  "ko": "금요일"
+ },
+ "from": {
+  "vi": "Từ ngày",
+  "en": "From",
+  "ja": "開始",
+  "ko": "시작"
+ },
+ "full_control_invite_permissions": {
+  "vi": "Toàn quyền: mời, phân quyền, lịch, chuyển quyền",
+  "en": "Full control: invite, permissions, routines, transfer",
+  "ja": "フルコントロール：招待、権限、ルーティン、移譲",
+  "ko": "모든 권한: 초대, 권한, 루틴, 소유권 이전"
+ },
+ "get_started": {
+  "vi": "Bắt đầu",
+  "en": "Get started",
+  "ja": "はじめる",
+  "ko": "시작하기"
+ },
+ "give_this_code_to": {
+  "vi": "Đưa mã này cho người đó. Họ nhập mã ở Cài đặt > Tôi là người hỗ trợ gần. Mã dùng một lần, hết hạn sau 7 ngày.",
+  "en": "Give this code to that person. They enter it in Settings > I am a nearby helper. The code works once and expires after 7 days.",
+  "ja": "このコードをその人に伝えてください。「設定」＞「近くの協力者になる」で入力します。コードは1回だけ使え、7日後に期限切れになります。",
+  "ko": "이 코드를 그 사람에게 알려 주세요. 「설정」 > 「나는 근처 도우미예요」에서 입력해요. 코드는 한 번만 쓸 수 있고 7일 후 만료돼요."
+ },
+ "give_up_your_own": {
+  "vi": "Bỏ quyền quản trị của chính bạn?",
+  "en": "Give up your own admin role?",
+  "ja": "自分の管理者の役割を手放しますか？",
+  "ko": "내 관리자 역할을 내려놓을까요?"
+ },
+ "go_back": {
+  "vi": "Quay lại",
+  "en": "Go back",
+  "ja": "戻る",
+  "ko": "뒤로"
+ },
+ "going_to_bed": {
+  "vi": "Chuẩn bị đi ngủ",
+  "en": "Going to bed",
+  "ja": "就寝します",
+  "ko": "잠자리에 들어요"
+ },
+ "good_morning": {
+  "vi": "Chào buổi sáng",
+  "en": "Good morning",
+  "ja": "おはようございます",
+  "ko": "좋은 아침이에요"
+ },
+ "guardian": {
+  "vi": "Người giám hộ",
+  "en": "Guardian",
+  "ja": "保護者",
+  "ko": "보호자"
+ },
+ "hand_family_admin_to": {
+  "vi": "Giao quản trị gia đình cho người khác",
+  "en": "Hand family admin to someone else",
+  "ja": "ファミリーの管理者を別の人に引き継ぐ",
+  "ko": "가족 관리자를 다른 사람에게 넘기기"
+ },
+ "handed_over_to_value": {
+  "vi": "Đã chuyển quyền cho %@. Bạn giờ là thành viên thường.",
+  "en": "Handed over to %@. You are now a regular member.",
+  "ja": "%@に引き継ぎました。あなたは一般メンバーになりました。",
+  "ko": "%@님에게 넘겼어요. 이제 일반 구성원이에요."
+ },
+ "have_account": {
+  "vi": "Đã có tài khoản?",
+  "en": "Have an account?",
+  "ja": "アカウントをお持ちですか？",
+  "ko": "계정이 있으신가요?"
+ },
+ "have_you_arrived": {
+  "vi": "Bạn đã đến nơi chưa?",
+  "en": "Have you arrived?",
+  "ja": "到着しましたか？",
+  "ko": "도착하셨나요?"
+ },
+ "have_you_arrived_at": {
+  "vi": "Con đã đến trường chưa?",
+  "en": "Have you arrived at school?",
+  "ja": "学校に到着しましたか？",
+  "ko": "학교에 도착했나요?"
+ },
+ "have_you_arrived_at_work": {
+  "vi": "Bạn đã đến công ty chưa?",
+  "en": "Have you arrived at work?",
+  "ja": "職場に到着しましたか？",
+  "ko": "직장에 도착하셨나요?"
+ },
+ "have_you_eaten": {
+  "vi": "Bạn đã ăn cơm chưa?",
+  "en": "Have you eaten?",
+  "ja": "食事はしましたか？",
+  "ko": "식사하셨나요?"
+ },
+ "heavy": {
+  "vi": "Nặng",
+  "en": "Heavy",
+  "ja": "重め",
+  "ko": "무겁게"
+ },
+ "help_messages_always_send": {
+  "vi": "Tin Cần giúp luôn gửi xác nhận đã nhận",
+  "en": "Help messages always send a received receipt",
+  "ja": "助けを求めるメッセージには、必ず受信確認が届きます",
+  "ko": "도움 요청 메시지는 항상 수신 확인이 와요"
+ },
+ "help_request_not_found": {
+  "vi": "Không tìm thấy tin cần giúp",
+  "en": "Help request not found",
+  "ja": "助けを求める連絡が見つかりません",
+  "ko": "도움 요청을 찾을 수 없어요"
+ },
+ "help_request_sent_at": {
+  "vi": "Đã gửi Cần giúp lúc %@",
+  "en": "Help request sent at %@",
+  "ja": "%@に助けを求める連絡を送信",
+  "ko": "%@에 도움 요청을 보냈어요"
+ },
+ "help_sos_alerts": {
+  "vi": "Cảnh báo Cần giúp (SOS)",
+  "en": "Help (SOS) alerts",
+  "ja": "助けを求める連絡（SOS）の通知",
+  "ko": "도움 요청(SOS) 알림"
+ },
+ "helpers": {
+  "vi": "Người hỗ trợ",
+  "en": "Helpers",
+  "ja": "協力者",
+  "ko": "도우미"
+ },
+ "helpers_name": {
+  "vi": "Tên người hỗ trợ",
+  "en": "Helper's name",
+  "ja": "協力者の名前",
+  "ko": "도우미 이름"
+ },
+ "hi_value": {
+  "vi": "Chào %@!",
+  "en": "Hi %@!",
+  "ja": "%@さん、こんにちは",
+  "ko": "%@님, 안녕하세요"
+ },
+ "hide_content_on_lock": {
+  "vi": "Ẩn nội dung trên màn hình khóa",
+  "en": "Hide content on the lock screen",
+  "ja": "ロック画面で内容を隠す",
+  "ko": "잠금 화면에서 내용 숨기기"
+ },
+ "history": {
+  "vi": "Lịch sử",
+  "en": "History",
+  "ja": "履歴",
+  "ko": "기록"
+ },
+ "history_kept": {
+  "vi": "Lịch sử lưu",
+  "en": "History kept",
+  "ja": "履歴の保存期間",
+  "ko": "기록 보관"
+ },
+ "history_value": {
+  "vi": "Lịch sử · %@",
+  "en": "History · %@",
+  "ja": "履歴 · %@",
+  "ko": "기록 · %@"
+ },
+ "home": {
+  "vi": "Về nhà",
+  "en": "Home",
+  "ja": "ホーム",
+  "ko": "홈"
+ },
+ "how_do_you_want": {
+  "vi": "Bạn muốn bắt đầu thế nào?",
+  "en": "How do you want to start?",
+  "ja": "どのように始めますか？",
+  "ko": "어떻게 시작할까요?"
+ },
+ "i_already_have_account": {
+  "vi": "Tôi đã có tài khoản",
+  "en": "I already have an account",
+  "ja": "アカウントを持っています",
+  "ko": "이미 계정이 있어요"
+ },
+ "i_am_nearby_helper": {
+  "vi": "Tôi là người hỗ trợ gần",
+  "en": "I am a nearby helper",
+  "ja": "近くの協力者になる",
+  "ko": "나는 근처 도우미예요"
+ },
+ "i_got_message": {
+  "vi": "Tôi đã nhận tin",
+  "en": "I got the message",
+  "ja": "メッセージを受け取りました",
+  "ko": "메시지를 받았어요"
+ },
+ "i_took_my_medicine": {
+  "vi": "Đã uống thuốc",
+  "en": "I took my medicine",
+  "ja": "薬を飲みました",
+  "ko": "약을 먹었어요"
+ },
+ "if_account_exists_instructions": {
+  "vi": "Nếu tài khoản tồn tại, hướng dẫn đã được gửi tới %@.",
+  "en": "If the account exists, instructions were sent to %@.",
+  "ja": "アカウントがある場合は、%@に手順を送信しました。",
+  "ko": "계정이 있다면 %@(으)로 안내를 보냈어요."
+ },
+ "if_family_asks_you": {
+  "vi": "Nếu một gia đình nhờ bạn là người hỗ trợ gần, nhập mã họ đưa. Bạn chỉ nhận cảnh báo khẩn cấp khi người thân của họ chưa phản hồi, và chỉ thấy tên người cần giúp cùng địa chỉ họ ghi. Bạn không thấy thông tin nào khác của gia đình và rời vai trò được bất cứ lúc nào. Đây không phải dịch vụ cấp cứu: hãy gọi 115 nếu thấy nguy hiểm.",
+  "en": "If a family asks you to be a nearby helper, enter the code they gave you. You only get an emergency alert when their relatives have not replied, and you only see the name of the person who needs help and the address they entered. You see nothing else about the family and can leave the role at any time. This is not an emergency service: call 115 if you see danger.",
+  "ja": "ファミリーから近くの協力者になるよう頼まれたら、渡されたコードを入力してください。家族から返事がないときにだけ緊急アラートが届き、見られるのは助けが必要な人の名前と、その人が入力した住所だけです。ファミリーのほかの情報は見えず、役割はいつでも辞められます。これは緊急サービスではありません。危険を感じたら115に電話してください。",
+  "ko": "가족이 근처 도우미가 되어 달라고 부탁하면, 받은 코드를 입력하세요. 가족이 답하지 않을 때만 긴급 알림을 받으며, 도움이 필요한 사람의 이름과 그 사람이 입력한 주소만 볼 수 있어요. 가족의 다른 정보는 볼 수 없고 역할은 언제든 그만둘 수 있어요. 응급 서비스가 아니에요. 위험해 보이면 115에 전화해 주세요."
+ },
+ "if_you_see_danger": {
+  "vi": "Nếu thấy nguy hiểm",
+  "en": "If you see danger",
+  "ja": "危険を感じたら",
+  "ko": "위험해 보이면"
+ },
+ "if_your_relative_has": {
+  "vi": "Nếu người thân không nhận tin sau 3 lần gửi, Family Hug có thể báo người hỗ trợ gần mà bạn chỉ định (hàng xóm, bạn bè). Không dùng vị trí GPS. Chỉ gửi khi người được chăm sóc hoặc người giám hộ đã đồng ý, và tắt được bất cứ lúc nào. Đây không phải dịch vụ cấp cứu: hãy gọi 115 khi cần.",
+  "en": "If your relative has not received the message after 3 sends, Family Hug can alert the nearby helpers you chose (neighbours, friends). No GPS location is used. It only happens when the person cared for or their guardian agreed, and you can turn it off at any time. This is not an emergency service: call 115 when needed.",
+  "ja": "3回送信しても家族がメッセージを受け取らない場合、Family Hugはあなたが選んだ近くの協力者（近所の人や友人）に知らせることができます。GPSの位置情報は使いません。見守られる本人またはその保護者が同意した場合にのみ行われ、いつでもオフにできます。これは緊急サービスではありません。必要なときは115に電話してください。",
+  "ko": "3번 보내도 가족이 메시지를 받지 않으면, Family Hug가 내가 고른 근처 도우미(이웃, 친구)에게 알릴 수 있어요. GPS 위치는 사용하지 않아요. 돌봄을 받는 분 또는 보호자가 동의한 경우에만 작동하며 언제든 끌 수 있어요. 응급 서비스가 아니에요. 필요할 때는 115에 전화해 주세요."
+ },
+ "if_your_relative_is": {
+  "vi": "Nếu người thân đang gặp nguy hiểm, hãy gọi 115 ngay.",
+  "en": "If your relative is in danger, call 115 now.",
+  "ja": "ご家族が危険な状態なら、今すぐ115に電話してください。",
+  "ko": "가족이 위험한 상황이라면 지금 바로 115에 전화해 주세요."
+ },
+ "im_at_school": {
+  "vi": "Đã đến trường",
+  "en": "I'm at school",
+  "ja": "学校にいます",
+  "ko": "학교에 있어요"
+ },
+ "im_at_work": {
+  "vi": "Đã đến công ty",
+  "en": "I'm at work",
+  "ja": "職場にいます",
+  "ko": "직장에 있어요"
+ },
+ "im_home": {
+  "vi": "Đã về nhà",
+  "en": "I'm home",
+  "ja": "家にいます",
+  "ko": "집에 있어요"
+ },
+ "im_ok": {
+  "vi": "Tôi vẫn khỏe",
+  "en": "I'm OK",
+  "ja": "元気です",
+  "ko": "괜찮아요"
+ },
+ "inbox_value_overdue": {
+  "vi": "%lld người quá hạn xác nhận",
+  "en": "%lld overdue",
+  "ja": "%lld件が期限切れ",
+  "ko": "%lld건 기한 지남"
+ },
+ "information_is_not_valid": {
+  "vi": "Thông tin chưa hợp lệ.",
+  "en": "The information is not valid.",
+  "ja": "情報が正しくありません。",
+  "ko": "정보가 올바르지 않아요."
+ },
+ "interface_style": {
+  "vi": "Kiểu giao diện",
+  "en": "Interface style",
+  "ja": "画面スタイル",
+  "ko": "화면 스타일"
+ },
+ "invite_code": {
+  "vi": "Mã mời",
+  "en": "Invite code",
+  "ja": "招待コード",
+  "ko": "초대 코드"
+ },
+ "invite_members": {
+  "vi": "Mời thành viên",
+  "en": "Invite members",
+  "ja": "メンバーを招待",
+  "ko": "구성원 초대"
+ },
+ "invite_relatives_with_code": {
+  "vi": "Mời người thân bằng mã",
+  "en": "Invite relatives with a code",
+  "ja": "コードで家族を招待",
+  "ko": "코드로 가족 초대"
+ },
+ "invite_your_family_first": {
+  "vi": "Hãy mời người thân tham gia trước.",
+  "en": "Invite your family first.",
+  "ja": "先に家族を招待してください。",
+  "ko": "먼저 가족을 초대해 주세요."
+ },
+ "invite_your_family_to": {
+  "vi": "Mời người thân để bắt đầu.",
+  "en": "Invite your family to begin.",
+  "ja": "家族を招待して始めましょう。",
+  "ko": "가족을 초대해서 시작해 보세요."
+ },
+ "it_is_not_your": {
+  "vi": "Không phải lỗi của bạn. Thử lại sau ít phút.",
+  "en": "It is not your fault. Try again in a few minutes.",
+  "ja": "あなたのせいではありません。数分後にもう一度お試しください。",
+  "ko": "잘못이 아니에요. 몇 분 후에 다시 시도해 주세요."
+ },
+ "it_may_have_been": {
+  "vi": "Có thể đã được xử lý hoặc hủy.",
+  "en": "It may have been handled or cancelled.",
+  "ja": "対応済みか、キャンセルされた可能性があります。",
+  "ko": "이미 처리되었거나 취소되었을 수 있어요."
+ },
+ "ive_arrived": {
+  "vi": "Đã đến nơi",
+  "en": "I've arrived",
+  "ja": "到着しました",
+  "ko": "도착했어요"
+ },
+ "ive_eaten": {
+  "vi": "Đã ăn cơm",
+  "en": "I've eaten",
+  "ja": "食事しました",
+  "ko": "식사했어요"
+ },
+ "join_family": {
+  "vi": "Tham gia gia đình",
+  "en": "Join a family",
+  "ja": "ファミリーに参加",
+  "ko": "가족에 참여"
+ },
+ "join_value_on_family": {
+  "vi": "Vào %@ trên Family Hug: %@ (mã %@)",
+  "en": "Join %@ on Family Hug: %@ (code %@)",
+  "ja": "Family Hugで%@に参加しましょう：%@（コード %@）",
+  "ko": "Family Hug에서 %@에 참여하세요: %@ (코드 %@)"
+ },
+ "join_with_code": {
+  "vi": "Tham gia bằng mã",
+  "en": "Join with a code",
+  "ja": "コードで参加",
+  "ko": "코드로 참여"
+ },
+ "joined_at_value": {
+  "vi": "Tham gia lúc %@",
+  "en": "Joined at %@",
+  "ja": "%@に参加",
+  "ko": "%@에 참여함"
+ },
+ "keep": {
+  "vi": "Giữ lại",
+  "en": "Keep",
+  "ja": "残す",
+  "ko": "유지"
+ },
+ "keep_admin_role": {
+  "vi": "Giữ quyền quản trị",
+  "en": "Keep admin role",
+  "ja": "管理者のままにする",
+  "ko": "관리자 역할 유지"
+ },
+ "keep_editing": {
+  "vi": "Tiếp tục sửa",
+  "en": "Keep editing",
+  "ja": "編集を続ける",
+  "ko": "계속 편집"
+ },
+ "kids": {
+  "vi": "Trẻ em",
+  "en": "Kids",
+  "ja": "子ども",
+  "ko": "어린이"
+ },
+ "language": {
+  "vi": "Ngôn ngữ",
+  "en": "Language",
+  "ja": "言語",
+  "ko": "언어"
+ },
+ "language_applies_at_once": {
+  "vi": "Đổi ngay, không cần khởi động lại.",
+  "en": "Applies at once, no restart needed.",
+  "ja": "すぐに反映されます。再起動は不要です。",
+  "ko": "바로 적용돼요. 다시 시작하지 않아도 돼요."
+ },
+ "large": {
+  "vi": "Lớn",
+  "en": "Large",
+  "ja": "大",
+  "ko": "크게"
+ },
+ "largest": {
+  "vi": "Lớn nhất",
+  "en": "Largest",
+  "ja": "最大",
+  "ko": "가장 크게"
+ },
+ "later": {
+  "vi": "Để sau",
+  "en": "Later",
+  "ja": "あとで",
+  "ko": "나중에"
+ },
+ "leave_family": {
+  "vi": "Rời gia đình",
+  "en": "Leave family",
+  "ja": "ファミリーを退出",
+  "ko": "가족 나가기"
+ },
+ "let_family_know_i": {
+  "vi": "Cho người nhà biết tôi đã đọc tin",
+  "en": "Let family know I read messages",
+  "ja": "メッセージを読んだことを家族に伝える",
+  "ko": "메시지를 읽었다고 가족에게 알리기"
+ },
+ "light": {
+  "vi": "Nhẹ",
+  "en": "Light",
+  "ja": "ライト",
+  "ko": "라이트"
+ },
+ "light_vibration_after_confirming": {
+  "vi": "Rung nhẹ sau khi xác nhận hoặc gửi Cần giúp",
+  "en": "A light vibration after confirming or sending Help",
+  "ja": "確認や助けを求める連絡を送ったあとに軽く振動します",
+  "ko": "확인하거나 도움 요청을 보낸 뒤 가볍게 진동해요"
+ },
+ "like_caregiver_plus_adds": {
+  "vi": "Như người chăm sóc, thêm và quản lý hồ sơ trẻ em",
+  "en": "Like a caregiver, plus adds and manages children's profiles",
+  "ja": "ケアする人の権限に加えて、子どものプロフィールを追加・管理できます",
+  "ko": "돌봄 담당자 권한에 더해 어린이 프로필을 추가하고 관리할 수 있어요"
+ },
+ "limits": {
+  "vi": "Giới hạn",
+  "en": "Limits",
+  "ja": "上限",
+  "ko": "한도"
+ },
+ "loading_plan": {
+  "vi": "Đang tải gói…",
+  "en": "Loading plan…",
+  "ja": "プランを読み込み中…",
+  "ko": "요금제를 불러오는 중이에요…"
+ },
+ "make_value_main_number": {
+  "vi": "Đặt %@ làm số chính",
+  "en": "Make %@ the main number",
+  "ja": "%@をメインの番号にする",
+  "ko": "%@ 번호를 대표 번호로 설정"
+ },
+ "manage_family": {
+  "vi": "Quản lý gia đình",
+  "en": "Manage family",
+  "ja": "ファミリーを管理",
+  "ko": "가족 관리"
+ },
+ "manage_subscription_on_app": {
+  "vi": "Quản lý đăng ký trên App Store",
+  "en": "Manage subscription on the App Store",
+  "ja": "App Storeで定期購入を管理",
+  "ko": "App Store에서 구독 관리"
+ },
+ "mark_all_read": {
+  "vi": "Đọc hết",
+  "en": "Mark all read",
+  "ja": "すべて既読にする",
+  "ko": "모두 읽음으로 표시"
+ },
+ "meal": {
+  "vi": "Ăn cơm",
+  "en": "Meal",
+  "ja": "食事",
+  "ko": "식사"
+ },
+ "medicine": {
+  "vi": "Uống thuốc",
+  "en": "Medicine",
+  "ja": "薬",
+  "ko": "약"
+ },
+ "medium": {
+  "vi": "Vừa",
+  "en": "Medium",
+  "ja": "中",
+  "ko": "보통"
+ },
+ "member": {
+  "vi": "Thành viên",
+  "en": "Member",
+  "ja": "メンバー",
+  "ko": "구성원"
+ },
+ "member_details": {
+  "vi": "Chi tiết thành viên",
+  "en": "Member details",
+  "ja": "メンバーの詳細",
+  "ko": "구성원 정보"
+ },
+ "member_not_found": {
+  "vi": "Không tìm thấy thành viên",
+  "en": "Member not found",
+  "ja": "メンバーが見つかりません",
+  "ko": "구성원을 찾을 수 없어요"
+ },
+ "members_you_add": {
+  "vi": "Thành viên bạn thêm",
+  "en": "Members you add",
+  "ja": "追加するメンバー",
+  "ko": "추가하는 구성원"
+ },
+ "mine": {
+  "vi": "Của tôi",
+  "en": "Mine",
+  "ja": "自分",
+  "ko": "내 것"
+ },
+ "mon_fri": {
+  "vi": "Thứ 2 - Thứ 6",
+  "en": "Mon - Fri",
+  "ja": "月〜金",
+  "ko": "월~금"
+ },
+ "monday": {
+  "vi": "Thứ Hai",
+  "en": "Monday",
+  "ja": "月曜日",
+  "ko": "월요일"
+ },
+ "more_members_more_families": {
+  "vi": "Thêm thành viên, nhiều gia đình và lưu lịch sử lâu hơn.",
+  "en": "More members, more families and longer history.",
+  "ja": "メンバーやファミリーを増やし、履歴をより長く保存できます。",
+  "ko": "구성원과 가족을 더 늘리고 기록을 더 오래 보관할 수 있어요."
+ },
+ "mutes_reminders_and_overdue": {
+  "vi": "Tắt nhắc và quá hạn, SOS vẫn báo",
+  "en": "Mutes reminders and overdue; SOS still alerts",
+  "ja": "リマインダーと期限切れの通知を止めます。SOSは引き続き通知されます",
+  "ko": "알림과 기한 지남 알림을 꺼요. SOS는 계속 알려요"
+ },
+ "name": {
+  "vi": "Tên",
+  "en": "Name",
+  "ja": "名前",
+  "ko": "이름"
+ },
+ "name_can_be_at": {
+  "vi": "Tên tối đa 40 ký tự",
+  "en": "Name can be at most 40 characters",
+  "ja": "名前は40文字までです",
+  "ko": "이름은 최대 40자예요"
+ },
+ "name_family_at_least": {
+  "vi": "Đặt tên gia đình (ít nhất 2 ký tự)",
+  "en": "Name the family (at least 2 characters)",
+  "ja": "ファミリー名を付けてください（2文字以上）",
+  "ko": "가족 이름을 정해 주세요(2자 이상)"
+ },
+ "nav_home": {
+  "vi": "Trang chủ",
+  "en": "Home",
+  "ja": "ホーム",
+  "ko": "홈"
+ },
+ "nearby_helpers": {
+  "vi": "Người hỗ trợ gần",
+  "en": "Nearby helpers",
+  "ja": "近くの協力者",
+  "ko": "근처 도우미"
+ },
+ "need_help": {
+  "vi": "Cần giúp",
+  "en": "Need help",
+  "ja": "助けが必要",
+  "ko": "도움 필요"
+ },
+ "needs_help": {
+  "vi": "đang cần giúp",
+  "en": "needs help",
+  "ja": "助けが必要です",
+  "ko": "도움이 필요해요"
+ },
+ "new_code": {
+  "vi": "Tạo mã mới",
+  "en": "New code",
+  "ja": "新しいコード",
+  "ko": "새 코드"
+ },
+ "new_routine": {
+  "vi": "Tạo lịch",
+  "en": "New routine",
+  "ja": "新しいルーティン",
+  "ko": "새 루틴"
+ },
+ "no_account": {
+  "vi": "Chưa có tài khoản?",
+  "en": "No account?",
+  "ja": "アカウントがありませんか？",
+  "ko": "계정이 없으신가요?"
+ },
+ "no_activity_yet": {
+  "vi": "Chưa có hoạt động nào",
+  "en": "No activity yet",
+  "ja": "まだ履歴がありません",
+  "ko": "아직 활동이 없어요"
+ },
+ "no_activity_yet_for": {
+  "vi": "Chưa có hoạt động của %@",
+  "en": "No activity yet for %@",
+  "ja": "%@のアクティビティはまだありません",
+  "ko": "%@님의 활동이 아직 없어요"
+ },
+ "no_check_in_routine": {
+  "vi": "Chưa có lịch xác nhận",
+  "en": "No check-in routine",
+  "ja": "チェックインのルーティンがありません",
+  "ko": "체크인 루틴이 없어요"
+ },
+ "no_connection": {
+  "vi": "Không có kết nối",
+  "en": "No connection",
+  "ja": "接続がありません",
+  "ko": "연결 없음"
+ },
+ "no_contacts": {
+  "vi": "Chưa có liên hệ",
+  "en": "No contacts",
+  "ja": "連絡先がありません",
+  "ko": "연락처가 없어요"
+ },
+ "no_contacts_yet_add": {
+  "vi": "Chưa có liên hệ nào. Thêm ít nhất một người để nút Gọi hoạt động.",
+  "en": "No contacts yet. Add at least one so the Call button works.",
+  "ja": "連絡先がまだありません。「電話」ボタンを使えるよう、1件以上追加してください。",
+  "ko": "연락처가 아직 없어요. 「전화」 버튼을 쓰려면 하나 이상 추가해 주세요."
+ },
+ "no_invitations": {
+  "vi": "Chưa có lời mời",
+  "en": "No invitations",
+  "ja": "招待はありません",
+  "ko": "초대가 없어요"
+ },
+ "no_members_yet": {
+  "vi": "Chưa có thành viên",
+  "en": "No members yet",
+  "ja": "メンバーはまだいません",
+  "ko": "구성원이 아직 없어요"
+ },
+ "no_members_yet_invite": {
+  "vi": "Chưa có thành viên. Hãy mời người thân tham gia.",
+  "en": "No members yet. Invite your family.",
+  "ja": "メンバーはまだいません。家族を招待してください。",
+  "ko": "구성원이 아직 없어요. 가족을 초대해 주세요."
+ },
+ "no_new_messages": {
+  "vi": "Không có tin mới",
+  "en": "No new messages",
+  "ja": "新しいメッセージはありません",
+  "ko": "새 메시지가 없어요"
+ },
+ "no_one_has_confirmed": {
+  "vi": "Chưa có ai xác nhận.",
+  "en": "No one has confirmed yet.",
+  "ja": "まだ誰も確認していません。",
+  "ko": "아직 아무도 확인하지 않았어요."
+ },
+ "no_one_has_confirmed_today": {
+  "vi": "Chưa có ai xác nhận hôm nay.",
+  "en": "No one has confirmed today.",
+  "ja": "今日はまだ誰も確認していません。",
+  "ko": "오늘은 아직 아무도 확인하지 않았어요."
+ },
+ "no_one_to_transfer": {
+  "vi": "Chưa có ai để chuyển",
+  "en": "No one to transfer to",
+  "ja": "引き継げる人がいません",
+  "ko": "넘길 수 있는 사람이 없어요"
+ },
+ "no_permission": {
+  "vi": "Không có quyền",
+  "en": "No permission",
+  "ja": "権限がありません",
+  "ko": "권한 없음"
+ },
+ "no_plan_to_restore": {
+  "vi": "Không tìm thấy gói nào để khôi phục trên Apple ID này.",
+  "en": "No plan to restore was found on this Apple ID.",
+  "ja": "このApple IDで復元できるプランは見つかりませんでした。",
+  "ko": "이 Apple ID에서 복원할 요금제를 찾지 못했어요."
+ },
+ "no_plans_to_buy": {
+  "vi": "Chưa có gói để mua",
+  "en": "No plans to buy yet",
+  "ja": "購入できるプランはまだありません",
+  "ko": "구매할 수 있는 요금제가 아직 없어요"
+ },
+ "no_routines_here": {
+  "vi": "Không có lịch nào",
+  "en": "No routines here",
+  "ja": "ここにルーティンはありません",
+  "ko": "여기에는 루틴이 없어요"
+ },
+ "no_routines_yet": {
+  "vi": "Chưa có lịch nào",
+  "en": "No routines yet",
+  "ja": "ルーティンはまだありません",
+  "ko": "루틴이 아직 없어요"
+ },
+ "nobody_has_acknowledged_yet": {
+  "vi": "Chưa ai xác nhận đã nhận.",
+  "en": "Nobody has acknowledged yet.",
+  "ja": "まだ誰も受け取っていません。",
+  "ko": "아직 아무도 받지 않았어요."
+ },
+ "nobody_has_acknowledged_yet_call": {
+  "vi": "Chưa ai xác nhận đã nhận tin. Hãy gọi ngay nếu cần.",
+  "en": "Nobody has acknowledged yet. Call right away if needed.",
+  "ja": "まだ誰も受け取っていません。必要ならすぐに電話してください。",
+  "ko": "아직 아무도 받지 않았어요. 필요하면 바로 전화해 주세요."
+ },
+ "nobody_has_confirmed_reading": {
+  "vi": "Chưa ai xác nhận đã đọc. Hãy gọi trực tiếp.",
+  "en": "Nobody has confirmed reading it. Please call directly.",
+  "ja": "読んだと確認した人はまだいません。直接電話してください。",
+  "ko": "읽었다고 확인한 사람이 아직 없어요. 직접 전화해 주세요."
+ },
+ "nobody_is_overdue": {
+  "vi": "Không có ai quá hạn",
+  "en": "Nobody is overdue",
+  "ja": "期限切れの人はいません",
+  "ko": "기한이 지난 사람이 없어요"
+ },
+ "nobody_yet_add_someone": {
+  "vi": "Chưa có ai. Thêm người sống gần nhà để họ nhận cảnh báo khi cần.",
+  "en": "Nobody yet. Add someone who lives nearby so they get an alert when needed.",
+  "ja": "まだ誰もいません。必要なときに通知が届くよう、近くに住む人を追加してください。",
+  "ko": "아직 아무도 없어요. 필요할 때 알림을 받을 수 있도록 가까이 사는 사람을 추가해 주세요."
+ },
+ "not_agreed": {
+  "vi": "Chưa đồng ý",
+  "en": "Not agreed",
+  "ja": "未同意",
+  "ko": "동의 안 함"
+ },
+ "not_available_in_native": {
+  "vi": "Chưa chuyển sang native.",
+  "en": "Not available in the native app yet.",
+  "ja": "ネイティブアプリではまだ利用できません。",
+  "ko": "네이티브 앱에서는 아직 사용할 수 없어요."
+ },
+ "not_confirmed_does_not": {
+  "vi": "Chưa xác nhận không có nghĩa là có sự cố. Hãy gọi để hỏi thăm.",
+  "en": "Not confirmed does not mean something is wrong. Call to check in.",
+  "ja": "未確認でも、何かあったとは限りません。電話して様子を確認してください。",
+  "ko": "확인하지 않았다고 해서 무슨 일이 있는 것은 아니에요. 전화해서 안부를 확인해 주세요."
+ },
+ "not_due_yet": {
+  "vi": "Chưa đến giờ",
+  "en": "Not due yet",
+  "ja": "まだ時間前です",
+  "ko": "아직 시간이 되지 않았어요"
+ },
+ "not_due_yet_no": {
+  "vi": "Chưa đến giờ. Chưa cần xác nhận lúc này.",
+  "en": "Not due yet. No need to confirm right now.",
+  "ja": "まだ時間前です。今は確認しなくて大丈夫です。",
+  "ko": "아직 시간이 되지 않았어요. 지금은 확인하지 않아도 돼요."
+ },
+ "not_found": {
+  "vi": "Không tìm thấy",
+  "en": "Not found",
+  "ja": "見つかりません",
+  "ko": "찾을 수 없어요"
+ },
+ "not_replacement_for_emergency": {
+  "vi": "Không thay thế dịch vụ cấp cứu. Nguy hiểm: gọi 115.",
+  "en": "Not a replacement for emergency services. In danger: call 115.",
+  "ja": "緊急サービスの代わりにはなりません。危険なときは115に電話してください。",
+  "ko": "응급 서비스를 대신하지 않아요. 위험할 때는 115에 전화해 주세요."
+ },
+ "not_sent_to_your": {
+  "vi": "Chưa gửi tới gia đình. Sẽ gửi lại khi có mạng.",
+  "en": "Not sent to your family yet. It will be sent when you are back online.",
+  "ja": "まだ家族に送信されていません。オンラインに戻ったら送信します。",
+  "ko": "아직 가족에게 보내지 않았어요. 온라인이 되면 보낼게요."
+ },
+ "not_sent_try_again": {
+  "vi": "Chưa gửi được. Thử lại",
+  "en": "Not sent. Try again",
+  "ja": "送信できませんでした。もう一度お試しください",
+  "ko": "보내지 못했어요. 다시 시도해 주세요"
+ },
+ "not_sent_will_be": {
+  "vi": "Chưa gửi được, sẽ gửi lại khi có mạng",
+  "en": "Not sent, will be sent again when online",
+  "ja": "送信できませんでした。オンラインになったら再送します",
+  "ko": "보내지 못했어요. 온라인이 되면 다시 보낼게요"
+ },
+ "not_time_yet": {
+  "vi": "Chưa đến giờ.",
+  "en": "Not time yet.",
+  "ja": "まだ時間ではありません。",
+  "ko": "아직 시간이 아니에요."
+ },
+ "not_time_yet_opens": {
+  "vi": "Chưa đến giờ, mở lúc %@",
+  "en": "Not time yet, opens at %@",
+  "ja": "まだ時間ではありません。%@になったら開きます",
+  "ko": "아직 시간이 아니에요. %@에 열려요"
+ },
+ "not_you_ask_manager": {
+  "vi": "Không phải bạn? Hỏi người quản lý tạo mã khác.",
+  "en": "Not you? Ask the manager for another code.",
+  "ja": "あなたではありませんか？管理者に別のコードを頼んでください。",
+  "ko": "본인이 아닌가요? 관리자에게 다른 코드를 요청해 주세요."
+ },
+ "nothing_is_waiting": {
+  "vi": "Không còn yêu cầu nào đang chờ.",
+  "en": "Nothing is waiting.",
+  "ja": "待機中のものはありません。",
+  "ko": "기다리고 있는 항목이 없어요."
+ },
+ "nothing_to_confirm_right": {
+  "vi": "Chưa có việc cần xác nhận lúc này.",
+  "en": "Nothing to confirm right now.",
+  "ja": "今、確認するものはありません。",
+  "ko": "지금 확인할 것이 없어요."
+ },
+ "nothing_was_changed": {
+  "vi": "Chưa thay đổi gì.",
+  "en": "Nothing was changed.",
+  "ja": "何も変更されていません。",
+  "ko": "변경된 것이 없어요."
+ },
+ "nothing_was_saved": {
+  "vi": "Chưa lưu gì.",
+  "en": "Nothing was saved.",
+  "ja": "何も保存されていません。",
+  "ko": "저장된 것이 없어요."
+ },
+ "notification_not_found": {
+  "vi": "Không tìm thấy thông báo",
+  "en": "Notification not found",
+  "ja": "通知が見つかりません",
+  "ko": "알림을 찾을 수 없어요"
+ },
+ "notification_settings": {
+  "vi": "Cài đặt thông báo",
+  "en": "Notification settings",
+  "ja": "通知設定",
+  "ko": "알림 설정"
+ },
+ "notifications": {
+  "vi": "Thông báo",
+  "en": "Notifications",
+  "ja": "通知",
+  "ko": "알림"
+ },
+ "notifications_for_this_person": {
+  "vi": "Thông báo cho người này",
+  "en": "Notifications for this person",
+  "ja": "この人についての通知",
+  "ko": "이 사람에 대한 알림"
+ },
+ "notifications_on": {
+  "vi": "Đã bật thông báo",
+  "en": "Notifications on",
+  "ja": "通知オン",
+  "ko": "알림 켜짐"
+ },
+ "notifications_only_show_family": {
+  "vi": "Thông báo chỉ hiện \"Family Hug\" cho đến khi bạn mở khóa",
+  "en": "Notifications only show \"Family Hug\" until you unlock",
+  "ja": "ロック解除するまで、通知には「Family Hug」とだけ表示されます",
+  "ko": "잠금을 풀 때까지 알림에는 「Family Hug」만 표시돼요"
+ },
+ "notifies_admin": {
+  "vi": "báo quản trị viên",
+  "en": "notifies the admin",
+  "ja": "管理者に通知します",
+  "ko": "관리자에게 알려요"
+ },
+ "one_tap_is_enough": {
+  "vi": "Một chạm là đủ",
+  "en": "One tap is enough",
+  "ja": "1回のタップで十分です",
+  "ko": "한 번만 탭하면 돼요"
+ },
+ "one_tap_peace_mind": {
+  "vi": "Một chạm, cả nhà yên tâm",
+  "en": "One tap, peace of mind",
+  "ja": "ワンタップで安心",
+  "ko": "한 번 탭으로 안심"
+ },
+ "one_time_code_no": {
+  "vi": "Một mã dùng một lần, không cần mật khẩu",
+  "en": "A one-time code, no password needed",
+  "ja": "1回限りのコードで、パスワードは不要です",
+  "ko": "일회용 코드로 비밀번호가 필요 없어요"
+ },
+ "only_alert_when_attention": {
+  "vi": "Chỉ báo khi cần chú ý và khi có SOS (khuyên dùng)",
+  "en": "Only alert when attention is needed and for SOS (recommended)",
+  "ja": "対応が必要なときとSOSのときだけ通知（おすすめ）",
+  "ko": "확인이 필요할 때와 SOS일 때만 알림(권장)"
+ },
+ "only_owner_can_change": {
+  "vi": "Chỉ chủ nhóm đổi được vai trò.",
+  "en": "Only the owner can change roles.",
+  "ja": "役割を変更できるのはオーナーだけです。",
+  "ko": "역할은 소유자만 바꿀 수 있어요."
+ },
+ "only_owner_or_guardian": {
+  "vi": "Chỉ chủ nhóm hoặc người giám hộ mời được người thân.",
+  "en": "Only the owner or a guardian can invite relatives.",
+  "ja": "家族を招待できるのは、オーナーまたは保護者だけです。",
+  "ko": "가족은 소유자 또는 보호자만 초대할 수 있어요."
+ },
+ "only_owner_or_guardian_can": {
+  "vi": "Chỉ chủ nhóm hoặc người giám hộ tạo được mã đăng nhập.",
+  "en": "Only the owner or a guardian can make a sign-in code.",
+  "ja": "サインインコードを作れるのは、オーナーまたは保護者だけです。",
+  "ko": "로그인 코드는 소유자 또는 보호자만 만들 수 있어요."
+ },
+ "only_owner_or_guardian_can_change": {
+  "vi": "Chỉ chủ nhóm hoặc người giám hộ đổi được kiểu của người khác.",
+  "en": "Only the owner or a guardian can change someone else's style.",
+  "ja": "ほかの人のスタイルを変更できるのは、オーナーまたは保護者だけです。",
+  "ko": "다른 사람의 스타일은 소유자 또는 보호자만 바꿀 수 있어요."
+ },
+ "only_when_your_relative": {
+  "vi": "Chỉ khi người thân chưa nhận tin sau lần gửi thứ 3",
+  "en": "Only when your relative has not received it after the 3rd send",
+  "ja": "3回目を送信しても家族が受け取っていない場合のみ",
+  "ko": "세 번째로 보내도 가족이 받지 않았을 때만"
+ },
+ "open_family_hug_on": {
+  "vi": "Mở Family Hug trên máy của %@, chọn \"Đăng nhập bằng mã\" rồi nhập số này. Không cần email hay mật khẩu.",
+  "en": "Open Family Hug on %@'s device, choose \"Sign in with a code\" and enter this number. No email or password needed.",
+  "ja": "%@さんの端末でFamily Hugを開き、「コードでサインイン」を選んでこの番号を入力してください。メールアドレスもパスワードも不要です。",
+  "ko": "%@님의 기기에서 Family Hug를 열고 「코드로 로그인」을 선택한 뒤 이 번호를 입력하세요. 이메일과 비밀번호는 필요 없어요."
+ },
+ "opens_at_value": {
+  "vi": "Mở lúc %@",
+  "en": "Opens at %@",
+  "ja": "%@に開きます",
+  "ko": "%@에 열려요"
+ },
+ "or_scan_qr_code": {
+  "vi": "Hoặc quét mã QR bằng camera điện thoại rồi mở liên kết.",
+  "en": "Or scan the QR code with the phone camera and open the link.",
+  "ja": "または、スマートフォンのカメラでQRコードを読み取り、リンクを開いてください。",
+  "ko": "또는 휴대폰 카메라로 QR 코드를 스캔해서 링크를 열어 주세요."
+ },
+ "other_time": {
+  "vi": "Giờ khác",
+  "en": "Other time",
+  "ja": "別の時間",
+  "ko": "다른 시간"
+ },
+ "overdue": {
+  "vi": "Quá hạn",
+  "en": "Overdue",
+  "ja": "期限切れ",
+  "ko": "기한 지남"
+ },
+ "overdue_after": {
+  "vi": "Quá hạn sau",
+  "en": "Overdue after",
+  "ja": "期限切れになるまで",
+  "ko": "기한 지남 기준"
+ },
+ "overdue_alerts": {
+  "vi": "Cảnh báo quá hạn",
+  "en": "Overdue alerts",
+  "ja": "期限切れの通知",
+  "ko": "기한 지남 알림"
+ },
+ "overdue_longest_first": {
+  "vi": "Quá hạn, lâu nhất lên đầu",
+  "en": "Overdue, longest first",
+  "ja": "期限切れ、長い順",
+  "ko": "기한 지남, 오래된 순"
+ },
+ "overdue_since_value": {
+  "vi": "Quá hạn từ %@",
+  "en": "Overdue since %@",
+  "ja": "%@から期限切れ",
+  "ko": "%@부터 기한 지남"
+ },
+ "overdue_value": {
+  "vi": "Quá hạn %lld",
+  "en": "Overdue %lld",
+  "ja": "期限切れ %lld",
+  "ko": "기한 지남 %lld"
+ },
+ "owner": {
+  "vi": "Chủ nhóm",
+  "en": "Owner",
+  "ja": "オーナー",
+  "ko": "소유자"
+ },
+ "paid_through_your_apple": {
+  "vi": "Thanh toán qua Apple ID. Gói tự gia hạn trừ khi bạn tắt ít nhất 24 giờ trước khi hết kỳ.",
+  "en": "Paid through your Apple ID. The plan renews automatically unless you turn it off at least 24 hours before the period ends.",
+  "ja": "お支払いはApple IDを通じて行われます。期間終了の24時間前までにオフにしない限り、プランは自動的に更新されます。",
+  "ko": "결제는 Apple ID로 이루어져요. 기간이 끝나기 24시간 전까지 해지하지 않으면 요금제가 자동으로 갱신돼요."
+ },
+ "password": {
+  "vi": "Mật khẩu",
+  "en": "Password",
+  "ja": "パスワード",
+  "ko": "비밀번호"
+ },
+ "password_needs_at_least": {
+  "vi": "Mật khẩu cần ít nhất 8 ký tự",
+  "en": "Password needs at least 8 characters",
+  "ja": "パスワードは8文字以上にしてください",
+  "ko": "비밀번호는 8자 이상이어야 해요"
+ },
+ "password_recovery_is_not": {
+  "vi": "Khôi phục mật khẩu chưa khả dụng. Hãy liên hệ người quản lý.",
+  "en": "Password recovery is not available yet. Contact the family manager.",
+  "ja": "パスワードの再設定はまだ利用できません。ファミリーの管理者に連絡してください。",
+  "ko": "비밀번호 복구는 아직 사용할 수 없어요. 가족 관리자에게 연락해 주세요."
+ },
+ "past_scheduled_time_not": {
+  "vi": "Quá hạn so với giờ hẹn. Chưa xác nhận không có nghĩa là có sự cố, hãy gọi để hỏi thăm.",
+  "en": "Past the scheduled time. Not confirmed does not mean something is wrong; call to check in.",
+  "ja": "予定の時間を過ぎました。未確認でも、何かあったとは限りません。電話して様子を確認してください。",
+  "ko": "예정 시간이 지났어요. 확인하지 않았다고 해서 무슨 일이 있는 것은 아니에요. 전화해서 안부를 확인해 주세요."
+ },
+ "pause": {
+  "vi": "Tạm dừng",
+  "en": "Pause",
+  "ja": "一時停止",
+  "ko": "일시 중지"
+ },
+ "paused_from_value_to": {
+  "vi": "Tạm dừng từ %@ đến %@",
+  "en": "Paused from %@ to %@",
+  "ja": "%@から%@まで一時停止",
+  "ko": "%@부터 %@까지 일시 중지"
+ },
+ "paused_no_reminders_never": {
+  "vi": "Tạm dừng: không nhắc, không tính quá hạn",
+  "en": "Paused: no reminders, never overdue",
+  "ja": "一時停止中：リマインダーなし、期限切れにもなりません",
+  "ko": "일시 중지됨: 알림 없음, 기한 지남도 없음"
+ },
+ "paused_today": {
+  "vi": "Tạm dừng hôm nay",
+  "en": "Paused today",
+  "ja": "今日は一時停止中",
+  "ko": "오늘 일시 중지됨"
+ },
+ "paused_until_resumed": {
+  "vi": "Tạm dừng đến khi bật lại",
+  "en": "Paused until resumed",
+  "ja": "再開するまで一時停止中",
+  "ko": "다시 시작할 때까지 일시 중지됨"
+ },
+ "paused_until_value": {
+  "vi": "Tạm dừng đến %@",
+  "en": "Paused until %@",
+  "ja": "%@まで一時停止中",
+  "ko": "%@까지 일시 중지됨"
+ },
+ "people_who_have_not": {
+  "vi": "Người chưa tham gia sẽ không dùng được mã này nữa.",
+  "en": "People who have not joined yet will no longer be able to use this code.",
+  "ja": "まだ参加していない人は、このコードを使えなくなります。",
+  "ko": "아직 참여하지 않은 사람은 더 이상 이 코드를 사용할 수 없어요."
+ },
+ "permission_not_granted_open": {
+  "vi": "Chưa được cấp quyền. Mở Cài đặt của máy để bật.",
+  "en": "Permission not granted. Open device Settings to turn it on.",
+  "ja": "許可されていません。端末の設定を開いてオンにしてください。",
+  "ko": "권한이 허용되지 않았어요. 기기 설정을 열어서 켜 주세요."
+ },
+ "permissions": {
+  "vi": "Phân quyền",
+  "en": "Permissions",
+  "ja": "権限",
+  "ko": "권한"
+ },
+ "permissions_and_style": {
+  "vi": "Quyền và giao diện",
+  "en": "Permissions and style",
+  "ja": "権限とスタイル",
+  "ko": "권한과 스타일"
+ },
+ "personal_setup": {
+  "vi": "Thiết lập cá nhân",
+  "en": "Personal setup",
+  "ja": "個人設定",
+  "ko": "개인 설정"
+ },
+ "phone_number": {
+  "vi": "Số điện thoại",
+  "en": "Phone number",
+  "ja": "電話番号",
+  "ko": "전화번호"
+ },
+ "phone_number_has_10": {
+  "vi": "Số điện thoại gồm 10 số, bắt đầu bằng 0",
+  "en": "Phone number has 10 digits and starts with 0",
+  "ja": "電話番号は10桁で、0から始まります",
+  "ko": "전화번호는 10자리이고 0으로 시작해요"
+ },
+ "phone_number_optional": {
+  "vi": "Số điện thoại (không bắt buộc)",
+  "en": "Phone number (optional)",
+  "ja": "電話番号（任意）",
+  "ko": "전화번호(선택)"
+ },
+ "phone_stays_on_this_phone": {
+  "vi": "Số điện thoại chỉ lưu trên máy này, máy chủ chưa có chỗ lưu số này.",
+  "en": "The phone number is kept on this phone only. The server has no place to store it yet.",
+  "ja": "電話番号はこの端末にだけ保存されます。サーバーにはまだ保存先がありません。",
+  "ko": "전화번호는 이 휴대폰에만 저장돼요. 서버에는 아직 저장할 곳이 없어요."
+ },
+ "pick_at_least_one": {
+  "vi": "Chọn ít nhất một ngày",
+  "en": "Pick at least one day",
+  "ja": "曜日を1つ以上選んでください",
+  "ko": "요일을 하나 이상 선택해 주세요"
+ },
+ "pick_at_least_one_person": {
+  "vi": "Chọn ít nhất một người",
+  "en": "Pick at least one person",
+  "ja": "1人以上選んでください",
+  "ko": "한 사람 이상 선택해 주세요"
+ },
+ "pick_dates": {
+  "vi": "Chọn ngày…",
+  "en": "Pick dates…",
+  "ja": "日付を選ぶ…",
+  "ko": "날짜 선택…"
+ },
+ "pick_style_for_value": {
+  "vi": "Chọn kiểu hợp với %@. Người đó có thể tự đổi lại trong Cá nhân.",
+  "en": "Pick a style for %@. They can change it later in Profile.",
+  "ja": "%@さんのスタイルを選んでください。あとでプロフィールから変更できます。",
+  "ko": "%@님의 스타일을 선택해 주세요. 나중에 프로필에서 바꿀 수 있어요."
+ },
+ "pick_style_that_suits": {
+  "vi": "Chọn kiểu hợp với bạn. Đổi ngay, không cần khởi động lại.",
+  "en": "Pick the style that suits you. It changes right away.",
+  "ja": "合うスタイルを選んでください。すぐに反映されます。",
+  "ko": "맞는 스타일을 선택해 주세요. 바로 적용돼요."
+ },
+ "plan": {
+  "vi": "Gói dịch vụ",
+  "en": "Plan",
+  "ja": "プラン",
+  "ko": "요금제"
+ },
+ "plan_limit_reached": {
+  "vi": "Đã đạt giới hạn gói",
+  "en": "Plan limit reached",
+  "ja": "プランの上限に達しました",
+  "ko": "요금제 한도에 도달했어요"
+ },
+ "plan_unlimited": {
+  "vi": "Không giới hạn",
+  "en": "Unlimited",
+  "ja": "無制限",
+  "ko": "제한 없음"
+ },
+ "plans_will_show_here": {
+  "vi": "Các gói sẽ hiện ở đây khi có trên App Store.",
+  "en": "Plans will show here once they are on the App Store.",
+  "ja": "プランは、App Storeで利用できるようになるとここに表示されます。",
+  "ko": "요금제는 App Store에서 이용할 수 있게 되면 여기에 표시돼요."
+ },
+ "preview": {
+  "vi": "Xem trước",
+  "en": "Preview",
+  "ja": "プレビュー",
+  "ko": "미리보기"
+ },
+ "preview_only_nothing_is": {
+  "vi": "Chỉ xem trước, không gửi thật.",
+  "en": "Preview only, nothing is sent.",
+  "ja": "プレビューのみです。何も送信されません。",
+  "ko": "미리보기예요. 아무것도 보내지지 않아요."
+ },
+ "preview_text_are_you": {
+  "vi": "Chữ xem trước: Hôm nay bà có khỏe không?",
+  "en": "Preview text: Are you well today?",
+  "ja": "プレビュー：今日はお元気ですか？",
+  "ko": "미리보기: 오늘 잘 지내고 계신가요?"
+ },
+ "privacy": {
+  "vi": "Quyền riêng tư",
+  "en": "Privacy",
+  "ja": "プライバシー",
+  "ko": "개인정보"
+ },
+ "purchase_could_not_be": {
+  "vi": "Không xác minh được giao dịch. Bạn chưa bị tính phí.",
+  "en": "The purchase could not be verified. You have not been charged.",
+  "ja": "購入を確認できませんでした。請求はされていません。",
+  "ko": "구매를 확인하지 못했어요. 결제되지 않았어요."
+ },
+ "purchase_is_waiting_for": {
+  "vi": "Giao dịch đang chờ phê duyệt. Gói sẽ cập nhật khi được duyệt.",
+  "en": "The purchase is waiting for approval. The plan updates once approved.",
+  "ja": "購入は承認待ちです。承認されるとプランが更新されます。",
+  "ko": "구매가 승인을 기다리고 있어요. 승인되면 요금제가 업데이트돼요."
+ },
+ "qr_code_to_join": {
+  "vi": "Mã QR mời vào %@",
+  "en": "QR code to join %@",
+  "ja": "%@に参加するためのQRコード",
+  "ko": "%@ 참여용 QR 코드"
+ },
+ "question_placeholder": {
+  "vi": "Ví dụ: Bạn đã ăn sáng chưa?",
+  "en": "e.g. Have you had breakfast?",
+  "ja": "例：朝ごはんは食べましたか？",
+  "ko": "예: 아침 식사는 하셨나요?"
+ },
+ "quiet_hours_22_00": {
+  "vi": "Giờ yên tĩnh 22:00 - 06:00",
+  "en": "Quiet hours 22:00 - 06:00",
+  "ja": "おやすみ時間 22:00〜06:00",
+  "ko": "방해 금지 시간 22:00~06:00"
+ },
+ "received_at_value": {
+  "vi": "Đã nhận lúc %@",
+  "en": "Received at %@",
+  "ja": "%@に受信",
+  "ko": "%@에 받음"
+ },
+ "received_by": {
+  "vi": "Đã nhận bởi",
+  "en": "Received by",
+  "ja": "受け取った人",
+  "ko": "받은 사람"
+ },
+ "receives_news_value": {
+  "vi": "Người nhận tin: %@",
+  "en": "Receives the news: %@",
+  "ja": "通知を受け取る人：%@",
+  "ko": "알림을 받는 사람: %@"
+ },
+ "recent_activity": {
+  "vi": "Hoạt động gần đây",
+  "en": "Recent activity",
+  "ja": "最近のアクティビティ",
+  "ko": "최근 활동"
+ },
+ "recipients": {
+  "vi": "Người nhận",
+  "en": "Recipients",
+  "ja": "通知先",
+  "ko": "받는 사람"
+ },
+ "recover_password": {
+  "vi": "Khôi phục mật khẩu",
+  "en": "Recover password",
+  "ja": "パスワードを再設定",
+  "ko": "비밀번호 복구"
+ },
+ "reduce_motion": {
+  "vi": "Giảm chuyển động",
+  "en": "Reduce motion",
+  "ja": "視差効果を減らす",
+  "ko": "움직임 줄이기"
+ },
+ "relative_sent_you_code": {
+  "vi": "Người thân đã gửi mã hoặc mã QR cho bạn",
+  "en": "A relative sent you a code or QR code",
+  "ja": "家族からコードまたはQRコードが届きました",
+  "ko": "가족이 코드 또는 QR 코드를 보냈어요"
+ },
+ "remind": {
+  "vi": "Nhắc",
+  "en": "Remind",
+  "ja": "リマインド",
+  "ko": "알림 보내기"
+ },
+ "remind_again_if_not": {
+  "vi": "Nhắc lại nếu chưa xác nhận",
+  "en": "Remind again if not confirmed",
+  "ja": "未確認ならもう一度リマインド",
+  "ko": "확인하지 않으면 다시 알림"
+ },
+ "remind_once_only": {
+  "vi": "Chỉ nhắc 1 lần",
+  "en": "Remind once only",
+  "ja": "リマインドは1回だけ",
+  "ko": "알림은 한 번만"
+ },
+ "remind_reminder": {
+  "vi": "Nhắc nhở",
+  "en": "Remind",
+  "ja": "リマインド",
+  "ko": "알림"
+ },
+ "remind_value": {
+  "vi": "Nhắc %@",
+  "en": "Remind %@",
+  "ja": "%@にリマインド",
+  "ko": "%@님에게 알림"
+ },
+ "reminded_at_value": {
+  "vi": "Đã nhắc lúc %@",
+  "en": "Reminded at %@",
+  "ja": "%@にリマインド済み",
+  "ko": "%@에 알림 보냄"
+ },
+ "reminded_value": {
+  "vi": "Đã nhắc %@",
+  "en": "Reminded %@",
+  "ja": "%@にリマインドしました",
+  "ko": "%@님에게 알림을 보냈어요"
+ },
+ "reminded_value_at_value": {
+  "vi": "Đã nhắc %@ lúc %@",
+  "en": "Reminded %@ at %@",
+  "ja": "%@に%@にリマインドしました",
+  "ko": "%@님에게 %@에 알림을 보냈어요"
+ },
+ "reminder_sent_at_value": {
+  "vi": "Nhắc xác nhận lúc %@",
+  "en": "Reminder sent at %@",
+  "ja": "%@にリマインダーを送信",
+  "ko": "%@에 알림을 보냈어요"
+ },
+ "remove_from_family": {
+  "vi": "Xóa khỏi gia đình",
+  "en": "Remove from family",
+  "ja": "ファミリーから削除",
+  "ko": "가족에서 삭제"
+ },
+ "remove_value_from_family": {
+  "vi": "Xóa %@ khỏi gia đình?",
+  "en": "Remove %@ from the family?",
+  "ja": "%@をファミリーから削除しますか？",
+  "ko": "%@님을 가족에서 삭제할까요?"
+ },
+ "repeat": {
+  "vi": "Lặp lại",
+  "en": "Repeat",
+  "ja": "繰り返し",
+  "ko": "반복"
+ },
+ "repeat_reminder": {
+  "vi": "Nhắc lại",
+  "en": "Repeat reminder",
+  "ja": "リマインドを繰り返す",
+  "ko": "알림 반복"
+ },
+ "reported": {
+  "vi": "Đã báo",
+  "en": "Reported",
+  "ja": "報告済み",
+  "ko": "보고함"
+ },
+ "reported_your_family_got": {
+  "vi": "Đã báo. Gia đình đã nhận.",
+  "en": "Reported. Your family got it.",
+  "ja": "報告しました。家族に届きました。",
+  "ko": "보고했어요. 가족에게 전달됐어요."
+ },
+ "request_has_been_handled": {
+  "vi": "Yêu cầu đã được xử lý xong.",
+  "en": "The request has been handled.",
+  "ja": "リクエストは対応済みです。",
+  "ko": "요청이 처리되었어요."
+ },
+ "request_was_cancelled_no": {
+  "vi": "Yêu cầu đã được hủy. Không cần giúp nữa.",
+  "en": "The request was cancelled. No help is needed any more.",
+  "ja": "リクエストはキャンセルされました。助けはもう必要ありません。",
+  "ko": "요청이 취소되었어요. 더 이상 도움이 필요하지 않아요."
+ },
+ "restore_purchases": {
+  "vi": "Khôi phục giao dịch đã mua",
+  "en": "Restore purchases",
+  "ja": "購入を復元",
+  "ko": "구매 복원"
+ },
+ "resume_routine": {
+  "vi": "Tiếp tục lịch",
+  "en": "Resume routine",
+  "ja": "ルーティンを再開",
+  "ko": "루틴 다시 시작"
+ },
+ "revoke": {
+  "vi": "Thu hồi",
+  "en": "Revoke",
+  "ja": "無効にする",
+  "ko": "취소"
+ },
+ "revoke_invite_code": {
+  "vi": "Thu hồi mã mời?",
+  "en": "Revoke the invite code?",
+  "ja": "招待コードを無効にしますか？",
+  "ko": "초대 코드를 취소할까요?"
+ },
+ "revoke_this_code": {
+  "vi": "Thu hồi mã này",
+  "en": "Revoke this code",
+  "ja": "このコードを無効にする",
+  "ko": "이 코드 취소"
+ },
+ "revoked": {
+  "vi": "Đã thu hồi",
+  "en": "Revoked",
+  "ja": "無効にしました",
+  "ko": "취소됨"
+ },
+ "role": {
+  "vi": "Vai trò",
+  "en": "Role",
+  "ja": "役割",
+  "ko": "역할"
+ },
+ "role_accepted": {
+  "vi": "Đã nhận vai trò",
+  "en": "Role accepted",
+  "ja": "役割を受けました",
+  "ko": "역할을 수락했어요"
+ },
+ "routine_created": {
+  "vi": "Đã tạo lịch",
+  "en": "Routine created",
+  "ja": "ルーティンを作成しました",
+  "ko": "루틴을 만들었어요"
+ },
+ "routine_deleted": {
+  "vi": "Đã xóa lịch",
+  "en": "Routine deleted",
+  "ja": "ルーティンを削除しました",
+  "ko": "루틴을 삭제했어요"
+ },
+ "routine_details": {
+  "vi": "Chi tiết lịch",
+  "en": "Routine details",
+  "ja": "ルーティンの詳細",
+  "ko": "루틴 정보"
+ },
+ "routine_details_appear_here": {
+  "vi": "Chi tiết lịch hiện ở đây.",
+  "en": "Routine details appear here.",
+  "ja": "ルーティンの詳細はここに表示されます。",
+  "ko": "루틴 정보가 여기에 표시돼요."
+ },
+ "routine_not_found": {
+  "vi": "Không tìm thấy lịch",
+  "en": "Routine not found",
+  "ja": "ルーティンが見つかりません",
+  "ko": "루틴을 찾을 수 없어요"
+ },
+ "routines": {
+  "vi": "Lịch",
+  "en": "Routines",
+  "ja": "ルーティン",
+  "ko": "루틴"
+ },
+ "running": {
+  "vi": "Đang chạy",
+  "en": "Running",
+  "ja": "実行中",
+  "ko": "실행 중"
+ },
+ "saturday": {
+  "vi": "Thứ Bảy",
+  "en": "Saturday",
+  "ja": "土曜日",
+  "ko": "토요일"
+ },
+ "save": {
+  "vi": "Lưu",
+  "en": "Save",
+  "ja": "保存",
+  "ko": "저장"
+ },
+ "save_routine": {
+  "vi": "Lưu lịch",
+  "en": "Save routine",
+  "ja": "ルーティンを保存",
+  "ko": "루틴 저장"
+ },
+ "saved": {
+  "vi": "Đã lưu",
+  "en": "Saved",
+  "ja": "保存しました",
+  "ko": "저장됨"
+ },
+ "saved_check_in_type": {
+  "vi": "Đã lưu. Loại xác nhận không đổi được sau khi tạo.",
+  "en": "Saved. The check-in type cannot change after creation.",
+  "ja": "保存しました。チェックインの種類は作成後に変更できません。",
+  "ko": "저장했어요. 체크인 종류는 만든 후에는 바꿀 수 없어요."
+ },
+ "saving": {
+  "vi": "Đang lưu…",
+  "en": "Saving…",
+  "ja": "保存中…",
+  "ko": "저장 중…"
+ },
+ "schedule_overdue_after": {
+  "vi": "Báo quá hạn sau",
+  "en": "Overdue after",
+  "ja": "期限切れになるまで",
+  "ko": "기한 지남 기준"
+ },
+ "see_everyone_call_remind": {
+  "vi": "Xem mọi người, gọi, nhắc và tạo lịch",
+  "en": "See everyone, call, remind and create routines",
+  "ja": "全員の状況を見て、電話、リマインド、ルーティン作成ができます",
+  "ko": "모든 사람의 상태를 보고, 전화하고, 알림을 보내고, 루틴을 만들 수 있어요"
+ },
+ "see_family_plus": {
+  "vi": "Xem Family Plus",
+  "en": "See Family Plus",
+  "ja": "Family Plusを見る",
+  "ko": "Family Plus 보기"
+ },
+ "selected": {
+  "vi": "Đang chọn",
+  "en": "Selected",
+  "ja": "選択中",
+  "ko": "선택됨"
+ },
+ "send_instructions": {
+  "vi": "Gửi hướng dẫn",
+  "en": "Send instructions",
+  "ja": "手順を送信",
+  "ko": "안내 보내기"
+ },
+ "send_sos_signal_to": {
+  "vi": "Gửi tín hiệu SOS đến những người thân đã chọn. Đây không phải cuộc gọi cấp cứu: khi nguy hiểm, hãy gọi 115.",
+  "en": "Send an SOS signal to the relatives you chose. This is not an emergency call: in danger, call 115.",
+  "ja": "選んだ家族にSOSを送ります。緊急通報ではありません。危険なときは115に電話してください。",
+  "ko": "선택한 가족에게 SOS를 보내요. 응급 신고가 아니에요. 위험할 때는 115에 전화해 주세요."
+ },
+ "sending": {
+  "vi": "Đang gửi",
+  "en": "Sending",
+  "ja": "送信中",
+  "ko": "보내는 중"
+ },
+ "sending_progress": {
+  "vi": "Đang gửi…",
+  "en": "Sending…",
+  "ja": "送信中…",
+  "ko": "보내는 중…"
+ },
+ "sending_to_your_family": {
+  "vi": "Đang gửi tới gia đình…",
+  "en": "Sending to your family…",
+  "ja": "家族に送信中…",
+  "ko": "가족에게 보내는 중…"
+ },
+ "sending_your_request_for": {
+  "vi": "Đang gửi yêu cầu giúp.",
+  "en": "Sending your request for help.",
+  "ja": "助けを求める連絡を送信しています。",
+  "ko": "도움 요청을 보내는 중이에요."
+ },
+ "senior": {
+  "vi": "Người lớn tuổi",
+  "en": "Senior",
+  "ja": "シニア",
+  "ko": "시니어"
+ },
+ "sent_at_value_server": {
+  "vi": "Gửi lúc %@ (giờ máy chủ)",
+  "en": "Sent at %@ (server time)",
+  "ja": "%@に送信（サーバー時刻）",
+  "ko": "%@에 보냄(서버 시간)"
+ },
+ "server_cannot_schedule_pause": {
+  "vi": "Máy chủ chưa hỗ trợ hẹn trước ngày tạm dừng. Chưa thay đổi gì.",
+  "en": "The server cannot schedule a pause ahead yet. Nothing was changed.",
+  "ja": "サーバーでは、まだ先の日付の一時停止を予約できません。何も変更されていません。",
+  "ko": "서버에서 아직 미리 일시 중지를 예약할 수 없어요. 변경된 것이 없어요."
+ },
+ "server_cannot_skip_single": {
+  "vi": "Máy chủ chưa hỗ trợ bỏ qua một lần. Chưa thay đổi gì.",
+  "en": "The server cannot skip a single occurrence yet. Nothing was changed.",
+  "ja": "サーバーでは、まだ1回分だけをスキップできません。何も変更されていません。",
+  "ko": "서버에서 아직 한 번만 건너뛸 수 없어요. 변경된 것이 없어요."
+ },
+ "server_connection_needed": {
+  "vi": "Cần kết nối máy chủ",
+  "en": "Server connection needed",
+  "ja": "サーバーへの接続が必要です",
+  "ko": "서버 연결이 필요해요"
+ },
+ "server_could_not_handle": {
+  "vi": "Máy chủ chưa xử lý được (%@).",
+  "en": "The server could not handle this (%@).",
+  "ja": "サーバーで処理できませんでした（%@）。",
+  "ko": "서버에서 처리하지 못했어요(%@)."
+ },
+ "server_has_not_activated": {
+  "vi": "Máy chủ chưa kích hoạt gói. Liên hệ hỗ trợ nếu bạn đã bị tính phí.",
+  "en": "The server has not activated the plan. Contact support if you were charged.",
+  "ja": "サーバーでプランが有効になっていません。請求された場合はサポートに連絡してください。",
+  "ko": "서버에서 요금제가 아직 활성화되지 않았어요. 결제되었다면 지원팀에 문의해 주세요."
+ },
+ "server_is_busy": {
+  "vi": "Máy chủ đang bận",
+  "en": "Server is busy",
+  "ja": "サーバーが混み合っています",
+  "ko": "서버가 바빠요"
+ },
+ "server_not_configured": {
+  "vi": "Ứng dụng chưa được kết nối máy chủ",
+  "en": "This app is not connected to a server",
+  "ja": "このアプリはサーバーに接続されていません",
+  "ko": "이 앱은 서버에 연결되어 있지 않아요"
+ },
+ "server_not_configured_text": {
+  "vi": "Bản cài đặt này chưa có địa chỉ máy chủ nên không có dữ liệu để hiển thị. Hãy cài bản chính thức của Family Hug.",
+  "en": "This build has no server address, so there is no data to show. Please install the official Family Hug app.",
+  "ja": "このビルドにはサーバーのアドレスがないため、表示できるデータがありません。Family Hug の正式版をインストールしてください。",
+  "ko": "이 빌드에는 서버 주소가 없어서 보여 줄 데이터가 없어요. Family Hug 정식 앱을 설치해 주세요."
+ },
+ "server_time": {
+  "vi": "Giờ máy chủ",
+  "en": "Server time",
+  "ja": "サーバー時刻",
+  "ko": "서버 시간"
+ },
+ "session_expired": {
+  "vi": "Phiên đã hết hạn",
+  "en": "Session expired",
+  "ja": "セッションの期限が切れました",
+  "ko": "세션이 만료되었어요"
+ },
+ "settings_delete_account": {
+  "vi": "Xóa tài khoản?",
+  "en": "Delete account?",
+  "ja": "アカウントを削除しますか？",
+  "ko": "계정을 삭제할까요?"
+ },
+ "settings_leave_family": {
+  "vi": "Rời gia đình?",
+  "en": "Leave family?",
+  "ja": "ファミリーを退出しますか？",
+  "ko": "가족에서 나갈까요?"
+ },
+ "settings_light": {
+  "vi": "Sáng",
+  "en": "Light",
+  "ja": "ライト",
+  "ko": "라이트"
+ },
+ "settings_title": {
+  "vi": "Cài đặt",
+  "en": "Settings",
+  "ja": "設定",
+  "ko": "설정"
+ },
+ "share": {
+  "vi": "Chia sẻ",
+  "en": "Share",
+  "ja": "共有",
+  "ko": "공유"
+ },
+ "showing_data_from_value": {
+  "vi": "Đang hiện dữ liệu lúc %@.",
+  "en": "Showing data from %@.",
+  "ja": "%@のデータを表示しています。",
+  "ko": "%@의 데이터를 보여주고 있어요."
+ },
+ "sign_in": {
+  "vi": "Đăng nhập",
+  "en": "Sign in",
+  "ja": "サインイン",
+  "ko": "로그인"
+ },
+ "sign_in_again": {
+  "vi": "Đăng nhập lại",
+  "en": "Sign in again",
+  "ja": "もう一度サインイン",
+  "ko": "다시 로그인"
+ },
+ "sign_in_as_value": {
+  "vi": "Đăng nhập là %@",
+  "en": "Sign in as %@",
+  "ja": "%@としてサインイン",
+  "ko": "%@(으)로 로그인"
+ },
+ "sign_in_code": {
+  "vi": "Mã đăng nhập",
+  "en": "Sign-in code",
+  "ja": "サインインコード",
+  "ko": "로그인 코드"
+ },
+ "sign_in_for_value": {
+  "vi": "Đăng nhập cho %@",
+  "en": "Sign-in for %@",
+  "ja": "%@のサインイン",
+  "ko": "%@님 로그인"
+ },
+ "sign_in_qr_code": {
+  "vi": "Mã QR đăng nhập cho %@",
+  "en": "Sign-in QR code for %@",
+  "ja": "%@のサインイン用QRコード",
+  "ko": "%@님 로그인용 QR 코드"
+ },
+ "sign_in_with_code": {
+  "vi": "Đăng nhập bằng mã",
+  "en": "Sign in with a code",
+  "ja": "コードでサインイン",
+  "ko": "코드로 로그인"
+ },
+ "sign_in_with_real": {
+  "vi": "Cần đăng nhập tài khoản thật để kích hoạt gói.",
+  "en": "Sign in with a real account to activate a plan.",
+  "ja": "プランを有効にするには、実際のアカウントでサインインしてください。",
+  "ko": "요금제를 활성화하려면 실제 계정으로 로그인해 주세요."
+ },
+ "sign_out": {
+  "vi": "Đăng xuất",
+  "en": "Sign out",
+  "ja": "サインアウト",
+  "ko": "로그아웃"
+ },
+ "sign_out_value_s": {
+  "vi": "Đăng xuất máy của %@",
+  "en": "Sign out %@'s device",
+  "ja": "%@さんの端末をサインアウト",
+  "ko": "%@님의 기기 로그아웃"
+ },
+ "sign_value_out_every": {
+  "vi": "Đăng xuất %@ khỏi mọi máy?",
+  "en": "Sign %@ out of every device?",
+  "ja": "%@さんをすべての端末からサインアウトしますか？",
+  "ko": "%@님을 모든 기기에서 로그아웃할까요?"
+ },
+ "skip": {
+  "vi": "Bỏ qua",
+  "en": "Skip",
+  "ja": "スキップ",
+  "ko": "건너뛰기"
+ },
+ "skip_next": {
+  "vi": "Bỏ qua lần tới",
+  "en": "Skip next",
+  "ja": "次をスキップ",
+  "ko": "다음 건너뛰기"
+ },
+ "someone_needs_help": {
+  "vi": "Có người cần giúp",
+  "en": "Someone needs help",
+  "ja": "助けが必要な人がいます",
+  "ko": "도움이 필요한 사람이 있어요"
+ },
+ "someone_received_it_at": {
+  "vi": "Có người đã nhận tin lúc %@",
+  "en": "Someone received it at %@",
+  "ja": "%@に誰かが受け取りました",
+  "ko": "%@에 누군가 받았어요"
+ },
+ "something_went_wrong": {
+  "vi": "Có lỗi xảy ra",
+  "en": "Something went wrong",
+  "ja": "問題が発生しました",
+  "ko": "문제가 생겼어요"
+ },
+ "something_went_wrong_please": {
+  "vi": "Có lỗi xảy ra. Hãy thử lại.",
+  "en": "Something went wrong. Please try again.",
+  "ja": "問題が発生しました。もう一度お試しください。",
+  "ko": "문제가 생겼어요. 다시 시도해 주세요."
+ },
+ "sos_received": {
+  "vi": "Đã nhận tin SOS",
+  "en": "SOS received",
+  "ja": "SOSを受信",
+  "ko": "SOS 받음"
+ },
+ "sound_and_haptics": {
+  "vi": "Âm thanh và rung",
+  "en": "Sound and haptics",
+  "ja": "サウンドと触覚",
+  "ko": "소리와 햅틱"
+ },
+ "standard": {
+  "vi": "Tiêu chuẩn",
+  "en": "Standard",
+  "ja": "標準",
+  "ko": "표준"
+ },
+ "status_details": {
+  "vi": "Chi tiết trạng thái",
+  "en": "Status details",
+  "ja": "状況の詳細",
+  "ko": "상태 정보"
+ },
+ "status_overdue": {
+  "vi": "Đã quá hạn",
+  "en": "Overdue",
+  "ja": "期限切れ",
+  "ko": "기한 지남"
+ },
+ "stay_in_touch_with": {
+  "vi": "Giữ liên lạc với người thân chỉ bằng một chạm.",
+  "en": "Stay in touch with family in one tap.",
+  "ja": "ワンタップで家族とつながりましょう。",
+  "ko": "한 번 탭으로 가족과 연결하세요."
+ },
+ "summer_break": {
+  "vi": "Nghỉ hè",
+  "en": "Summer break",
+  "ja": "夏休み",
+  "ko": "여름방학"
+ },
+ "sunday": {
+  "vi": "Chủ nhật",
+  "en": "Sunday",
+  "ja": "日曜日",
+  "ko": "일요일"
+ },
+ "switch_family": {
+  "vi": "Chuyển gia đình",
+  "en": "Switch family",
+  "ja": "ファミリーを切り替え",
+  "ko": "가족 전환"
+ },
+ "system": {
+  "vi": "Theo máy",
+  "en": "System",
+  "ja": "システム",
+  "ko": "시스템"
+ },
+ "system_default": {
+  "vi": "Theo hệ thống",
+  "en": "System default",
+  "ja": "システムの設定",
+  "ko": "시스템 기본값"
+ },
+ "tap_button_to_tell": {
+  "vi": "Chạm để báo cho gia đình.",
+  "en": "Tap the button to tell your family.",
+  "ja": "ボタンをタップして家族に伝えましょう。",
+  "ko": "버튼을 탭해서 가족에게 알려 주세요."
+ },
+ "tap_button_to_tell_your": {
+  "vi": "Chạm nút để báo cho gia đình.",
+  "en": "Tap the button to tell your family.",
+  "ja": "ボタンをタップして家族に伝えましょう。",
+  "ko": "버튼을 탭해서 가족에게 알려 주세요."
+ },
+ "tap_once": {
+  "vi": "Chạm một lần",
+  "en": "Tap once",
+  "ja": "1回タップ",
+  "ko": "한 번 탭"
+ },
+ "tap_to_send_again": {
+  "vi": "Chạm để gửi lại",
+  "en": "Tap to send again",
+  "ja": "タップして再送",
+  "ko": "탭해서 다시 보내기"
+ },
+ "tap_to_try_again": {
+  "vi": "Chạm để thử lại",
+  "en": "Tap to try again",
+  "ja": "タップして再試行",
+  "ko": "탭해서 다시 시도"
+ },
+ "technical_details": {
+  "vi": "Chi tiết kỹ thuật",
+  "en": "Technical details",
+  "ja": "技術的な詳細",
+  "ko": "기술 정보"
+ },
+ "tell_admin_when_overdue": {
+  "vi": "Báo cho quản trị viên khi quá hạn",
+  "en": "Tell the admin when overdue",
+  "ja": "期限切れになったら管理者に知らせる",
+  "ko": "기한이 지나면 관리자에게 알리기"
+ },
+ "tell_whole_family_you": {
+  "vi": "Báo cho cả nhà biết bạn cần giúp. Khác với cuộc gọi: người thân nhận tin và xác nhận đã nhận.",
+  "en": "Tell the whole family you need help. Different from a call: relatives get the message and confirm they received it.",
+  "ja": "助けが必要なことを家族全員に伝えます。電話とは違い、家族にメッセージが届き、受け取ったことを確認してもらえます。",
+  "ko": "도움이 필요하다는 것을 온 가족에게 알려요. 전화와 달리 가족이 메시지를 받고 받았다는 것을 확인해 줘요."
+ },
+ "text_size": {
+  "vi": "Cỡ chữ",
+  "en": "Text size",
+  "ja": "文字サイズ",
+  "ko": "글자 크기"
+ },
+ "text_size_haptics_motion": {
+  "vi": "Cỡ chữ, rung, chuyển động",
+  "en": "Text size, haptics, motion",
+  "ja": "文字サイズ、触覚、視差効果",
+  "ko": "글자 크기, 햅틱, 움직임"
+ },
+ "this_account_already_exists": {
+  "vi": "Tài khoản này đã tồn tại. Hãy đăng nhập.",
+  "en": "This account already exists. Please sign in.",
+  "ja": "このアカウントはすでに存在します。サインインしてください。",
+  "ko": "이미 있는 계정이에요. 로그인해 주세요."
+ },
+ "this_code_expired_ask": {
+  "vi": "Mã này đã hết hạn. Nhờ người mời gửi mã mới.",
+  "en": "This code expired. Ask for a new one.",
+  "ja": "このコードは期限切れです。新しいコードを頼んでください。",
+  "ko": "이 코드는 만료되었어요. 새 코드를 요청해 주세요."
+ },
+ "this_code_was_already": {
+  "vi": "Mã này đã được dùng. Nhờ người quản lý tạo mã mới.",
+  "en": "This code was already used. Ask the manager for a new one.",
+  "ja": "このコードは使用済みです。管理者に新しいコードを頼んでください。",
+  "ko": "이 코드는 이미 사용되었어요. 관리자에게 새 코드를 요청해 주세요."
+ },
+ "this_feature_only_works": {
+  "vi": "Tính năng này chỉ hoạt động khi ứng dụng đã kết nối với máy chủ Family Hug.",
+  "en": "This feature only works when the app is connected to the Family Hug server.",
+  "ja": "この機能は、アプリがFamily Hugサーバーに接続しているときだけ使えます。",
+  "ko": "이 기능은 앱이 Family Hug 서버에 연결되어 있을 때만 사용할 수 있어요."
+ },
+ "this_item_was_deleted": {
+  "vi": "Mục này đã bị xóa hoặc không còn nữa.",
+  "en": "This item was deleted or no longer exists.",
+  "ja": "この項目は削除されたか、存在しません。",
+  "ko": "이 항목은 삭제되었거나 더 이상 없어요."
+ },
+ "this_number_is_already": {
+  "vi": "Số này đã có trong danh sách.",
+  "en": "This number is already in the list.",
+  "ja": "この番号はすでにリストにあります。",
+  "ko": "이 번호는 이미 목록에 있어요."
+ },
+ "this_profile_has_no": {
+  "vi": "Hồ sơ này không có tài khoản nên không đổi vai trò.",
+  "en": "This profile has no account, so its role cannot change.",
+  "ja": "このプロフィールにはアカウントがないため、役割を変更できません。",
+  "ko": "이 프로필에는 계정이 없어서 역할을 바꿀 수 없어요."
+ },
+ "this_request_is_no": {
+  "vi": "Yêu cầu này không còn dành cho bạn",
+  "en": "This request is no longer for you",
+  "ja": "このリクエストは、もうあなた宛てではありません",
+  "ko": "이 요청은 더 이상 나에게 온 것이 아니에요"
+ },
+ "this_routine_was_deleted": {
+  "vi": "Lịch này đã được xóa.",
+  "en": "This routine was deleted.",
+  "ja": "このルーティンは削除されました。",
+  "ko": "이 루틴은 삭제되었어요."
+ },
+ "this_weekend": {
+  "vi": "Cuối tuần",
+  "en": "This weekend",
+  "ja": "今週末",
+  "ko": "이번 주말"
+ },
+ "thursday": {
+  "vi": "Thứ Năm",
+  "en": "Thursday",
+  "ja": "木曜日",
+  "ko": "목요일"
+ },
+ "time": {
+  "vi": "Giờ",
+  "en": "Time",
+  "ja": "時刻",
+  "ko": "시간"
+ },
+ "time_is_recorded_by": {
+  "vi": "Giờ do máy chủ ghi nhận, không phụ thuộc đồng hồ điện thoại.",
+  "en": "Time is recorded by the server, not the phone clock.",
+  "ja": "時刻は、端末の時計ではなくサーバーが記録します。",
+  "ko": "시간은 휴대폰 시계가 아니라 서버가 기록해요."
+ },
+ "times_follow_recipients_timezone": {
+  "vi": "Giờ theo múi giờ của người nhận (Asia/Ho_Chi_Minh). Việt Nam không đổi giờ mùa hè.",
+  "en": "Times follow the recipient's timezone (Asia/Ho_Chi_Minh). Vietnam has no daylight saving.",
+  "ja": "時刻は受信者のタイムゾーン（Asia/Ho_Chi_Minh）に従います。ベトナムに夏時間はありません。",
+  "ko": "시간은 받는 사람의 시간대(Asia/Ho_Chi_Minh)를 따라요. 베트남에는 서머타임이 없어요."
+ },
+ "to": {
+  "vi": "Đến ngày",
+  "en": "To",
+  "ja": "終了",
+  "ko": "종료"
+ },
+ "today": {
+  "vi": "Hôm nay",
+  "en": "Today",
+  "ja": "今日",
+  "ko": "오늘"
+ },
+ "too_fast_try_again": {
+  "vi": "Thao tác quá nhanh. Hãy thử lại sau ít phút.",
+  "en": "Too fast. Try again in a few minutes.",
+  "ja": "操作が早すぎます。数分後にもう一度お試しください。",
+  "ko": "너무 빨라요. 몇 분 후에 다시 시도해 주세요."
+ },
+ "transfer": {
+  "vi": "Chuyển quyền",
+  "en": "Transfer",
+  "ja": "引き継ぐ",
+  "ko": "넘기기"
+ },
+ "transfer_admin": {
+  "vi": "Chuyển quyền quản trị",
+  "en": "Transfer admin",
+  "ja": "管理者を引き継ぐ",
+  "ko": "관리자 넘기기"
+ },
+ "transfer_admin_to_someone": {
+  "vi": "Hãy chuyển quyền quản trị cho người khác trước khi rời.",
+  "en": "Transfer admin to someone else before leaving.",
+  "ja": "退出する前に、管理者を別の人に引き継いでください。",
+  "ko": "나가기 전에 관리자를 다른 사람에게 넘겨 주세요."
+ },
+ "transfer_admin_to_value": {
+  "vi": "Chuyển quyền cho %@?",
+  "en": "Transfer admin to %@?",
+  "ja": "管理者を%@さんに引き継ぎますか？",
+  "ko": "관리자를 %@님에게 넘길까요?"
+ },
+ "try_again": {
+  "vi": "Thử lại",
+  "en": "Try again",
+  "ja": "もう一度試す",
+  "ko": "다시 시도"
+ },
+ "tuesday": {
+  "vi": "Thứ Ba",
+  "en": "Tuesday",
+  "ja": "火曜日",
+  "ko": "화요일"
+ },
+ "turn_off_transition_effects": {
+  "vi": "Tắt hiệu ứng chuyển cảnh",
+  "en": "Turn off transition effects",
+  "ja": "画面切り替えの効果をオフにする",
+  "ko": "화면 전환 효과 끄기"
+ },
+ "turn_on_notifications_on": {
+  "vi": "Bật thông báo trên máy này",
+  "en": "Turn on notifications on this device",
+  "ja": "この端末で通知をオンにする",
+  "ko": "이 기기에서 알림 켜기"
+ },
+ "turn_on_routine_value": {
+  "vi": "Bật lịch %@ %@",
+  "en": "Turn on routine %@ %@",
+  "ja": "ルーティン %@ %@ をオンにする",
+  "ko": "루틴 %@ %@ 켜기"
+ },
+ "undo": {
+  "vi": "Hoàn tác",
+  "en": "Undo",
+  "ja": "元に戻す",
+  "ko": "실행 취소"
+ },
+ "unread": {
+  "vi": "chưa đọc",
+  "en": "unread",
+  "ja": "未読",
+  "ko": "읽지 않음"
+ },
+ "unsaved_changes_will_be": {
+  "vi": "Các thay đổi chưa lưu sẽ mất.",
+  "en": "Unsaved changes will be lost.",
+  "ja": "保存していない変更は失われます。",
+  "ko": "저장하지 않은 변경 사항은 사라져요."
+ },
+ "unscheduled_report_at_value": {
+  "vi": "Tự báo không theo lịch lúc %@ · nguồn: thủ công",
+  "en": "Unscheduled report at %@ · source: manual",
+  "ja": "%@に予定外の報告 · 方法：手動",
+  "ko": "%@에 예정 외 보고 · 방식: 수동"
+ },
+ "upgrade_to_family_plus": {
+  "vi": "Nâng cấp Family Plus",
+  "en": "Upgrade to Family Plus",
+  "ja": "Family Plusにアップグレード",
+  "ko": "Family Plus로 업그레이드"
+ },
+ "urgent_value_needs_help": {
+  "vi": "Khẩn cấp: %@ cần giúp",
+  "en": "Urgent: %@ needs help",
+  "ja": "緊急：%@さんが助けを必要としています",
+  "ko": "긴급: %@님이 도움이 필요해요"
+ },
+ "value_activated": {
+  "vi": "Đã kích hoạt %@.",
+  "en": "%@ activated.",
+  "ja": "%@を有効にしました。",
+  "ko": "%@ 활성화되었어요."
+ },
+ "value_added": {
+  "vi": "Đã thêm %@",
+  "en": "%@ added",
+  "ja": "%@を追加しました",
+  "ko": "%@ 추가했어요"
+ },
+ "value_at_value": {
+  "vi": "%@, %@, lúc %@",
+  "en": "%@, %@, at %@",
+  "ja": "%@、%@、%@",
+  "ko": "%@, %@, %@"
+ },
+ "value_confirmations": {
+  "vi": "%lld lần xác nhận",
+  "en": "%lld confirmations",
+  "ja": "確認 %lld件",
+  "ko": "확인 %lld건"
+ },
+ "value_confirmations_value_overdue": {
+  "vi": "%lld lần xác nhận, %lld lần quá hạn",
+  "en": "%lld confirmations, %lld overdue",
+  "ja": "確認 %lld件、期限切れ %lld件",
+  "ko": "확인 %lld건, 기한 지남 %lld건"
+ },
+ "value_confirmed": {
+  "vi": "%@ đã xác nhận",
+  "en": "%@ confirmed",
+  "ja": "%@さんが確認しました",
+  "ko": "%@님이 확인했어요"
+ },
+ "value_confirmed_at_value": {
+  "vi": "%@ đã xác nhận lúc %@",
+  "en": "%@ confirmed at %@",
+  "ja": "%@さんが%@に確認しました",
+  "ko": "%@님이 %@에 확인했어요"
+ },
+ "value_days": {
+  "vi": "%lld ngày",
+  "en": "%lld days",
+  "ja": "%lld日",
+  "ko": "%lld일"
+ },
+ "value_done": {
+  "vi": "/ %lld hoàn thành",
+  "en": "/ %lld done",
+  "ja": "／ %lld件完了",
+  "ko": "/ %lld건 완료"
+ },
+ "value_done_value_waiting": {
+  "vi": "%lld trên %lld hoàn thành, %lld chờ, %lld quá hạn",
+  "en": "%lld of %lld done, %lld waiting, %lld overdue",
+  "ja": "%lld／%lld件完了、待機中 %lld件、期限切れ %lld件",
+  "ko": "%lld/%lld건 완료, 대기 %lld건, 기한 지남 %lld건"
+ },
+ "value_h": {
+  "vi": "%lld giờ",
+  "en": "%lld h",
+  "ja": "%lld時間",
+  "ko": "%lld시간"
+ },
+ "value_h_value": {
+  "vi": "%lld giờ %@",
+  "en": "%lld h %@",
+  "ja": "%lld時間%@分",
+  "ko": "%lld시간 %@분"
+ },
+ "value_has_not_confirmed": {
+  "vi": "%@ chưa xác nhận",
+  "en": "%@ has not confirmed",
+  "ja": "%@さんはまだ確認していません",
+  "ko": "%@님이 아직 확인하지 않았어요"
+ },
+ "value_is_not_signed": {
+  "vi": "%@ chưa đăng nhập trên máy nào.",
+  "en": "%@ is not signed in on any device.",
+  "ja": "%@さんはどの端末にもサインインしていません。",
+  "ko": "%@님은 어느 기기에도 로그인하지 않았어요."
+ },
+ "value_is_signed_in": {
+  "vi": "%@ đang đăng nhập trên 1 máy. Mỗi tài khoản chỉ dùng được một máy: đăng nhập máy mới sẽ đăng xuất máy cũ.",
+  "en": "%@ is signed in on 1 device. Each account works on one device: signing in on a new one signs out the old one.",
+  "ja": "%@さんは1台の端末でサインイン中です。アカウントは1台の端末でのみ使えるため、新しい端末でサインインすると以前の端末はサインアウトされます。",
+  "ko": "%@님은 기기 1대에서 로그인 중이에요. 계정은 기기 1대에서만 쓸 수 있어서, 새 기기에서 로그인하면 이전 기기는 로그아웃돼요."
+ },
+ "value_joined_family": {
+  "vi": "%@ đã tham gia gia đình",
+  "en": "%@ joined the family",
+  "ja": "%@さんがファミリーに参加しました",
+  "ko": "%@님이 가족에 참여했어요"
+ },
+ "value_level_value_overdue": {
+  "vi": "%@, %@, mức %@, quá hạn %@",
+  "en": "%@, %@, level %@, overdue %@",
+  "ja": "%@、%@、レベル %@、期限切れ %@",
+  "ko": "%@, %@, 단계 %@, 기한 지남 %@"
+ },
+ "value_main_number": {
+  "vi": "%@ · Số chính",
+  "en": "%@ · Main number",
+  "ja": "%@ · メインの番号",
+  "ko": "%@ · 대표 번호"
+ },
+ "value_members": {
+  "vi": "%@ · %lld thành viên",
+  "en": "%@ · %lld members",
+  "ja": "%@ · %lld人",
+  "ko": "%@ · %lld명"
+ },
+ "value_members_added_on": {
+  "vi": "Đã thêm %lld trên %lld thành viên của gói %@.",
+  "en": "%lld of %lld members added on the %@ plan.",
+  "ja": "%3$@プランで%1$lld／%2$lld人を追加済み。",
+  "ko": "%3$@ 요금제에서 %1$lld/%2$lld명을 추가했어요."
+ },
+ "value_members_admin_value": {
+  "vi": "%lld thành viên · Quản trị: %@",
+  "en": "%lld members · Admin: %@",
+  "ja": "%lld人 · 管理者：%@",
+  "ko": "%lld명 · 관리자: %@"
+ },
+ "value_min": {
+  "vi": "%lld phút",
+  "en": "%lld min",
+  "ja": "%lld分",
+  "ko": "%lld분"
+ },
+ "value_min_left_one": {
+  "vi": "Còn %lld phút · dùng một lần",
+  "en": "%lld min left · one use",
+  "ja": "残り%lld分 · 1回限り",
+  "ko": "%lld분 남음 · 1회용"
+ },
+ "value_more": {
+  "vi": "+%lld người nữa",
+  "en": "+%lld more",
+  "ja": "ほか%lld件",
+  "ko": "+%lld개 더"
+ },
+ "value_needs_help": {
+  "vi": "%@ cần giúp",
+  "en": "%@ needs help",
+  "ja": "%@さんが助けを必要としています",
+  "ko": "%@님이 도움이 필요해요"
+ },
+ "value_overdue": {
+  "vi": "%lld lần quá hạn",
+  "en": "%lld overdue",
+  "ja": "期限切れ %lld件",
+  "ko": "기한 지남 %lld건"
+ },
+ "value_overdue_after_value": {
+  "vi": "%@ · Quá hạn sau %lld phút",
+  "en": "%@ · Overdue after %lld min",
+  "ja": "%@ · %lld分で期限切れ",
+  "ko": "%@ · %lld분 후 기한 지남"
+ },
+ "value_plan_allows_up": {
+  "vi": "Gói %@ tối đa %lld thành viên.",
+  "en": "The %@ plan allows up to %lld members.",
+  "ja": "%@プランでは最大%lld人まで追加できます。",
+  "ko": "%@ 요금제는 최대 %lld명까지 추가할 수 있어요."
+ },
+ "value_plan_allows_up_to": {
+  "vi": "Gói %@ tối đa %lld thành viên. Bạn đã thêm %lld.",
+  "en": "The %@ plan allows up to %lld members. You have added %lld.",
+  "ja": "%@プランでは最大%lld人まで追加できます。現在%lld人追加済みです。",
+  "ko": "%@ 요금제는 최대 %lld명까지 추가할 수 있어요. 현재 %lld명을 추가했어요."
+ },
+ "value_plan_has_reached": {
+  "vi": "Gói %@ đã đạt giới hạn thành viên.",
+  "en": "The %@ plan has reached its member limit.",
+  "ja": "%@プランはメンバー数の上限に達しました。",
+  "ko": "%@ 요금제가 구성원 수 한도에 도달했어요."
+ },
+ "value_removed": {
+  "vi": "Đã xóa %@",
+  "en": "%@ removed",
+  "ja": "%@を削除しました",
+  "ko": "%@ 삭제했어요"
+ },
+ "value_reported_value": {
+  "vi": "%@ tự báo: %@",
+  "en": "%@ reported: %@",
+  "ja": "%@さんの報告：%@",
+  "ko": "%@님의 보고: %@"
+ },
+ "value_s_role": {
+  "vi": "Vai trò của %@",
+  "en": "%@'s role",
+  "ja": "%@さんの役割",
+  "ko": "%@님의 역할"
+ },
+ "value_today_updated_at": {
+  "vi": "%@ · Hôm nay · cập nhật lúc %@",
+  "en": "%@ · Today · updated at %@",
+  "ja": "%@ · 今日 · %@に更新",
+  "ko": "%@ · 오늘 · %@에 업데이트"
+ },
+ "value_unread": {
+  "vi": "%lld tin chưa đọc",
+  "en": "%lld unread",
+  "ja": "未読 %lld件",
+  "ko": "읽지 않음 %lld건"
+ },
+ "value_was_signed_out": {
+  "vi": "%@ đã bị đăng xuất khỏi mọi máy.",
+  "en": "%@ was signed out of every device.",
+  "ja": "%@さんをすべての端末からサインアウトしました。",
+  "ko": "%@님을 모든 기기에서 로그아웃했어요."
+ },
+ "very_large_text_one": {
+  "vi": "Chữ rất lớn, một nút tròn to ở giữa màn hình",
+  "en": "Very large text, one big round button in the middle",
+  "ja": "とても大きな文字、中央に大きな丸いボタンが1つ",
+  "ko": "매우 큰 글자, 가운데 큰 원형 버튼 하나"
+ },
+ "vibrate_when_done": {
+  "vi": "Rung khi hoàn tất",
+  "en": "Vibrate when done",
+  "ja": "完了時に振動",
+  "ko": "완료되면 진동"
+ },
+ "view_history": {
+  "vi": "Xem lịch sử",
+  "en": "View history",
+  "ja": "履歴を見る",
+  "ko": "기록 보기"
+ },
+ "view_shared_status_only": {
+  "vi": "Chỉ xem tình trạng được chia sẻ, không sửa gì",
+  "en": "View shared status only, cannot change anything",
+  "ja": "共有された状況の閲覧のみ。変更はできません",
+  "ko": "공유된 상태만 볼 수 있고 아무것도 바꿀 수 없어요"
+ },
+ "viewer": {
+  "vi": "Người xem",
+  "en": "Viewer",
+  "ja": "閲覧者",
+  "ko": "열람자"
+ },
+ "wait_between_sends": {
+  "vi": "Chờ giữa các lần gửi",
+  "en": "Wait between sends",
+  "ja": "送信の間隔",
+  "ko": "보내는 간격"
+ },
+ "waiting_for_them_to": {
+  "vi": "Chờ họ nhận vai trò",
+  "en": "Waiting for them to accept the role",
+  "ja": "役割を受けるのを待っています",
+  "ko": "역할을 수락하기를 기다리는 중"
+ },
+ "waiting_to_confirm": {
+  "vi": "Chờ xác nhận",
+  "en": "Waiting to confirm",
+  "ja": "確認待ち",
+  "ko": "확인 대기 중"
+ },
+ "waiting_value": {
+  "vi": "Chờ %lld",
+  "en": "Waiting %lld",
+  "ja": "待機中 %lld",
+  "ko": "대기 %lld"
+ },
+ "watch_overdue": {
+  "vi": "Đã quá hạn.",
+  "en": "Overdue.",
+  "ja": "期限切れです。",
+  "ko": "기한이 지났어요."
+ },
+ "wednesday": {
+  "vi": "Thứ Tư",
+  "en": "Wednesday",
+  "ja": "水曜日",
+  "ko": "수요일"
+ },
+ "weekday_fri_short": {
+  "vi": "T6",
+  "en": "Fri",
+  "ja": "金",
+  "ko": "금"
+ },
+ "weekday_mon_short": {
+  "vi": "T2",
+  "en": "Mon",
+  "ja": "月",
+  "ko": "월"
+ },
+ "weekday_sat_short": {
+  "vi": "T7",
+  "en": "Sat",
+  "ja": "土",
+  "ko": "토"
+ },
+ "weekday_sun_short": {
+  "vi": "CN",
+  "en": "Sun",
+  "ja": "日",
+  "ko": "일"
+ },
+ "weekday_thu_short": {
+  "vi": "T5",
+  "en": "Thu",
+  "ja": "木",
+  "ko": "목"
+ },
+ "weekday_tue_short": {
+  "vi": "T3",
+  "en": "Tue",
+  "ja": "火",
+  "ko": "화"
+ },
+ "weekday_wed_short": {
+  "vi": "T4",
+  "en": "Wed",
+  "ja": "水",
+  "ko": "수"
+ },
+ "welcome_to_family_hug": {
+  "vi": "Chào mừng đến Family Hug",
+  "en": "Welcome to Family Hug",
+  "ja": "Family Hugへようこそ",
+  "ko": "Family Hug에 오신 것을 환영해요"
+ },
+ "wellbeing": {
+  "vi": "Sức khỏe",
+  "en": "Wellbeing",
+  "ja": "健康状態",
+  "ko": "건강 상태"
+ },
+ "when_someone_confirms_or": {
+  "vi": "Khi có người xác nhận hoặc cần giúp, bạn sẽ thấy ở đây.",
+  "en": "When someone confirms or needs help, you will see it here.",
+  "ja": "誰かが確認したり助けを必要としたりすると、ここに表示されます。",
+  "ko": "누군가 확인하거나 도움이 필요하면 여기에 표시돼요."
+ },
+ "when_you_join_admin": {
+  "vi": "Khi tham gia, quản trị viên có thể thấy bạn đã xác nhận hay chưa, và có thể gọi hoặc nhắc bạn. Bạn có thể rời nhóm bất cứ lúc nào.",
+  "en": "When you join, the admin can see whether you confirmed, and can call or remind you. You can leave at any time.",
+  "ja": "参加すると、管理者はあなたが確認したかどうかを見ることができ、電話やリマインドもできます。いつでも退出できます。",
+  "ko": "참여하면 관리자가 내가 확인했는지 볼 수 있고, 전화하거나 알림을 보낼 수 있어요. 언제든 나갈 수 있어요."
+ },
+ "who_received_it": {
+  "vi": "Ai đã nhận",
+  "en": "Who received it",
+  "ja": "受け取った人",
+  "ko": "받은 사람"
+ },
+ "whole_family_close_together": {
+  "vi": "Cả nhà luôn gần nhau",
+  "en": "The whole family, close together",
+  "ja": "家族みんなが、いつも近くに",
+  "ko": "온 가족이 가까이 함께"
+ },
+ "working_please_wait_moment": {
+  "vi": "Đang xử lý, chờ một chút.",
+  "en": "Working, please wait a moment.",
+  "ja": "処理中です。しばらくお待ちください。",
+  "ko": "처리 중이에요. 잠시만 기다려 주세요."
+ },
+ "wrong_account_or_password": {
+  "vi": "Sai tài khoản hoặc mật khẩu. Thử lại hoặc chọn \"Quên mật khẩu\".",
+  "en": "Wrong account or password. Try again or choose \"Forgot password\".",
+  "ja": "アカウントまたはパスワードが違います。もう一度お試しいただくか、「パスワードをお忘れですか？」を選んでください。",
+  "ko": "계정 또는 비밀번호가 올바르지 않아요. 다시 시도하거나 「비밀번호를 잊으셨나요?」를 선택해 주세요."
+ },
+ "wrong_code_check_each": {
+  "vi": "Mã không đúng. Kiểm tra lại từng ký tự.",
+  "en": "Wrong code. Check each character.",
+  "ja": "コードが違います。1文字ずつ確認してください。",
+  "ko": "코드가 틀렸어요. 각 글자를 확인해 주세요."
+ },
+ "wrong_password": {
+  "vi": "Mật khẩu không đúng.",
+  "en": "Wrong password.",
+  "ja": "パスワードが違います。",
+  "ko": "비밀번호가 틀렸어요."
+ },
+ "wrong_password_try_again": {
+  "vi": "Sai mật khẩu. Thử lại hoặc chọn \"Quên mật khẩu\".",
+  "en": "Wrong password. Try again or choose \"Forgot password\".",
+  "ja": "パスワードが違います。もう一度お試しいただくか、「パスワードをお忘れですか？」を選んでください。",
+  "ko": "비밀번호가 틀렸어요. 다시 시도하거나 「비밀번호를 잊으셨나요?」를 선택해 주세요."
+ },
+ "yesterday": {
+  "vi": "Hôm qua",
+  "en": "Yesterday",
+  "ja": "昨日",
+  "ko": "어제"
+ },
+ "you": {
+  "vi": "Bạn",
+  "en": "You",
+  "ja": "あなた",
+  "ko": "나"
+ },
+ "you_can_change_your": {
+  "vi": "Bạn có thể đổi tên sau trong phần Cài đặt.",
+  "en": "You can change your name later in Settings.",
+  "ja": "名前はあとで設定から変更できます。",
+  "ko": "이름은 나중에 설정에서 바꿀 수 있어요."
+ },
+ "you_can_only_view": {
+  "vi": "Bạn chỉ có quyền xem lịch.",
+  "en": "You can only view schedules.",
+  "ja": "スケジュールは閲覧のみ可能です。",
+  "ko": "일정은 볼 수만 있어요."
+ },
+ "you_can_only_view_this": {
+  "vi": "Bạn chỉ có quyền xem lịch này.",
+  "en": "You can only view this routine.",
+  "ja": "このルーティンは閲覧のみ可能です。",
+  "ko": "이 루틴은 볼 수만 있어요."
+ },
+ "you_can_undo_right": {
+  "vi": "Bạn có thể hoàn tác ngay sau đó.",
+  "en": "You can undo right after.",
+  "ja": "直後なら元に戻せます。",
+  "ko": "바로 뒤에는 되돌릴 수 있어요."
+ },
+ "you_can_undo_right_after": {
+  "vi": "Bạn có thể hoàn tác ngay sau khi xóa.",
+  "en": "You can undo right after deleting.",
+  "ja": "削除した直後なら元に戻せます。",
+  "ko": "삭제한 직후에는 되돌릴 수 있어요."
+ },
+ "you_cannot_remove_yourself": {
+  "vi": "Bạn không thể tự xóa mình. Dùng \"Rời gia đình\" trong Cá nhân.",
+  "en": "You cannot remove yourself. Use \"Leave family\" in Profile.",
+  "ja": "自分自身は削除できません。プロフィールの「ファミリーを退出」を使ってください。",
+  "ko": "자기 자신은 삭제할 수 없어요. 프로필의 「가족 나가기」를 사용해 주세요."
+ },
+ "you_do_not_have": {
+  "vi": "Bạn không có quyền",
+  "en": "You do not have permission",
+  "ja": "権限がありません",
+  "ko": "권한이 없어요"
+ },
+ "you_do_not_have_permission": {
+  "vi": "Bạn không có quyền thực hiện việc này.",
+  "en": "You do not have permission to do this.",
+  "ja": "この操作を行う権限がありません。",
+  "ko": "이 작업을 할 권한이 없어요."
+ },
+ "you_have_already_checked": {
+  "vi": "Bạn đã báo rồi.",
+  "en": "You have already checked in.",
+  "ja": "すでにチェックイン済みです。",
+  "ko": "이미 체크인했어요."
+ },
+ "you_received_it_at": {
+  "vi": "Bạn đã nhận lúc %@",
+  "en": "You received it at %@",
+  "ja": "%@に受け取りました",
+  "ko": "%@에 받았어요"
+ },
+ "you_will_be_admin": {
+  "vi": "Bạn sẽ là quản trị viên và mời người thân",
+  "en": "You will be the admin and invite your family",
+  "ja": "あなたが管理者になり、家族を招待します",
+  "ko": "내가 관리자가 되어 가족을 초대해요"
+ },
+ "you_will_no_longer": {
+  "vi": "Bạn sẽ không còn thấy thông tin của gia đình này",
+  "en": "You will no longer see this family's information",
+  "ja": "このファミリーの情報は見えなくなります",
+  "ko": "이 가족의 정보를 더 이상 볼 수 없어요"
+ },
+ "you_will_no_longer_manage": {
+  "vi": "Bạn sẽ không còn quản lý gia đình. Chỉ quản trị viên mới đổi lại được.",
+  "en": "You will no longer manage the family. Only an admin can change this back.",
+  "ja": "ファミリーを管理できなくなります。元に戻せるのは管理者だけです。",
+  "ko": "더 이상 가족을 관리할 수 없어요. 되돌릴 수 있는 것은 관리자뿐이에요."
+ },
+ "you_will_not_be": {
+  "vi": "Bạn sẽ không đổi lại được vai trò nếu không có quản trị viên khác.",
+  "en": "You will not be able to change the role back unless there is another admin.",
+  "ja": "ほかに管理者がいない限り、役割を元に戻すことはできません。",
+  "ko": "다른 관리자가 없으면 역할을 되돌릴 수 없어요."
+ },
+ "you_will_stop_getting": {
+  "vi": "Bạn sẽ không nhận thông báo của gia đình này nữa. Bạn có thể tham gia lại bằng mã mời.",
+  "en": "You will stop getting this family's notifications. You can rejoin with an invite code.",
+  "ja": "このファミリーの通知が届かなくなります。招待コードで再び参加できます。",
+  "ko": "이 가족의 알림을 더 이상 받지 않아요. 초대 코드로 다시 참여할 수 있어요."
+ },
+ "your_current_plan_has": {
+  "vi": "Gói hiện tại đã đạt giới hạn thành viên.",
+  "en": "Your current plan has reached its member limit.",
+  "ja": "現在のプランはメンバー数の上限に達しました。",
+  "ko": "현재 요금제가 구성원 수 한도에 도달했어요."
+ },
+ "your_data_was_copied": {
+  "vi": "Đã sao chép dữ liệu của bạn",
+  "en": "Your data was copied",
+  "ja": "データをコピーしました",
+  "ko": "데이터를 복사했어요"
+ },
+ "your_family": {
+  "vi": "Gia đình của bạn",
+  "en": "Your family",
+  "ja": "あなたのファミリー",
+  "ko": "우리 가족"
+ },
+ "your_family_got_it": {
+  "vi": "Gia đình đã nhận.",
+  "en": "Your family got it.",
+  "ja": "家族に届きました。",
+  "ko": "가족에게 전달됐어요."
+ },
+ "your_family_has_been": {
+  "vi": "Đã báo gia đình bạn cần giúp.",
+  "en": "Your family has been told you need help.",
+  "ja": "助けが必要なことを家族に伝えました。",
+  "ko": "도움이 필요하다는 것을 가족에게 알렸어요."
+ },
+ "your_name": {
+  "vi": "Tên của bạn",
+  "en": "Your name",
+  "ja": "お名前",
+  "ko": "이름"
+ },
+ "your_own_check_ins": {
+  "vi": "Xác nhận của mình, gọi người thân, gửi Cần giúp",
+  "en": "Your own check-ins, call family, send Help",
+  "ja": "自分のチェックイン、家族への電話、助けを求める連絡の送信",
+  "ko": "내 체크인, 가족에게 전화, 도움 요청 보내기"
+ },
+ "your_plan_has_reached": {
+  "vi": "Gói hiện tại đã đạt giới hạn.",
+  "en": "Your plan has reached its limit.",
+  "ja": "プランの上限に達しました。",
+  "ko": "요금제 한도에 도달했어요."
+ },
+ "your_profile_and_settings": {
+  "vi": "Hồ sơ và cài đặt của bạn sẽ bị xóa. Việc này không thể hoàn tác.",
+  "en": "Your profile and settings will be deleted. This cannot be undone.",
+  "ja": "プロフィールと設定が削除されます。元に戻せません。",
+  "ko": "프로필과 설정이 삭제돼요. 되돌릴 수 없어요."
+ },
+ "your_question": {
+  "vi": "Câu hỏi của bạn",
+  "en": "Your question",
+  "ja": "質問",
+  "ko": "질문"
+ },
+ "your_role_cannot_do": {
+  "vi": "Vai trò của bạn không làm được việc này. Hỏi chủ nhóm nếu cần.",
+  "en": "Your role cannot do this. Ask the organizer if needed.",
+  "ja": "あなたの役割ではこの操作はできません。必要なら主催者に相談してください。",
+  "ko": "내 역할로는 이 작업을 할 수 없어요. 필요하면 주최자에게 문의해 주세요."
+ },
+ "your_role_is_view": {
+  "vi": "Vai trò của bạn chỉ được xem.",
+  "en": "Your role is view-only.",
+  "ja": "あなたの役割は閲覧のみです。",
+  "ko": "내 역할은 보기 전용이에요."
+ },
+ "your_session_has_expired": {
+  "vi": "Phiên đăng nhập đã hết hạn. Hãy đăng nhập lại.",
+  "en": "Your session has expired. Please sign in again.",
+  "ja": "セッションの期限が切れました。もう一度サインインしてください。",
+  "ko": "세션이 만료되었어요. 다시 로그인해 주세요."
+ }
+}

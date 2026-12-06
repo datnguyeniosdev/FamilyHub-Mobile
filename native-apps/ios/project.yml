@@ -1,0 +1,136 @@
+name: FamilyHug
+options:
+  developmentLanguage: vi
+  bundleIdPrefix: vn.familyhug
+  deploymentTarget:
+    iOS: "17.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.10"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  FamilyHug:
+    type: application
+    supportedDestinations: [iOS, macCatalyst]   # iPhone, iPad, Mac (Catalyst)
+    sources:
+      - FamilyHug
+      - Shared           # widget views and Live Activity attributes: the extension and the DEBUG gallery use the same files
+    info:
+      path: FamilyHug/Info.plist
+      properties:
+        UILaunchScreen:
+          UIImageName: LaunchMark          # the same mark the in-app splash draws, in the same place
+          UIImageRespectsSafeAreaInsets: false
+          UIColorName: LaunchBackground    # page colour, light and dark
+        CFBundleLocalizations: [vi, en, ja, ko]
+        CFBundleDevelopmentRegion: vi
+        NSSupportsLiveActivities: true      # app-driven only: the server has no APNs yet
+        CFBundleURLTypes:
+          - CFBundleURLName: vn.familyhug
+            CFBundleURLSchemes: [familyhug]
+        FHApiBaseURL: $(FH_API_BASE_URL)   # server root; empty = "server not configured" screen
+    dependencies:
+      - target: FamilyHugWatch
+        embed: true
+        platformFilter: iOS   # the watch app is not embedded in the Mac build
+      - target: FamilyHugWidgets
+        embed: true
+    postBuildScripts:
+      - name: ATS local networking (Debug only)
+        basedOnDependencyAnalysis: false
+        inputFiles:
+          - $(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)   # run after the plist was produced
+        script: |
+          # The dev server is http://127.0.0.1. Release keeps the default ATS (https only): no exception in its Info.plist.
+          if [ "$CONFIGURATION" = "Debug" ]; then
+            P="$TARGET_BUILD_DIR/$INFOPLIST_PATH"
+            /usr/libexec/PlistBuddy -c "Delete :NSAppTransportSecurity" "$P" 2>/dev/null || true
+            /usr/libexec/PlistBuddy -c "Add :NSAppTransportSecurity dict" -c "Add :NSAppTransportSecurity:NSAllowsLocalNetworking bool true" "$P"
+          fi
+    settings:
+      base:
+        FH_API_BASE_URL: ""   # Release: set the production https host here or per build (-FH_API_BASE_URL=...). Never invented.
+        PRODUCT_BUNDLE_IDENTIFIER: vn.familyhug.native
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_CFBundleDisplayName: "Family Hug"
+        GENERATE_INFOPLIST_FILE: YES
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_ENTITLEMENTS: FamilyHug/FamilyHug.entitlements
+      configs:
+        Debug:
+          FH_API_BASE_URL: "http://127.0.0.1:8787"
+  FamilyHugWidgets:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - FamilyHugWidgets    # W01 to W05 + the two Live Activities (copied from native/ios/WidgetExtension; the Flutter app still builds from the originals)
+      - Shared
+      - FamilyHug/Theme/Tokens.swift   # Brand colours
+      - path: FamilyHugWidgetsApp/FamilyHugWidgets.entitlements
+        buildPhase: none
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: vn.familyhug.native.widgets
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: "Family Hug"
+        CODE_SIGN_ENTITLEMENTS: FamilyHugWidgetsApp/FamilyHugWidgets.entitlements
+        SKIP_INSTALL: YES
+    info:
+      path: FamilyHugWidgetsApp/Info.plist
+      properties:
+        CFBundleDisplayName: Family Hug
+        CFBundleLocalizations: [vi, en, ja, ko]
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+  FamilyHugWatch:
+    type: application
+    platform: watchOS
+    deploymentTarget: "10.0"
+    sources:
+      - FamilyHugWatch
+      - FamilyHug/Domain
+      - FamilyHug/Theme
+      - FamilyHug/Features/CheckIn
+      - FamilyHug/Core/Tr.swift
+      - FamilyHug/Core/Accessibility.swift
+      - FamilyHug/Localizable.xcstrings
+      - FamilyHugWatch/Assets.xcassets
+    settings:
+      base:
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        PRODUCT_BUNDLE_IDENTIFIER: vn.familyhug.native.watchkitapp
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: "Family Hug"
+        INFOPLIST_KEY_WKCompanionAppBundleIdentifier: vn.familyhug.native
+  FamilyHugTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [FamilyHugTests]
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: vn.familyhug.native.tests
+    dependencies:
+      - target: FamilyHug
+  FamilyHugUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [FamilyHugUITests]
+    dependencies:
+      - target: FamilyHug
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: vn.familyhug.native.uitests
+schemes:
+  FamilyHug:
+    build:
+      targets:
+        FamilyHug: all
+    test:
+      targets: [FamilyHugTests, FamilyHugUITests]

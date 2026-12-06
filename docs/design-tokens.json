@@ -1,0 +1,192 @@
+{
+  "$description": "Family Hug design tokens, generated from packages/design_system. Units: pt (iOS), dp/sp (Android).",
+  "brand": {
+    "primary": "#005B55",
+    "success": "#28764F",
+    "warning": "#F6C85F",
+    "emergency": "#C92D2D",
+    "onPrimary": "#FFFFFF"
+  },
+  "spacing": [
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    32,
+    40,
+    48
+  ],
+  "motion": {
+    "pressScale": 0.96,
+    "pressMs": [
+      120,
+      180
+    ]
+  },
+  "modes": {
+    "standard": {
+      "light": {
+        "color": {
+          "background": "#F0F3EB",
+          "surface": "#F8F8F6",
+          "sage": "#DCECE0",
+          "ink": "#202B28",
+          "secondary": "#52665D",
+          "border": "#DCE5DF",
+          "accent": "#005B55",
+          "danger": "#9B1F1F"
+        },
+        "size": {
+          "display": 32.0,
+          "title": 24.0,
+          "body": 17.0,
+          "supporting": 15.0,
+          "buttonFont": 18.0,
+          "primaryHeight": 60.0,
+          "rowHeight": 64.0,
+          "actionBarHeight": 72.0,
+          "chipHeight": 30.0,
+          "checkInDiameter": 264.0,
+          "cardRadius": 20.0,
+          "buttonRadius": 28.0
+        }
+      },
+      "dark": {
+        "color": {
+          "background": "#101C19",
+          "surface": "#1A2924",
+          "sage": "#294138",
+          "ink": "#F1F6F2",
+          "secondary": "#B5C9BE",
+          "border": "#40584D",
+          "accent": "#91D5C5",
+          "danger": "#FFB4AB"
+        },
+        "size": {
+          "display": 32.0,
+          "title": 24.0,
+          "body": 17.0,
+          "supporting": 15.0,
+          "buttonFont": 18.0,
+          "primaryHeight": 60.0,
+          "rowHeight": 64.0,
+          "actionBarHeight": 72.0,
+          "chipHeight": 30.0,
+          "checkInDiameter": 264.0,
+          "cardRadius": 20.0,
+          "buttonRadius": 28.0
+        }
+      }
+    },
+    "senior": {
+      "light": {
+        "color": {
+          "background": "#FAFCF8",
+          "surface": "#FFFFFF",
+          "sage": "#DCECE0",
+          "ink": "#1A1612",
+          "secondary": "#37463F",
+          "border": "#A9BAAE",
+          "accent": "#005B55",
+          "danger": "#9B1F1F"
+        },
+        "size": {
+          "display": 40.0,
+          "title": 30.0,
+          "body": 22.0,
+          "supporting": 18.0,
+          "buttonFont": 22.0,
+          "primaryHeight": 76.0,
+          "rowHeight": 88.0,
+          "actionBarHeight": 88.0,
+          "chipHeight": 36.0,
+          "checkInDiameter": 288.0,
+          "cardRadius": 20.0,
+          "buttonRadius": 32.0
+        }
+      },
+      "dark": {
+        "color": {
+          "background": "#0A1512",
+          "surface": "#14211D",
+          "sage": "#294138",
+          "ink": "#FFFFFF",
+          "secondary": "#D0DED7",
+          "border": "#6A8478",
+          "accent": "#91D5C5",
+          "danger": "#FFB4AB"
+        },
+        "size": {
+          "display": 40.0,
+          "title": 30.0,
+          "body": 22.0,
+          "supporting": 18.0,
+          "buttonFont": 22.0,
+          "primaryHeight": 76.0,
+          "rowHeight": 88.0,
+          "actionBarHeight": 88.0,
+          "chipHeight": 36.0,
+          "checkInDiameter": 288.0,
+          "cardRadius": 20.0,
+          "buttonRadius": 32.0
+        }
+      }
+    },
+    "kids": {
+      "light": {
+        "color": {
+          "background": "#FFF7E6",
+          "surface": "#FFFDF9",
+          "sage": "#DCECE0",
+          "ink": "#2F2A24",
+          "secondary": "#574F40",
+          "border": "#EBD9B4",
+          "accent": "#005B55",
+          "danger": "#9B1F1F"
+        },
+        "size": {
+          "display": 34.0,
+          "title": 26.0,
+          "body": 19.0,
+          "supporting": 16.0,
+          "buttonFont": 20.0,
+          "primaryHeight": 64.0,
+          "rowHeight": 72.0,
+          "actionBarHeight": 80.0,
+          "chipHeight": 34.0,
+          "checkInDiameter": 264.0,
+          "cardRadius": 24.0,
+          "buttonRadius": 32.0
+        }
+      },
+      "dark": {
+        "color": {
+          "background": "#101C19",
+          "surface": "#1A2924",
+          "sage": "#294138",
+          "ink": "#F1F6F2",
+          "secondary": "#B5C9BE",
+          "border": "#40584D",
+          "accent": "#91D5C5",
+          "danger": "#FFB4AB"
+        },
+        "size": {
+          "display": 34.0,
+          "title": 26.0,
+          "body": 19.0,
+          "supporting": 16.0,
+          "buttonFont": 20.0,
+          "primaryHeight": 64.0,
+          "rowHeight": 72.0,
+          "actionBarHeight": 80.0,
+          "chipHeight": 34.0,
+          "checkInDiameter": 264.0,
+          "cardRadius": 24.0,
+          "buttonRadius": 32.0
+        }
+      }
+    }
+  }
+}
