@@ -1,0 +1,1332 @@
+{
+ "sourceLanguage": "vi",
+ "version": "1.0",
+ "strings": {
+  "activity_call_115": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nếu nguy hiểm, hãy tự gọi 115. Ứng dụng không gọi cấp cứu thay bạn."
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "If it is dangerous, call 115 yourself. The app does not call emergency services for you."
+     }
+    }
+   }
+  },
+  "activity_confirmed_at_value": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Đã xác nhận lúc %@"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Confirmed at %@"
+     }
+    }
+   }
+  },
+  "activity_due": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Đang chờ bạn xác nhận"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Waiting for you to check in"
+     }
+    }
+   }
+  },
+  "activity_due_until_value": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Xác nhận trước %@"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Check in before %@"
+     }
+    }
+   }
+  },
+  "activity_expired": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Đã hết hạn"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Expired"
+     }
+    }
+   }
+  },
+  "activity_help_ack": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Có người thân đã nhận tin"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "A relative received it"
+     }
+    }
+   }
+  },
+  "activity_help_ack_at_value": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Đã nhận tin lúc %@"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Received at %@"
+     }
+    }
+   }
+  },
+  "activity_help_ack_by_value": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%@ đã nhận tin"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%@ received it"
+     }
+    }
+   }
+  },
+  "activity_help_cancelled": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Yêu cầu đã được hủy"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "The request was cancelled"
+     }
+    }
+   }
+  },
+  "activity_help_failed_update": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Chưa cập nhật được trạng thái"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Could not update the status"
+     }
+    }
+   }
+  },
+  "activity_help_last_known": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lần cuối: đã báo cho người thân. Mở ứng dụng để xem."
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Last known: your family was notified. Open the app to check."
+     }
+    }
+   }
+  },
+  "activity_help_resolved": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Yêu cầu đã được xử lý"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "The request was handled"
+     }
+    }
+   }
+  },
+  "activity_help_sent": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Đã báo cho người thân"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Your family has been notified"
+     }
+    }
+   }
+  },
+  "activity_help_title": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Yêu cầu Cần giúp"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Help request"
+     }
+    }
+   }
+  },
+  "activity_help_waiting": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Đang chờ người thân phản hồi."
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Waiting for a relative to answer."
+     }
+    }
+   }
+  },
+  "activity_island_ack": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Đã nhận"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Received"
+     }
+    }
+   }
+  },
+  "activity_island_cancelled": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Đã hủy"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cancelled"
+     }
+    }
+   }
+  },
+  "activity_island_done": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Xong"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Done"
+     }
+    }
+   }
+  },
+  "activity_island_expired": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Hết hạn"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Expired"
+     }
+    }
+   }
+  },
+  "activity_island_queued": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Chờ gửi"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Waiting"
+     }
+    }
+   }
+  },
+  "activity_island_sending": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Đang gửi"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Sending"
+     }
+    }
+   }
+  },
+  "activity_island_sent": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Đã báo"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Notified"
+     }
+    }
+   }
+  },
+  "activity_island_unknown": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Chưa rõ"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Unknown"
+     }
+    }
+   }
+  },
+  "activity_queued": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Chưa gửi được, đang chờ. Mở ứng dụng."
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Not sent yet, waiting. Open the app."
+     }
+    }
+   }
+  },
+  "activity_sending": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Đang gửi cho người thân…"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Sending to your family…"
+     }
+    }
+   }
+  },
+  "activity_updated_at_value": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cập nhật lúc %@"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Updated at %@"
+     }
+    }
+   }
+  },
+  "activity_updated_stale_value": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cập nhật lúc %@ · có thể đã cũ"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Updated at %@ · may be old"
+     }
+    }
+   }
+  },
+  "widget_call_add": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Thêm số để gọi"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Add a number to call"
+     }
+    }
+   }
+  },
+  "widget_call_desc": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Mở bàn phím gọi cho người liên hệ chính."
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Opens the dialer for your main contact."
+     }
+    }
+   }
+  },
+  "widget_call_name": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gọi người thân"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Call family"
+     }
+    }
+   }
+  },
+  "widget_call_value": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Gọi %@"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Call %@"
+     }
+    }
+   }
+  },
+  "widget_checkin_desc": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Báo cho gia đình bằng một chạm. Trạng thái luôn lấy từ ứng dụng."
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Tell your family with one tap. The state always comes from the app."
+     }
+    }
+   }
+  },
+  "widget_checkin_name": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Xác nhận nhanh"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Quick check-in"
+     }
+    }
+   }
+  },
+  "widget_confirm": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Xác nhận"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Confirm"
+     }
+    }
+   }
+  },
+  "widget_confirmed": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Đã xác nhận"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Confirmed"
+     }
+    }
+   }
+  },
+  "widget_confirmed_at": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Đã xác nhận lúc %@"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Confirmed at %@"
+     }
+    }
+   }
+  },
+  "widget_done": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "đã xong"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "done"
+     }
+    }
+   }
+  },
+  "widget_done_of_value": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%1$lld/%2$lld đã xong"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%1$lld of %2$lld done"
+     }
+    }
+   }
+  },
+  "widget_expired": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Không còn cần nữa"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "No longer needed"
+     }
+    }
+   }
+  },
+  "widget_failed": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Chưa gửi được. Mở ứng dụng để thử lại."
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Could not send. Open the app to try again."
+     }
+    }
+   }
+  },
+  "widget_help_desc": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Mở ứng dụng ở nút Cần giúp. Không tự gửi."
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Opens the app at the Help button. It never sends by itself."
+     }
+    }
+   }
+  },
+  "widget_help_name": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cần giúp"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Need help"
+     }
+    }
+   }
+  },
+  "widget_help_open": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Mở ứng dụng"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Open the app"
+     }
+    }
+   }
+  },
+  "widget_inline_overdue_value": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Family Hug · %lld quá hạn"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Family Hug · %lld overdue"
+     }
+    }
+   }
+  },
+  "widget_last_confirmed_value": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lần xác nhận gần nhất: %@"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Last confirmed: %@"
+     }
+    }
+   }
+  },
+  "widget_level_heavy": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nặng"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Heavy"
+     }
+    }
+   }
+  },
+  "widget_level_light": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nhẹ"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Light"
+     }
+    }
+   }
+  },
+  "widget_level_medium": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Vừa"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Medium"
+     }
+    }
+   }
+  },
+  "widget_no_activity": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Chưa có hoạt động"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "No activity yet"
+     }
+    }
+   }
+  },
+  "widget_no_data": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Chưa có dữ liệu"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "No data yet"
+     }
+    }
+   }
+  },
+  "widget_no_request": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Không có yêu cầu"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nothing to confirm"
+     }
+    }
+   }
+  },
+  "widget_no_schedule": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Chưa có lịch"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "No schedule yet"
+     }
+    }
+   }
+  },
+  "widget_nobody_overdue": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Không ai quá hạn"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nobody is overdue"
+     }
+    }
+   }
+  },
+  "widget_not_confirmed_yet": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Chưa xác nhận"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Not confirmed yet"
+     }
+    }
+   }
+  },
+  "widget_not_due": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Chưa đến giờ"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Not due yet"
+     }
+    }
+   }
+  },
+  "widget_not_due_at": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Chưa đến giờ. Mở lúc %@"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Not due yet. Opens at %@"
+     }
+    }
+   }
+  },
+  "widget_open_app": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Mở ứng dụng"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Open the app"
+     }
+    }
+   }
+  },
+  "widget_overdue": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Quá hạn"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Overdue"
+     }
+    }
+   }
+  },
+  "widget_overdue_count_value": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%lld quá hạn"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%lld overdue"
+     }
+    }
+   }
+  },
+  "widget_overdue_list": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Người quá hạn"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Who is overdue"
+     }
+    }
+   }
+  },
+  "widget_overview_desc": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bao nhiêu người đã xác nhận và ai đang quá hạn."
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "How many people checked in and who is overdue."
+     }
+    }
+   }
+  },
+  "widget_overview_name": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Tổng quan gia đình"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Family overview"
+     }
+    }
+   }
+  },
+  "widget_queued": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Chờ gửi. Mở ứng dụng để hoàn tất."
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Waiting to send. Open the app to finish."
+     }
+    }
+   }
+  },
+  "widget_recent_activity": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Hoạt động gần đây"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Recent activity"
+     }
+    }
+   }
+  },
+  "widget_recipients_value": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Báo cho: %@"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Tells: %@"
+     }
+    }
+   }
+  },
+  "widget_routine_generic": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lịch xác nhận"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Check-in routine"
+     }
+    }
+   }
+  },
+  "widget_schedule_desc": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Các lần xác nhận sắp tới."
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "The next check-ins."
+     }
+    }
+   }
+  },
+  "widget_schedule_name": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lịch tiếp theo"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Next schedule"
+     }
+    }
+   }
+  },
+  "widget_stale_open_app": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dữ liệu cũ. Mở ứng dụng."
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Old data. Open the app."
+     }
+    }
+   }
+  },
+  "widget_stale_short": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dữ liệu cũ"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Old data"
+     }
+    }
+   }
+  },
+  "widget_stale_updated_at": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cũ · cập nhật %@"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Old · updated %@"
+     }
+    }
+   }
+  },
+  "widget_time_to_check_in": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Đến giờ xác nhận"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Time to check in"
+     }
+    }
+   }
+  },
+  "widget_unlock_to_see": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Mở khóa để xem chi tiết"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Unlock to see details"
+     }
+    }
+   }
+  },
+  "widget_updated_at": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cập nhật %@"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Updated %@"
+     }
+    }
+   }
+  },
+  "widget_value_h": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%lld giờ"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%lld h"
+     }
+    }
+   }
+  },
+  "widget_value_h_value": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%lld giờ %@"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%lld h %@"
+     }
+    }
+   }
+  },
+  "widget_value_min": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%lld phút"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%lld min"
+     }
+    }
+   }
+  },
+  "widget_waiting": {
+   "extractionState": "manual",
+   "localizations": {
+    "vi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Chờ"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Waiting"
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,18 @@
+name: fcm_push
+description: Optional Firebase Cloud Messaging adapter for push tokens and SOS data messages. NOT a dependency of the app until Firebase is configured (see README).
+publish_to: none
+resolution: workspace
+environment:
+  sdk: ^3.10.0
+  flutter: ">=3.38.0"
+dependencies:
+  firebase_core: ^5.1.0
+  firebase_messaging: ^17.0.1
+  flutter:
+    sdk: flutter
+  native_services:
+  shared_preferences: ^2.3.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0

@@ -1,0 +1,11 @@
+name: family_hug_workspace
+publish_to: none
+environment:
+  sdk: ^3.10.0
+workspace:
+  - apps/family_hug
+  - packages/core
+  - packages/design_system
+  - packages/fcm_push
+  - packages/native_services
+  - packages/watch_bridge

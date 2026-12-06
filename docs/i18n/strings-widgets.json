@@ -1,0 +1,314 @@
+{
+ "widget_checkin_name": {
+  "vi": "Xác nhận nhanh",
+  "en": "Quick check-in"
+ },
+ "widget_checkin_desc": {
+  "vi": "Báo cho gia đình bằng một chạm. Trạng thái luôn lấy từ ứng dụng.",
+  "en": "Tell your family with one tap. The state always comes from the app."
+ },
+ "widget_overview_name": {
+  "vi": "Tổng quan gia đình",
+  "en": "Family overview"
+ },
+ "widget_overview_desc": {
+  "vi": "Bao nhiêu người đã xác nhận và ai đang quá hạn.",
+  "en": "How many people checked in and who is overdue."
+ },
+ "widget_schedule_name": {
+  "vi": "Lịch tiếp theo",
+  "en": "Next schedule"
+ },
+ "widget_schedule_desc": {
+  "vi": "Các lần xác nhận sắp tới.",
+  "en": "The next check-ins."
+ },
+ "widget_help_name": {
+  "vi": "Cần giúp",
+  "en": "Need help"
+ },
+ "widget_help_desc": {
+  "vi": "Mở ứng dụng ở nút Cần giúp. Không tự gửi.",
+  "en": "Opens the app at the Help button. It never sends by itself."
+ },
+ "widget_help_open": {
+  "vi": "Mở ứng dụng",
+  "en": "Open the app"
+ },
+ "widget_call_name": {
+  "vi": "Gọi người thân",
+  "en": "Call family"
+ },
+ "widget_call_desc": {
+  "vi": "Mở bàn phím gọi cho người liên hệ chính.",
+  "en": "Opens the dialer for your main contact."
+ },
+ "widget_call_value": {
+  "vi": "Gọi %@",
+  "en": "Call %@"
+ },
+ "widget_call_add": {
+  "vi": "Thêm số để gọi",
+  "en": "Add a number to call"
+ },
+ "widget_time_to_check_in": {
+  "vi": "Đến giờ xác nhận",
+  "en": "Time to check in"
+ },
+ "widget_confirm": {
+  "vi": "Xác nhận",
+  "en": "Confirm"
+ },
+ "widget_no_request": {
+  "vi": "Không có yêu cầu",
+  "en": "Nothing to confirm"
+ },
+ "widget_stale_open_app": {
+  "vi": "Dữ liệu cũ. Mở ứng dụng.",
+  "en": "Old data. Open the app."
+ },
+ "widget_queued": {
+  "vi": "Chờ gửi. Mở ứng dụng để hoàn tất.",
+  "en": "Waiting to send. Open the app to finish."
+ },
+ "widget_confirmed": {
+  "vi": "Đã xác nhận",
+  "en": "Confirmed"
+ },
+ "widget_confirmed_at": {
+  "vi": "Đã xác nhận lúc %@",
+  "en": "Confirmed at %@"
+ },
+ "widget_failed": {
+  "vi": "Chưa gửi được. Mở ứng dụng để thử lại.",
+  "en": "Could not send. Open the app to try again."
+ },
+ "widget_not_due": {
+  "vi": "Chưa đến giờ",
+  "en": "Not due yet"
+ },
+ "widget_not_due_at": {
+  "vi": "Chưa đến giờ. Mở lúc %@",
+  "en": "Not due yet. Opens at %@"
+ },
+ "widget_expired": {
+  "vi": "Không còn cần nữa",
+  "en": "No longer needed"
+ },
+ "widget_open_app": {
+  "vi": "Mở ứng dụng",
+  "en": "Open the app"
+ },
+ "widget_not_confirmed_yet": {
+  "vi": "Chưa xác nhận",
+  "en": "Not confirmed yet"
+ },
+ "widget_updated_at": {
+  "vi": "Cập nhật %@",
+  "en": "Updated %@"
+ },
+ "widget_stale_updated_at": {
+  "vi": "Cũ · cập nhật %@",
+  "en": "Old · updated %@"
+ },
+ "widget_stale_short": {
+  "vi": "Dữ liệu cũ",
+  "en": "Old data"
+ },
+ "widget_no_data": {
+  "vi": "Chưa có dữ liệu",
+  "en": "No data yet"
+ },
+ "widget_recipients_value": {
+  "vi": "Báo cho: %@",
+  "en": "Tells: %@"
+ },
+ "widget_last_confirmed_value": {
+  "vi": "Lần xác nhận gần nhất: %@",
+  "en": "Last confirmed: %@"
+ },
+ "widget_recent_activity": {
+  "vi": "Hoạt động gần đây",
+  "en": "Recent activity"
+ },
+ "widget_no_activity": {
+  "vi": "Chưa có hoạt động",
+  "en": "No activity yet"
+ },
+ "widget_unlock_to_see": {
+  "vi": "Mở khóa để xem chi tiết",
+  "en": "Unlock to see details"
+ },
+ "widget_done": {
+  "vi": "đã xong",
+  "en": "done"
+ },
+ "widget_done_of_value": {
+  "vi": "%1$lld/%2$lld đã xong",
+  "en": "%1$lld of %2$lld done"
+ },
+ "widget_waiting": {
+  "vi": "Chờ",
+  "en": "Waiting"
+ },
+ "widget_overdue": {
+  "vi": "Quá hạn",
+  "en": "Overdue"
+ },
+ "widget_overdue_count_value": {
+  "vi": "%lld quá hạn",
+  "en": "%lld overdue"
+ },
+ "widget_inline_overdue_value": {
+  "vi": "Family Hug · %lld quá hạn",
+  "en": "Family Hug · %lld overdue"
+ },
+ "widget_nobody_overdue": {
+  "vi": "Không ai quá hạn",
+  "en": "Nobody is overdue"
+ },
+ "widget_overdue_list": {
+  "vi": "Người quá hạn",
+  "en": "Who is overdue"
+ },
+ "widget_level_light": {
+  "vi": "Nhẹ",
+  "en": "Light"
+ },
+ "widget_level_medium": {
+  "vi": "Vừa",
+  "en": "Medium"
+ },
+ "widget_level_heavy": {
+  "vi": "Nặng",
+  "en": "Heavy"
+ },
+ "widget_value_min": {
+  "vi": "%lld phút",
+  "en": "%lld min"
+ },
+ "widget_value_h": {
+  "vi": "%lld giờ",
+  "en": "%lld h"
+ },
+ "widget_value_h_value": {
+  "vi": "%lld giờ %@",
+  "en": "%lld h %@"
+ },
+ "widget_no_schedule": {
+  "vi": "Chưa có lịch",
+  "en": "No schedule yet"
+ },
+ "widget_routine_generic": {
+  "vi": "Lịch xác nhận",
+  "en": "Check-in routine"
+ },
+ "activity_help_title": {
+  "vi": "Yêu cầu Cần giúp",
+  "en": "Help request"
+ },
+ "activity_help_sent": {
+  "vi": "Đã báo cho người thân",
+  "en": "Your family has been notified"
+ },
+ "activity_help_waiting": {
+  "vi": "Đang chờ người thân phản hồi.",
+  "en": "Waiting for a relative to answer."
+ },
+ "activity_help_ack": {
+  "vi": "Có người thân đã nhận tin",
+  "en": "A relative received it"
+ },
+ "activity_help_ack_by_value": {
+  "vi": "%@ đã nhận tin",
+  "en": "%@ received it"
+ },
+ "activity_help_ack_at_value": {
+  "vi": "Đã nhận tin lúc %@",
+  "en": "Received at %@"
+ },
+ "activity_help_resolved": {
+  "vi": "Yêu cầu đã được xử lý",
+  "en": "The request was handled"
+ },
+ "activity_help_cancelled": {
+  "vi": "Yêu cầu đã được hủy",
+  "en": "The request was cancelled"
+ },
+ "activity_help_failed_update": {
+  "vi": "Chưa cập nhật được trạng thái",
+  "en": "Could not update the status"
+ },
+ "activity_help_last_known": {
+  "vi": "Lần cuối: đã báo cho người thân. Mở ứng dụng để xem.",
+  "en": "Last known: your family was notified. Open the app to check."
+ },
+ "activity_call_115": {
+  "vi": "Nếu nguy hiểm, hãy tự gọi 115. Ứng dụng không gọi cấp cứu thay bạn.",
+  "en": "If it is dangerous, call 115 yourself. The app does not call emergency services for you."
+ },
+ "activity_updated_at_value": {
+  "vi": "Cập nhật lúc %@",
+  "en": "Updated at %@"
+ },
+ "activity_updated_stale_value": {
+  "vi": "Cập nhật lúc %@ · có thể đã cũ",
+  "en": "Updated at %@ · may be old"
+ },
+ "activity_island_sent": {
+  "vi": "Đã báo",
+  "en": "Notified"
+ },
+ "activity_island_ack": {
+  "vi": "Đã nhận",
+  "en": "Received"
+ },
+ "activity_island_done": {
+  "vi": "Xong",
+  "en": "Done"
+ },
+ "activity_island_cancelled": {
+  "vi": "Đã hủy",
+  "en": "Cancelled"
+ },
+ "activity_island_unknown": {
+  "vi": "Chưa rõ",
+  "en": "Unknown"
+ },
+ "activity_island_sending": {
+  "vi": "Đang gửi",
+  "en": "Sending"
+ },
+ "activity_island_queued": {
+  "vi": "Chờ gửi",
+  "en": "Waiting"
+ },
+ "activity_island_expired": {
+  "vi": "Hết hạn",
+  "en": "Expired"
+ },
+ "activity_due": {
+  "vi": "Đang chờ bạn xác nhận",
+  "en": "Waiting for you to check in"
+ },
+ "activity_due_until_value": {
+  "vi": "Xác nhận trước %@",
+  "en": "Check in before %@"
+ },
+ "activity_sending": {
+  "vi": "Đang gửi cho người thân…",
+  "en": "Sending to your family…"
+ },
+ "activity_confirmed_at_value": {
+  "vi": "Đã xác nhận lúc %@",
+  "en": "Confirmed at %@"
+ },
+ "activity_queued": {
+  "vi": "Chưa gửi được, đang chờ. Mở ứng dụng.",
+  "en": "Not sent yet, waiting. Open the app."
+ },
+ "activity_expired": {
+  "vi": "Đã hết hạn",
+  "en": "Expired"
+ }
+}

@@ -1,0 +1,2335 @@
+[
+  {
+    "key": "splash",
+    "title": "Màn hình chào (Splash)",
+    "route": "/splash",
+    "who": "Chưa đăng nhập. Người đã đăng nhập bị chuyển thẳng về / (hoặc về /family/setup/start nếu chưa có gia đình).",
+    "purpose": "Hiện logo trái tim và khẩu hiệu khoảng 0,9 giây rồi tự chuyển đi. Lần đầu mở app thì sang giới thiệu, các lần sau sang màn Chào mừng.",
+    "elements": [
+      "Logo trái tim trong đĩa xanh",
+      "Tên 'Family Hug'",
+      "Khẩu hiệu 'Một chạm, cả nhà yên tâm'"
+    ],
+    "buttons": [],
+    "states": [
+      "Tự chuyển sau 900 ms: /onboarding/1 nếu chưa xem giới thiệu (cờ fh.onboarded), ngược lại /auth/welcome",
+      "Không có trạng thái tải/lỗi"
+    ],
+    "notes": "Không có nút nào. Người chưa đăng nhập mở link sâu (ví dụ /checkin/...) sẽ bị đưa về /splash và mất đích đến, không có returnTo."
+  },
+  {
+    "key": "onboarding-1",
+    "title": "Giới thiệu 1/3: Cả nhà trong một nhóm",
+    "route": "/onboarding/1",
+    "who": "Chưa đăng nhập",
+    "purpose": "Giải thích ý tưởng nhóm gia đình: tạo gia đình, mời người thân, mỗi người chọn kiểu giao diện riêng.",
+    "elements": [
+      "Nút 'Bỏ qua' góc phải trên",
+      "Vòng tròn xanh nhạt có biểu tượng nhóm người",
+      "Tiêu đề 'Cả nhà trong một nhóm'",
+      "Đoạn mô tả",
+      "3 chấm tiến độ (không bấm được)",
+      "Nút 'Tiếp tục'"
+    ],
+    "buttons": [
+      {
+        "label": "Bỏ qua",
+        "en": "Skip",
+        "does": "Lưu đã xem giới thiệu rồi chuyển sang /auth/welcome",
+        "inPlace": false
+      },
+      {
+        "label": "Tiếp tục",
+        "en": "Continue",
+        "does": "Sang /onboarding/2",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Một biến thể của cùng màn OnboardingScreen (tham số page)",
+      "Số trang ngoài 1-3 được ép về trang gần nhất"
+    ],
+    "notes": "Không có nút Quay lại và chấm tiến độ không bấm được. Đây là luồng thiết lập nên được phép điều hướng (R1 mục 3)."
+  },
+  {
+    "key": "onboarding-2",
+    "title": "Giới thiệu 2/3: Một chạm là xong",
+    "route": "/onboarding/2",
+    "who": "Chưa đăng nhập",
+    "purpose": "Giải thích rằng chỉ cần chạm một lần để báo 'Tôi vẫn khỏe' hay 'Đã uống thuốc', không mở thêm màn nào.",
+    "elements": [
+      "Nút 'Bỏ qua'",
+      "Vòng tròn có biểu tượng trái tim",
+      "Tiêu đề 'Một chạm là xong'",
+      "Đoạn mô tả",
+      "3 chấm tiến độ",
+      "Nút 'Tiếp tục'"
+    ],
+    "buttons": [
+      {
+        "label": "Bỏ qua",
+        "en": "Skip",
+        "does": "Lưu đã xem giới thiệu rồi chuyển sang /auth/welcome",
+        "inPlace": false
+      },
+      {
+        "label": "Tiếp tục",
+        "en": "Continue",
+        "does": "Sang /onboarding/3",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Cùng màn OnboardingScreen, page = 2"
+    ],
+    "notes": ""
+  },
+  {
+    "key": "onboarding-3",
+    "title": "Giới thiệu 3/3: Cần giúp, chạm một lần",
+    "route": "/onboarding/3",
+    "who": "Chưa đăng nhập",
+    "purpose": "Giải thích nút Cần giúp gửi ngay tới cả nhà, không hỏi lại, không chờ xác nhận.",
+    "elements": [
+      "Nút 'Bỏ qua'",
+      "Vòng tròn có biểu tượng SOS",
+      "Tiêu đề 'Cần giúp, chạm một lần'",
+      "Đoạn mô tả",
+      "3 chấm tiến độ",
+      "Nút 'Bắt đầu'"
+    ],
+    "buttons": [
+      {
+        "label": "Bỏ qua",
+        "en": "Skip",
+        "does": "Lưu đã xem giới thiệu rồi chuyển sang /auth/welcome",
+        "inPlace": false
+      },
+      {
+        "label": "Bắt đầu",
+        "en": "Get started",
+        "does": "Lưu đã xem giới thiệu rồi chuyển sang /auth/welcome (nút này thay cho 'Tiếp tục' ở trang cuối)",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Cùng màn OnboardingScreen, page = 3 (trang cuối)"
+    ],
+    "notes": "Nội dung hứa 'không hỏi lại, không chờ xác nhận' cho SOS, khớp với quyết định sản phẩm: SOS một chạm, không có bước xác nhận."
+  },
+  {
+    "key": "welcome",
+    "title": "Chào mừng đến Family Hug",
+    "route": "/auth/welcome",
+    "who": "Chưa đăng nhập",
+    "purpose": "Cửa vào: chọn tạo tài khoản mới hoặc đăng nhập tài khoản đã có.",
+    "elements": [
+      "Logo trái tim lớn",
+      "Tiêu đề 'Chào mừng đến Family Hug'",
+      "Mô tả 'Giữ liên lạc với người thân chỉ bằng một chạm.'",
+      "Nút 'Tạo tài khoản'",
+      "Nút 'Tôi đã có tài khoản'",
+      "Nút 'Đăng nhập bằng mã'"
+    ],
+    "buttons": [
+      {
+        "label": "Tạo tài khoản",
+        "en": "Create account",
+        "does": "Mở /auth/register",
+        "inPlace": false
+      },
+      {
+        "label": "Tôi đã có tài khoản",
+        "en": "I already have an account",
+        "does": "Mở /auth/login",
+        "inPlace": false
+      },
+      {
+        "label": "Đăng nhập bằng mã",
+        "en": "Sign in with a code",
+        "does": "Mở /auth/code",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Không có trạng thái tải/lỗi"
+    ],
+    "notes": ""
+  },
+  {
+    "key": "login",
+    "title": "Đăng nhập",
+    "route": "/auth/login",
+    "who": "Chưa đăng nhập",
+    "purpose": "Nhập email hoặc số điện thoại và mật khẩu để vào app. Sai mật khẩu báo ngay trên màn hình, không dùng hộp thoại.",
+    "elements": [
+      "Thanh tiêu đề 'Đăng nhập' có nút quay lại",
+      "Khung báo lỗi đỏ (chỉ hiện khi lỗi)",
+      "Ô 'Email hoặc số điện thoại'",
+      "Ô 'Mật khẩu' (ẩn ký tự)",
+      "Liên kết 'Quên mật khẩu?'",
+      "Liên kết 'Chưa có tài khoản? Tạo mới'",
+      "Nút 'Đăng nhập' cố định ở đáy"
+    ],
+    "buttons": [
+      {
+        "label": "Đăng nhập",
+        "en": "Sign in",
+        "does": "Kiểm tra dữ liệu, gửi đăng nhập; thành công thì app tự chuyển (về / nếu đã có gia đình, về /family/setup/start nếu chưa). Nút hiện vòng quay khi đang gửi",
+        "inPlace": true
+      },
+      {
+        "label": "Quên mật khẩu?",
+        "en": "Forgot password?",
+        "does": "Mở /auth/reset",
+        "inPlace": false
+      },
+      {
+        "label": "Chưa có tài khoản? Tạo mới",
+        "en": "No account? Create one",
+        "does": "Thay màn bằng /auth/register",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Đang gửi (nút có vòng quay)",
+      "Lỗi từng ô: 'Nhập email hoặc số điện thoại 10 số', 'Nhập mật khẩu'",
+      "Banner lỗi: không tìm thấy tài khoản / 'Sai mật khẩu. Thử lại hoặc chọn \"Quên mật khẩu\".' / lỗi mạng"
+    ],
+    "notes": "Việc 'chuyển màn sau khi đăng nhập' do router tự chuyển khi session đổi, không phải nút. Đăng nhập dùng dữ liệu giả trong bộ nhớ (demo)."
+  },
+  {
+    "key": "register",
+    "title": "Tạo tài khoản",
+    "route": "/auth/register",
+    "who": "Chưa đăng nhập",
+    "purpose": "Tạo tài khoản mới bằng tên, email hoặc số điện thoại và mật khẩu (từ 6 ký tự).",
+    "elements": [
+      "Thanh tiêu đề 'Tạo tài khoản'",
+      "Khung báo lỗi (khi lỗi)",
+      "Ô 'Tên của bạn'",
+      "Ô 'Email hoặc số điện thoại'",
+      "Ô 'Mật khẩu'",
+      "Liên kết 'Đã có tài khoản? Đăng nhập'",
+      "Nút 'Tạo tài khoản' ở đáy"
+    ],
+    "buttons": [
+      {
+        "label": "Tạo tài khoản",
+        "en": "Create account",
+        "does": "Kiểm tra dữ liệu và đăng ký; thành công thì đã đăng nhập và router đưa sang /family/setup/start (chưa có gia đình)",
+        "inPlace": true
+      },
+      {
+        "label": "Đã có tài khoản? Đăng nhập",
+        "en": "Have an account? Sign in",
+        "does": "Thay màn bằng /auth/login",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Đang gửi (vòng quay trên nút)",
+      "Lỗi từng ô: tên < 2 ký tự, email/số điện thoại sai dạng, mật khẩu < 6 ký tự",
+      "Banner: 'Tài khoản này đã tồn tại. Hãy đăng nhập.' hoặc 'Chưa tạo được tài khoản. Thử lại sau.'"
+    ],
+    "notes": "Không có ô nhập lại mật khẩu, không có hộp chấp nhận điều khoản/quyền riêng tư (chưa thấy trong code)."
+  },
+  {
+    "key": "reset",
+    "title": "Khôi phục mật khẩu",
+    "route": "/auth/reset",
+    "who": "Chưa đăng nhập",
+    "purpose": "Nhập email hoặc số điện thoại để nhận hướng dẫn đặt lại mật khẩu. Câu trả lời giống nhau dù tài khoản có tồn tại hay không.",
+    "elements": [
+      "Thanh tiêu đề 'Khôi phục mật khẩu'",
+      "Đoạn hướng dẫn",
+      "Ô 'Email hoặc số điện thoại' (sau khi gửi thì thay bằng thẻ xanh xác nhận)",
+      "Banner lỗi (khi lỗi)",
+      "Nút ở đáy: 'Gửi hướng dẫn' rồi đổi thành 'Về đăng nhập'"
+    ],
+    "buttons": [
+      {
+        "label": "Gửi hướng dẫn",
+        "en": "Send instructions",
+        "does": "Gửi yêu cầu; thành công thì màn đổi tại chỗ sang thẻ xanh 'Nếu tài khoản tồn tại, hướng dẫn đã được gửi tới ...'",
+        "inPlace": true
+      },
+      {
+        "label": "Về đăng nhập",
+        "en": "Back to sign in",
+        "does": "Quay lại màn trước (pop)",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Đang gửi",
+      "Đã gửi (thẻ xanh, nút đổi nhãn)",
+      "Lỗi ô nhập",
+      "Banner 'Chưa gửi được. Thử lại sau.'"
+    ],
+    "notes": "Mở /auth/reset trực tiếp rồi bấm 'Về đăng nhập' sẽ pop khi không còn gì để quay lại (chưa xử lý, không có popOr)."
+  },
+  {
+    "key": "setup-start",
+    "title": "Gia đình của bạn (tạo hoặc tham gia)",
+    "route": "/family/setup/start",
+    "who": "Đã đăng nhập nhưng chưa có gia đình (người đã có gia đình bị chuyển về /)",
+    "purpose": "Chọn bắt đầu bằng cách tạo gia đình mới (làm quản trị) hoặc tham gia bằng mã hay mã QR của người thân.",
+    "elements": [
+      "Thanh tiêu đề 'Gia đình của bạn' (không có nút quay lại)",
+      "Câu 'Bạn muốn bắt đầu thế nào?'",
+      "Thẻ chọn 'Tạo gia đình mới'",
+      "Thẻ chọn 'Tham gia bằng mã'",
+      "Liên kết 'Đăng xuất'"
+    ],
+    "buttons": [
+      {
+        "label": "Tạo gia đình mới",
+        "en": "Create a new family",
+        "does": "Mở /family/setup/create (phụ đề: Bạn sẽ là quản trị viên và mời người thân)",
+        "inPlace": false
+      },
+      {
+        "label": "Tham gia bằng mã",
+        "en": "Join with a code",
+        "does": "Mở /family/setup/join (phụ đề: Người thân đã gửi mã hoặc mã QR cho bạn)",
+        "inPlace": false
+      },
+      {
+        "label": "Đăng xuất",
+        "en": "Sign out",
+        "does": "Đăng xuất ngay (không hỏi lại); router đưa về /splash",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Không có trạng thái tải/lỗi"
+    ],
+    "notes": "Đăng xuất không có hộp xác nhận. Màn này là lối thoát duy nhất vì người chưa có gia đình bị khóa trong /family/setup/*."
+  },
+  {
+    "key": "setup-create",
+    "title": "Tạo gia đình",
+    "route": "/family/setup/create",
+    "who": "Đã đăng nhập, chưa có gia đình",
+    "purpose": "Đặt tên cho gia đình mới. Sau khi tạo sẽ sang màn mời thành viên.",
+    "elements": [
+      "Thanh tiêu đề 'Tạo gia đình'",
+      "Ô 'Tên gia đình' (gợi ý 'Ví dụ: Gia đình Nguyễn', tối đa 40 ký tự)",
+      "Ghi chú 'Bạn có thể đổi tên sau trong phần Cài đặt.'",
+      "Nút 'Tạo gia đình' ở đáy"
+    ],
+    "buttons": [
+      {
+        "label": "Tạo gia đình",
+        "en": "Create family",
+        "does": "Kiểm tra tên rồi tạo gia đình và mã mời; thành công thì mở /family/setup/invite",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Đang gửi (vòng quay trên nút)",
+      "Lỗi tên",
+      "Lỗi 'Chưa tạo được gia đình. Thử lại sau.' hiện ngay dưới ô tên"
+    ],
+    "notes": "Ghi chú nói có thể đổi tên gia đình trong Cài đặt, nhưng trong code chưa thấy màn nào đổi tên gia đình (cần kiểm tra)."
+  },
+  {
+    "key": "setup-join",
+    "title": "Tham gia gia đình",
+    "route": "/family/setup/join",
+    "who": "Đã đăng nhập, chưa có gia đình",
+    "purpose": "Nhập mã mời, xem trước gia đình (tên, số thành viên, quản trị) và đồng ý tham gia sau khi đọc điều kiện chia sẻ.",
+    "elements": [
+      "Thanh tiêu đề 'Tham gia gia đình'",
+      "Bước 1: ô 'Mã mời' (gợi ý 'Ví dụ: NGUYEN24') + dòng 'Hoặc quét mã QR bằng camera điện thoại rồi mở liên kết.'",
+      "Bước 2 (sau khi mã đúng): thẻ xem trước gia đình, thẻ giải thích quyền quản trị viên được thấy/gọi/nhắc, nút ở đáy"
+    ],
+    "buttons": [
+      {
+        "label": "Kiểm tra mã",
+        "en": "Check code",
+        "does": "Tra mã; đúng thì màn đổi tại chỗ sang bước xem trước, sai thì báo lỗi dưới ô",
+        "inPlace": true
+      },
+      {
+        "label": "Đồng ý tham gia",
+        "en": "Agree and join",
+        "does": "Mở /family/setup/profile (chưa tham gia thật cho tới khi bấm 'Hoàn tất' ở bước sau)",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Đang kiểm tra",
+      "Mã đúng: xem trước gia đình",
+      "Lỗi: 'Mã này đã hết hạn. Nhờ người mời gửi mã mới.' / 'Mã không đúng. Kiểm tra lại từng ký tự.' / 'Chưa kiểm tra được mã. Thử lại sau.'"
+    ],
+    "notes": "Không có máy quét QR trong app: người dùng phải quét bằng camera hệ thống rồi mở liên kết. Không có nút Quay lại bước nhập mã khi đã ở bước xem trước ngoài nút Back của thanh tiêu đề (không đổi lại được trạng thái xem trước)."
+  },
+  {
+    "key": "setup-invite",
+    "title": "Mời thành viên (khi thiết lập)",
+    "route": "/family/setup/invite",
+    "who": "Đã đăng nhập, chưa có gia đình, vừa tạo gia đình. Khi mở thẳng mà chưa tạo thì thấy màn trống.",
+    "purpose": "Hiện mã mời, mã QR và thời hạn để gửi cho người thân. Có thể sao chép, chia sẻ, thu hồi hoặc tạo mã mới.",
+    "elements": [
+      "Thanh tiêu đề 'Mời thành viên'",
+      "Thẻ: tên gia đình, mã QR, mã chữ lớn (chọn được để sao chép), nhãn thời hạn ('Hết hạn sau N giờ' / 'Đã hết hạn' / 'Đã thu hồi')",
+      "Hai nút 'Sao chép mã' và 'Chia sẻ'",
+      "Hàng 'Thu hồi mã này' (đỏ)",
+      "Nút 'Tiếp tục' ở đáy"
+    ],
+    "buttons": [
+      {
+        "label": "Sao chép mã",
+        "en": "Copy code",
+        "does": "Chép mã vào clipboard, hiện thông báo nhỏ 'Đã sao chép'",
+        "inPlace": true
+      },
+      {
+        "label": "Chia sẻ",
+        "en": "Share",
+        "does": "Chép câu mời kèm liên kết và mã vào clipboard, hiện 'Đã sao chép' (không mở bảng chia sẻ của hệ điều hành)",
+        "inPlace": true
+      },
+      {
+        "label": "Thu hồi mã này",
+        "en": "Revoke this code",
+        "does": "Thu hồi ngay, không hỏi lại; thẻ chuyển sang mờ và nhãn 'Đã thu hồi'",
+        "inPlace": true
+      },
+      {
+        "label": "Tạo mã mới",
+        "en": "Create a new code",
+        "does": "Chỉ hiện khi mã đã hết hạn hoặc bị thu hồi; tạo mã mới tại chỗ",
+        "inPlace": true
+      },
+      {
+        "label": "Tiếp tục",
+        "en": "Continue",
+        "does": "Mở /family/setup/profile",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Mã còn hiệu lực (có Sao chép, Chia sẻ, Thu hồi)",
+      "Mã hết hạn hoặc thu hồi (QR mờ, chỉ còn 'Tạo mã mới')",
+      "Chưa có lời mời: màn trống 'Chưa có lời mời / Hãy tạo gia đình trước.'"
+    ],
+    "notes": "Nút 'Chia sẻ' thực chất chỉ sao chép vào clipboard. 'Thu hồi mã này' không có hộp xác nhận hay Hoàn tác. Cùng màn này được dùng lại ở 'invite' (không có nút Tiếp tục)."
+  },
+  {
+    "key": "setup-profile",
+    "title": "Thiết lập cá nhân",
+    "route": "/family/setup/profile",
+    "who": "Đã đăng nhập, chưa có gia đình (sau khi tạo hoặc chọn tham gia)",
+    "purpose": "Đặt tên gọi, chọn kiểu giao diện (Tiêu chuẩn / Người lớn tuổi / Trẻ em) và, nếu là người tạo gia đình, chọn kiểu nhận thông báo. Bấm 'Hoàn tất' để vào app.",
+    "elements": [
+      "Thanh tiêu đề 'Thiết lập cá nhân'",
+      "Ô 'Tên gọi'",
+      "Mục 'Kiểu giao diện' với 3 thẻ chọn: 'Tiêu chuẩn', 'Người lớn tuổi', 'Trẻ em' (mỗi thẻ có mô tả)",
+      "Mục 'Bạn muốn nhận thông báo thế nào?' (chỉ khi tạo gia đình) với 2 thẻ: 'Peace of Mind', 'Stay Connected'",
+      "Nút 'Hoàn tất' ở đáy"
+    ],
+    "buttons": [
+      {
+        "label": "Tiêu chuẩn / Người lớn tuổi / Trẻ em",
+        "en": "Standard / Senior / Kids (style cards)",
+        "does": "Chọn kiểu giao diện (chỉ đánh dấu, áp dụng khi Hoàn tất)",
+        "inPlace": true
+      },
+      {
+        "label": "Peace of Mind",
+        "en": "Peace of Mind",
+        "does": "Chọn kiểu thông báo: chỉ báo khi cần chú ý và khi có SOS (mặc định, khuyên dùng)",
+        "inPlace": true
+      },
+      {
+        "label": "Stay Connected",
+        "en": "Stay Connected",
+        "does": "Chọn kiểu thông báo: báo thêm mỗi khi có người xác nhận",
+        "inPlace": true
+      },
+      {
+        "label": "Hoàn tất",
+        "en": "Finish",
+        "does": "Lưu tên, kiểu, vào gia đình (người tạo thành Chủ nhóm, người tham gia thành Thành viên) rồi router đưa về / theo vai trò",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Lỗi 'Nhập tên gọi (ít nhất 2 ký tự)'",
+      "Người tham gia không thấy mục thông báo",
+      "Tên được điền sẵn từ tài khoản"
+    ],
+    "notes": "Người tham gia bằng mã luôn thành vai trò Thành viên; vai trò thật do quản trị đổi sau. Bấm Hoàn tất xong không có màn xác nhận, chỉ chuyển Home."
+  },
+  {
+    "key": "admin-dashboard",
+    "title": "Trang chủ bên gia đình (Tổng quan, D01)",
+    "route": "/",
+    "who": "Bên gia đình: Chủ nhóm, Người chăm sóc, Người giám hộ, Người xem (Người xem giống hệt, chỉ khác quyền sửa). Thành viên (member) thấy Home khác.",
+    "purpose": "Một màn nhìn nhanh: hôm nay bao nhiêu lượt xác nhận xong, đang chờ, quá hạn, và ai quá hạn lâu nhất. Chạm vào để xem chi tiết hoặc danh sách.",
+    "elements": [
+      "Đầu trang: ảnh + tên gia đình + 'Vai trò · Hôm nay' (bấm để đổi gia đình), nút kiểu giao diện, chuông thông báo (có số chưa đọc)",
+      "Dòng 'Cập nhật lúc hh:mm'",
+      "Số lớn 'x / y hoàn thành'",
+      "Thanh trạng thái chia ba đoạn (xong / chờ / quá hạn) kèm 3 nhãn '… xong', '… chờ', '… quá hạn'",
+      "Tiêu đề 'Quá hạn, lâu nhất lên đầu' và tối đa 3 hàng người quá hạn (tên, câu hỏi, mức Nhẹ/Vừa/Nặng, thời gian trễ)",
+      "Liên kết '+N người nữa' khi có hơn 3",
+      "Liên kết 'Xem lịch sử'",
+      "Thanh tab dưới (Standard): Trang chủ / Lịch / Gia đình / Cài đặt"
+    ],
+    "buttons": [
+      {
+        "label": "Hàng tên gia đình (tên + 'Vai trò · Hôm nay' + biểu tượng đổi)",
+        "en": "Family name row (switch family)",
+        "does": "Mở /admin/switch",
+        "inPlace": false
+      },
+      {
+        "label": "Kiểu giao diện",
+        "en": "Interface style (header icon)",
+        "does": "Mở bảng chọn kiểu giao diện (xem ghi chú bên dưới)",
+        "inPlace": false
+      },
+      {
+        "label": "Thông báo",
+        "en": "Notifications (bell, unread badge)",
+        "does": "Mở /inbox",
+        "inPlace": false
+      },
+      {
+        "label": "Đoạn xanh của thanh trạng thái / nhãn 'xong'",
+        "en": "Done segment / 'done' label",
+        "does": "Mở /admin/pending?f=done",
+        "inPlace": false
+      },
+      {
+        "label": "Đoạn vàng / nhãn 'chờ'",
+        "en": "Waiting segment / 'waiting' label",
+        "does": "Mở /admin/pending?f=pending",
+        "inPlace": false
+      },
+      {
+        "label": "Đoạn đỏ / nhãn 'quá hạn'",
+        "en": "Overdue segment / label",
+        "does": "Mở /admin/pending?f=overdue",
+        "inPlace": false
+      },
+      {
+        "label": "Hàng người quá hạn",
+        "en": "Overdue person row",
+        "does": "Mở /admin/member/{id} (trên máy tính bảng đủ rộng thì chọn người và chi tiết hiện ở ô bên phải)",
+        "inPlace": false
+      },
+      {
+        "label": "+N người nữa",
+        "en": "+N more people",
+        "does": "Mở /admin/pending?f=overdue",
+        "inPlace": false
+      },
+      {
+        "label": "Xem lịch sử",
+        "en": "View history",
+        "does": "Mở /history",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Đang tải (vòng quay)",
+      "Lỗi: một nút 'Thử lại' giữa màn",
+      "Chưa có thành viên: thẻ 'Chưa có thành viên. Hãy mời người thân tham gia.'",
+      "Không ai quá hạn: thẻ tích 'Không có ai quá hạn'",
+      "Tablet rộng (nội dung >= 880): dashboard bên trái 440, chi tiết người bên phải, ô trống 'Chọn một người / Chi tiết hiện ở đây.'",
+      "Người xem: giao diện y như nhau; khác ở màn khác (Nhắc bị khóa ở D02)",
+      "Senior/Kids bên gia đình: không có thanh tab"
+    ],
+    "notes": "Không có nút Gọi/Nhắc trên màn này (cố ý: Gọi và Nhắc nằm ở chi tiết từng người). KHÔNG có nút Cần giúp (SOS) cho người bên gia đình ở Trang chủ: chỉ vào được qua Cài đặt > Trợ giúp khẩn cấp. Bảng chọn kiểu giao diện (mở bởi nút ở đầu trang, dùng chung cho mọi Home): 3 thẻ 'Tiêu chuẩn', 'Người lớn tuổi', 'Trẻ em' (chạm đổi ngay và đóng bảng) và hàng 'Hồ sơ và cài đặt' (mở /profile). Con số 'x / y hoàn thành' đếm lượt xác nhận trong ngày, không phải số người. Người bên gia đình đang dùng kiểu Senior/Kids không có tab nên không có đường nào tới /schedules (Cài đặt không liên kết tới Lịch)."
+  },
+  {
+    "key": "admin-overdue-list",
+    "title": "Danh sách theo trạng thái (Quá hạn / Chờ / Xong, D03)",
+    "route": "/admin/pending?f=overdue",
+    "who": "Bên gia đình (Chủ nhóm, Người chăm sóc, Người giám hộ, Người xem). Thành viên bị chuyển về /.",
+    "purpose": "Xem danh sách người theo một phần của thanh trạng thái: quá hạn (lâu nhất trước), chờ xác nhận, hoặc đã xong. Chạm một người để xem chi tiết.",
+    "elements": [
+      "Thanh tiêu đề đổi theo tab: 'Quá hạn' / 'Chờ xác nhận' / 'Hoàn thành' (có nút quay lại, nếu không còn gì để quay lại thì về /)",
+      "Bộ chuyển 3 phần: 'Quá hạn N', 'Chờ N', 'Xong N'",
+      "Danh sách hàng người: tab Quá hạn dùng hàng có thanh màu theo mức (Nhẹ/Vừa/Nặng + thời gian); tab Chờ/Xong dùng hàng có tên, giờ, câu hỏi, nhãn trạng thái"
+    ],
+    "buttons": [
+      {
+        "label": "Quá hạn N",
+        "en": "Overdue N (tab)",
+        "does": "Chuyển danh sách sang người quá hạn, lâu nhất lên đầu",
+        "inPlace": true
+      },
+      {
+        "label": "Chờ N",
+        "en": "Waiting N (tab)",
+        "does": "Chuyển danh sách sang người đang chờ xác nhận",
+        "inPlace": true
+      },
+      {
+        "label": "Xong N",
+        "en": "Done N (tab)",
+        "does": "Chuyển danh sách sang người đã xác nhận",
+        "inPlace": true
+      },
+      {
+        "label": "Hàng một người",
+        "en": "Person row",
+        "does": "Mở /admin/member/{id}",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Đang tải / lỗi 'Thử lại'",
+      "Quá hạn trống: 'Không có ai quá hạn'",
+      "Chờ trống: 'Không còn yêu cầu nào đang chờ.'",
+      "Xong trống: 'Chưa có ai xác nhận.'",
+      "Tham số f lạ rơi về tab Quá hạn"
+    ],
+    "notes": "Trên máy tính bảng, màn này vẫn là một route mới (không dùng ô chi tiết bên phải). Tab được chọn là trạng thái cục bộ, không đổi URL."
+  },
+  {
+    "key": "admin-person-detail",
+    "title": "Chi tiết trạng thái một người (D02)",
+    "route": "/admin/member/kid",
+    "who": "Bên gia đình. Người xem thấy đủ nhưng nút Nhắc nhở bị khóa. Thành viên bị chuyển về /.",
+    "purpose": "Xem người này đã xác nhận chưa, quá hạn bao lâu; gọi điện hoặc nhắc nhở ngay tại màn này, hoặc xem lịch sử của họ.",
+    "elements": [
+      "Thanh tiêu đề 'Chi tiết trạng thái'",
+      "Thẻ người: ảnh, tên, 'câu hỏi · giờ', nhãn trạng thái (Đã xác nhận / Chờ xác nhận / Quá hạn), nếu quá hạn thêm 'Quá hạn {thời gian} · {Nhẹ/Vừa/Nặng}'",
+      "Nút 'Gọi {tên}'",
+      "Nút Nhắc (nhãn đổi theo trạng thái)",
+      "Thẻ ghi chú 'Chưa xác nhận không có nghĩa là có sự cố. Hãy gọi để hỏi thăm.'",
+      "Hàng 'Xem lịch sử'"
+    ],
+    "buttons": [
+      {
+        "label": "Gọi {tên} (ví dụ 'Gọi Bé Bin')",
+        "en": "Call {name}",
+        "does": "Mở trình quay số của điện thoại với số của người đó (không khẳng định đã kết nối)",
+        "inPlace": true
+      },
+      {
+        "label": "Nhắc nhở",
+        "en": "Remind",
+        "does": "Gửi nhắc tại chỗ; nhãn đổi: 'Đang gửi…' -> 'Đã nhắc lúc hh:mm' (có tích), hoặc 'Chưa nhắc được. Thử lại' khi lỗi",
+        "inPlace": true
+      },
+      {
+        "label": "Xem lịch sử",
+        "en": "View history",
+        "does": "Mở /history/member/{id}",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Đang tải / lỗi 'Thử lại'",
+      "Không tìm thấy: 'Không tìm thấy thành viên'",
+      "Nhắc: chưa nhắc / đang gửi (nút khóa) / đã nhắc / lỗi (chạm lại để thử)",
+      "Người xem: nút Nhắc nhở bị khóa (xám) và không có lời giải thích",
+      "Người đã xác nhận: vẫn hiện nút Nhắc"
+    ],
+    "notes": "Nút 'Gọi' đặt là hành động tại chỗ vì chỉ mở trình quay số. Nút Nhắc luôn hiện cả khi người đó đã xác nhận (không ẩn). Với Người xem, nút Nhắc khóa ở đây nhưng vẫn bấm được ở /inbox/:id và /inbox/overdue (không kiểm quyền ở đó): cần xem xét."
+  },
+  {
+    "key": "admin-switch-family",
+    "title": "Chuyển gia đình (D04)",
+    "route": "/admin/switch",
+    "who": "Bên gia đình. Thành viên bị chuyển về /.",
+    "purpose": "Chọn gia đình đang xem khi mình thuộc nhiều gia đình. Chạm một thẻ là đổi ngữ cảnh cho cả app.",
+    "elements": [
+      "Thanh tiêu đề 'Chuyển gia đình'",
+      "Danh sách thẻ gia đình: ảnh, tên, 'Vai trò · N thành viên', nhãn 'Đang chọn' ở gia đình hiện tại"
+    ],
+    "buttons": [
+      {
+        "label": "Thẻ một gia đình",
+        "en": "Family card",
+        "does": "Chọn gia đình đó làm gia đình hiện tại, nhãn 'Đang chọn' chuyển sang thẻ vừa bấm; không đóng màn",
+        "inPlace": true
+      }
+    ],
+    "states": [
+      "Đang tải / lỗi 'Thử lại'",
+      "Đang chọn (nhãn xanh)"
+    ],
+    "notes": "Chạm xong màn không tự đóng và không có thông báo; người dùng phải tự bấm quay lại. Dữ liệu demo có 2 gia đình: 'Gia đình Nguyễn' (Admin) và 'Nhà ngoại' (Member). Vai trò hiển thị của gia đình lấy từ dữ liệu giả, chưa gắn với vai trò thực của người dùng."
+  },
+  {
+    "key": "schedules",
+    "title": "Lịch xác nhận (danh sách, H01)",
+    "route": "/schedules",
+    "who": "Bên gia đình xem được. Chủ nhóm, Người chăm sóc, Người giám hộ được tạo/bật tắt; Người xem chỉ xem (không có nút Tạo lịch, công tắc bị khóa). Thành viên bị chuyển về /.",
+    "purpose": "Xem các lịch nhắc xác nhận hàng ngày, lọc đang chạy hay tạm dừng, bật tắt từng lịch và tạo lịch mới.",
+    "elements": [
+      "Thanh tiêu đề 'Lịch xác nhận'",
+      "Bộ lọc 3 phần: 'Tất cả' / 'Đang chạy' / 'Tạm dừng'",
+      "Mỗi lịch một hàng: biểu tượng loại, 'giờ · câu hỏi', 'tên người · ngày lặp · nhãn tạm dừng', công tắc bật/tắt",
+      "Nút nổi 'Tạo lịch' (chỉ ai được quản lý lịch)",
+      "Thanh tab dưới (Standard)"
+    ],
+    "buttons": [
+      {
+        "label": "Tất cả / Đang chạy / Tạm dừng",
+        "en": "All / Running / Paused (filter)",
+        "does": "Lọc danh sách tại chỗ",
+        "inPlace": true
+      },
+      {
+        "label": "Công tắc trên hàng lịch",
+        "en": "Schedule on/off switch",
+        "does": "Bật hoặc tắt lịch tại chỗ (tắt = tạm dừng đến khi bật lại); khóa với Người xem",
+        "inPlace": true
+      },
+      {
+        "label": "Hàng một lịch",
+        "en": "Schedule row",
+        "does": "Mở /schedules/{id} (tablet rộng: hiện chi tiết ở ô bên phải)",
+        "inPlace": false
+      },
+      {
+        "label": "Tạo lịch",
+        "en": "Create schedule",
+        "does": "Mở /schedules/new",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Đang tải / lỗi 'Thử lại'",
+      "Không có lịch nào: 'Chưa có lịch nào / Tạo lịch để nhắc người thân xác nhận mỗi ngày.' (khi đó cũng không có bộ lọc)",
+      "Bộ lọc không có kết quả: 'Không có lịch nào / Đổi bộ lọc để xem lịch khác.'",
+      "Lịch đã tắt hiển thị mờ (55%)",
+      "Người xem: không có nút Tạo lịch, công tắc xám",
+      "Tablet (nội dung >= 760): danh sách + chi tiết, ô trống 'Chọn một lịch / Chi tiết lịch hiện ở đây.'"
+    ],
+    "notes": "Khi danh sách hoàn toàn trống thì không có bộ lọc nhưng vẫn có nút 'Tạo lịch'. Người bên gia đình dùng Senior/Kids không có tab nên không tới được màn này."
+  },
+  {
+    "key": "schedule-detail",
+    "title": "Chi tiết lịch (H03, gồm phần Tạm dừng)",
+    "route": "/schedules/s1",
+    "who": "Bên gia đình. Chủ nhóm, Người chăm sóc, Người giám hộ có đủ điều khiển; Người xem chỉ đọc ('Bạn chỉ có quyền xem lịch này.'). Thành viên bị chuyển về /.",
+    "purpose": "Xem thông tin một lịch (câu hỏi, giờ, ngày, người nhận, nhắc lại, quá hạn) và tạm dừng, tiếp tục, bỏ qua lần tới, sửa hoặc xóa.",
+    "elements": [
+      "Thanh tiêu đề 'Chi tiết lịch'",
+      "Thẻ đầu: biểu tượng, câu hỏi, 'giờ · ngày'",
+      "Hàng thông tin 'Người nhận', 'Nhắc lại', 'Quá hạn sau' (không bấm được)",
+      "Công tắc 'Đang hoạt động' (phụ đề 'Tạm dừng: không nhắc, không tính quá hạn' khi tắt)",
+      "Thẻ 'Tạm dừng' với các nút chọn nhanh",
+      "Nút 'Chỉnh sửa'",
+      "Hàng 'Xóa lịch' (đỏ)"
+    ],
+    "buttons": [
+      {
+        "label": "Đang hoạt động",
+        "en": "Active (switch)",
+        "does": "Bật/tắt lịch tại chỗ",
+        "inPlace": true
+      },
+      {
+        "label": "Hôm nay",
+        "en": "Today (pause)",
+        "does": "Tạm dừng hết hôm nay, nhãn tạm dừng hiện tại chỗ",
+        "inPlace": true
+      },
+      {
+        "label": "7 ngày",
+        "en": "7 days (pause)",
+        "does": "Tạm dừng 7 ngày",
+        "inPlace": true
+      },
+      {
+        "label": "Cuối tuần",
+        "en": "This weekend (pause)",
+        "does": "Tạm dừng cuối tuần này",
+        "inPlace": true
+      },
+      {
+        "label": "Nghỉ hè",
+        "en": "Summer break (pause)",
+        "does": "Tạm dừng 1/6 đến 31/8",
+        "inPlace": true
+      },
+      {
+        "label": "Chọn ngày…",
+        "en": "Pick dates... (pause)",
+        "does": "Mở hộp chọn khoảng ngày của hệ thống; chọn xong thì tạm dừng khoảng đó (có thể đặt trước)",
+        "inPlace": false
+      },
+      {
+        "label": "Bỏ qua lần tới",
+        "en": "Skip next",
+        "does": "Bỏ qua đúng một lần nhắc tiếp theo rồi chạy tiếp",
+        "inPlace": true
+      },
+      {
+        "label": "Tiếp tục lịch",
+        "en": "Resume schedule",
+        "does": "Chỉ hiện khi đang tạm dừng; bật lại lịch tại chỗ",
+        "inPlace": true
+      },
+      {
+        "label": "Chỉnh sửa",
+        "en": "Edit",
+        "does": "Mở /schedules/{id}/edit",
+        "inPlace": false
+      },
+      {
+        "label": "Xóa lịch",
+        "en": "Delete schedule",
+        "does": "Xóa ngay (không hộp xác nhận), đóng màn và hiện thanh thông báo 'Đã xóa lịch' kèm 'Hoàn tác'",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Không tìm thấy: 'Không tìm thấy lịch / Lịch này đã được xóa.'",
+      "Đang chạy: thẻ Tạm dừng hiện 6 nút chọn nhanh",
+      "Đang tạm dừng: thẻ hiện nhãn lý do/đến ngày + nút 'Tiếp tục lịch'",
+      "Người xem: chỉ đọc, thay phần điều khiển bằng 'Bạn chỉ có quyền xem lịch này.'"
+    ],
+    "notes": "Xóa lịch không hỏi lại, bù bằng Hoàn tác (đúng R1: có Undo). Trên tablet, nếu xóa trong ô bên phải thì ô giữ id đã xóa và hiện 'Không tìm thấy lịch'. Nhãn nghỉ hè lấy cố định 1/6-31/8; Tết và lịch vùng chưa có."
+  },
+  {
+    "key": "schedule-editor",
+    "title": "Soạn lịch (một màn, H02)",
+    "route": "/schedules/new",
+    "who": "Chủ nhóm, Người chăm sóc, Người giám hộ. Người xem và Thành viên bị chuyển (về /schedules hoặc /). Đường dẫn sửa là /schedules/{id}/edit với cùng màn.",
+    "purpose": "Tạo (hoặc sửa) một lịch trong một màn: chọn người nhận, loại câu hỏi, giờ, ngày lặp, xem trước, chỉnh nâng cao rồi lưu.",
+    "elements": [
+      "Thanh tiêu đề 'Tạo lịch' (hoặc 'Chỉnh sửa lịch')",
+      "Mục 'Người nhận': chip từng thành viên",
+      "Mục 'Loại xác nhận': chip 9 loại (Sức khỏe, Uống thuốc, Đến trường, Về nhà, Ăn cơm, Đến công ty, Đi ngủ, Đến nơi, Tùy chỉnh)",
+      "Ô 'Câu hỏi' (chỉ khi chọn 'Tùy chỉnh', tối đa 60 ký tự)",
+      "Mục 'Giờ': chip giờ nhanh 06:00 / 08:00 / 12:00 / 18:00 / 21:00 và chip 'Giờ khác'",
+      "Mục 'Lặp lại': 'Mỗi ngày', 'Thứ 2 - Thứ 6', và 7 chip T2..CN",
+      "Mục 'Xem trước': thẻ giờ, câu hỏi, nút giả, chữ 'Chỉ xem trước, không gửi thật.'",
+      "Hàng 'Nâng cao' (tóm tắt nhắc lại và quá hạn)",
+      "Thông báo lỗi (nếu có) và nút 'Lưu lịch' cố định ở đáy"
+    ],
+    "buttons": [
+      {
+        "label": "Chip tên thành viên",
+        "en": "Recipient chips",
+        "does": "Chọn/bỏ người nhận",
+        "inPlace": true
+      },
+      {
+        "label": "Chip loại xác nhận",
+        "en": "Check-in type chips",
+        "does": "Chọn loại câu hỏi",
+        "inPlace": true
+      },
+      {
+        "label": "Chip giờ nhanh",
+        "en": "Quick time chips",
+        "does": "Chọn giờ",
+        "inPlace": true
+      },
+      {
+        "label": "Giờ khác",
+        "en": "Other time",
+        "does": "Mở bộ chọn giờ của hệ thống; chọn xong chip hiện giờ đã chọn",
+        "inPlace": false
+      },
+      {
+        "label": "Mỗi ngày / Thứ 2 - Thứ 6 / T2..CN",
+        "en": "Repeat chips",
+        "does": "Chọn các ngày lặp",
+        "inPlace": true
+      },
+      {
+        "label": "Nâng cao",
+        "en": "Advanced",
+        "does": "Mở bảng Nâng cao (xem ghi chú)",
+        "inPlace": false
+      },
+      {
+        "label": "Lưu lịch",
+        "en": "Save schedule",
+        "does": "Lưu rồi về /schedules và hiện 'Đã tạo lịch' hoặc 'Đã lưu thay đổi'. Bị khóa khi còn lỗi",
+        "inPlace": false
+      },
+      {
+        "label": "Nút quay lại (khi có thay đổi chưa lưu)",
+        "en": "Back with unsaved changes",
+        "does": "Mở hộp thoại 'Bỏ thay đổi?' với 'Tiếp tục sửa' và 'Bỏ thay đổi'",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Đang nạp bản nháp (vòng quay) khi mở sửa trước khi danh sách tải xong",
+      "Lỗi ngay trên nút Lưu: 'Chọn ít nhất một người', 'Nhập câu hỏi (ít nhất 3 ký tự)', 'Chọn ít nhất một ngày' (nút Lưu khóa)",
+      "Đang lưu (vòng quay)",
+      "Có thay đổi chưa lưu: hỏi trước khi bỏ"
+    ],
+    "notes": "Bảng Nâng cao: 'Nhắc lại nếu chưa xác nhận' (Chỉ nhắc 1 lần / Mỗi 5, 10, 15 phút), 'Báo quá hạn sau' (15 / 30 / 60 phút), công tắc 'Báo cho quản trị viên khi quá hạn', ghi chú múi giờ Asia/Ho_Chi_Minh, nút 'Xong' đóng bảng. Thay đổi trong bảng áp dụng vào bản nháp ngay, chỉ giữ khi Lưu. Lưu xong là điều hướng (go /schedules) kèm thông báo, được phép theo R1 (sửa nhiều ô). Mặc định phải đọc từ ScheduleDraft; chưa xác nhận giá trị mặc định của người nhận/giờ."
+  },
+  {
+    "key": "members",
+    "title": "Thành viên (danh sách, G01)",
+    "route": "/admin/members",
+    "who": "Bên gia đình xem được (kể cả Người xem). Chỉ Chủ nhóm và Người giám hộ thấy nút 'Thêm thành viên'. Thành viên bị chuyển về /.",
+    "purpose": "Xem mọi người trong gia đình với vai trò và kiểu giao diện; mở hồ sơ từng người hoặc thêm người mới; đổi gia đình từ đầu trang.",
+    "elements": [
+      "Thanh tiêu đề 'Thành viên' + nút đổi gia đình ở góc phải",
+      "Mỗi người một hàng: ảnh, tên, 'Vai trò · Kiểu giao diện', mũi tên",
+      "Nút 'Thêm thành viên' cố định ở đáy (chỉ Chủ nhóm và Người giám hộ)",
+      "Thanh tab dưới (Standard)"
+    ],
+    "buttons": [
+      {
+        "label": "Chuyển gia đình",
+        "en": "Switch family (header icon)",
+        "does": "Mở /admin/switch",
+        "inPlace": false
+      },
+      {
+        "label": "Hàng một thành viên",
+        "en": "Member row",
+        "does": "Mở /admin/members/{id} (tablet rộng: hiện ở ô bên phải)",
+        "inPlace": false
+      },
+      {
+        "label": "Thêm thành viên",
+        "en": "Add member",
+        "does": "Mở /admin/members/add",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Đang tải / lỗi 'Thử lại'",
+      "Trống: 'Chưa có thành viên / Mời người thân để bắt đầu.'",
+      "Chỉ Chủ nhóm/Người giám hộ thấy nút Thêm",
+      "Tablet (>= 760): ô trống 'Chọn một thành viên / Chi tiết hiện ở đây.'"
+    ],
+    "notes": "Mời bằng mã nằm ở Cài đặt > Mời thành viên, không có nút Mời trên màn này."
+  },
+  {
+    "key": "member-detail",
+    "title": "Chi tiết thành viên (G02/G03)",
+    "route": "/admin/members/kid",
+    "who": "Bên gia đình. Người xem chỉ gọi và xem. 'Kiểu giao diện' và 'Thông báo' chỉ hiện cho Chủ nhóm, Người giám hộ hoặc chính mình. 'Phân quyền' bấm được chỉ với Chủ nhóm. 'Xóa khỏi gia đình' chỉ Chủ nhóm (không với chính mình). Thành viên bị chuyển về /.",
+    "purpose": "Xem và quản lý một người: gọi, đổi vai trò, đổi kiểu giao diện, chỉnh thông báo của người đó và xóa khỏi gia đình.",
+    "elements": [
+      "Thanh tiêu đề 'Chi tiết thành viên'",
+      "Thẻ người: ảnh, tên, số điện thoại",
+      "Nút 'Gọi {tên}'",
+      "Mục 'Quyền và giao diện': hàng 'Phân quyền' (phụ đề vai trò), hàng 'Kiểu giao diện' (phụ đề kiểu)",
+      "Mục 'Thông báo cho người này': 2 thẻ 'Peace of Mind' / 'Stay Connected' và các công tắc 'Nhắc xác nhận', 'Cảnh báo quá hạn', 'Cảnh báo Cần giúp (SOS)' (luôn bật, khóa), 'Âm thanh và rung', 'Giờ yên tĩnh 22:00 - 06:00'",
+      "Hàng 'Xóa khỏi gia đình' (đỏ)"
+    ],
+    "buttons": [
+      {
+        "label": "Gọi {tên} (ví dụ 'Gọi Bé Bin')",
+        "en": "Call {name}",
+        "does": "Mở trình quay số của điện thoại",
+        "inPlace": true
+      },
+      {
+        "label": "Phân quyền",
+        "en": "Permissions",
+        "does": "Mở /admin/members/{id}/role (bị khóa nếu không phải Chủ nhóm)",
+        "inPlace": false
+      },
+      {
+        "label": "Kiểu giao diện",
+        "en": "Interface style",
+        "does": "Mở /admin/members/{id}/mode",
+        "inPlace": false
+      },
+      {
+        "label": "Peace of Mind / Stay Connected",
+        "en": "Notification style cards",
+        "does": "Đổi kiểu thông báo của người đó tại chỗ",
+        "inPlace": true
+      },
+      {
+        "label": "Nhắc xác nhận, Cảnh báo quá hạn, Âm thanh và rung, Giờ yên tĩnh 22:00 - 06:00",
+        "en": "Reminders, Overdue alerts, Sound and vibration, Quiet hours",
+        "does": "Bật/tắt từng tuỳ chọn tại chỗ",
+        "inPlace": true
+      },
+      {
+        "label": "Cảnh báo Cần giúp (SOS)",
+        "en": "SOS alerts (locked)",
+        "does": "Không bấm được: luôn bật",
+        "inPlace": true
+      },
+      {
+        "label": "Xóa khỏi gia đình",
+        "en": "Remove from family",
+        "does": "Xóa ngay không hỏi lại, quay về danh sách và hiện 'Đã xóa {tên}'. Nếu là quản trị viên cuối thì báo lỗi bằng thông báo nhỏ và không xóa",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Đang tải / lỗi 'Thử lại'",
+      "Không tìm thấy: 'Không tìm thấy thành viên'",
+      "Chính mình: không có nút Xóa",
+      "Người chăm sóc/Người xem xem hồ sơ người khác: không thấy Kiểu giao diện và Thông báo",
+      "Chỉ Chủ nhóm bấm được 'Phân quyền'"
+    ],
+    "notes": "Xóa khỏi gia đình không có hộp xác nhận và không có Hoàn tác (trái hướng dẫn R1 nói hành động phá hủy nên xác nhận và có Undo). Router không chặn /admin/members/{id}/mode theo vai trò, nên Người chăm sóc/Người xem vẫn mở được bằng đường dẫn dù không thấy nút. Nút Thêm ở màn danh sách là G03 'Thêm'."
+  },
+  {
+    "key": "member-role",
+    "title": "Phân quyền (G04)",
+    "route": "/admin/members/kid/role",
+    "who": "Chỉ Chủ nhóm (admin). Vai trò khác bị chuyển về /.",
+    "purpose": "Chọn vai trò cho một người: Chủ nhóm, Người chăm sóc, Người giám hộ, Người xem hoặc Thành viên. Một chạm là đổi.",
+    "elements": [
+      "Thanh tiêu đề 'Phân quyền'",
+      "Tiêu đề 'Vai trò của {tên}'",
+      "5 thẻ chọn vai trò (mỗi thẻ có mô tả quyền)",
+      "Thẻ ghi chú 'Quản trị viên có thể thấy trạng thái xác nhận của mọi người. Gia đình luôn cần ít nhất một quản trị viên.'"
+    ],
+    "buttons": [
+      {
+        "label": "Chủ nhóm / Người chăm sóc / Người giám hộ / Người xem / Thành viên",
+        "en": "Owner / Caregiver / Guardian / Viewer / Member (role cards)",
+        "does": "Đổi vai trò ngay tại chỗ (không hỏi lại); nếu hạ quản trị viên cuối thì báo lỗi bằng thông báo nhỏ",
+        "inPlace": true
+      }
+    ],
+    "states": [
+      "Không tìm thấy: 'Không tìm thấy thành viên'",
+      "Lỗi: 'Cần ít nhất một quản trị viên. Hãy chọn người khác làm quản trị trước.'"
+    ],
+    "notes": "Đổi vai trò (kể cả giao Chủ nhóm cho người khác) không xác nhận. Nhãn trong thẻ vai trò là 'Chủ nhóm' nhưng văn bản trợ giúp gọi là 'quản trị viên'. Chuyển quyền có luồng riêng 'settings-transfer' có hộp xác nhận."
+  },
+  {
+    "key": "member-mode",
+    "title": "Kiểu giao diện của một người (G05)",
+    "route": "/admin/members/kid/mode",
+    "who": "Chủ nhóm và Người giám hộ (mở từ hồ sơ). Cũng mở được bằng đường dẫn bởi mọi người bên gia đình vì router không chặn.",
+    "purpose": "Chọn kiểu giao diện cho người này: Tiêu chuẩn, Người lớn tuổi hoặc Trẻ em. Đổi ngay; người đó có thể tự đổi lại.",
+    "elements": [
+      "Thanh tiêu đề 'Kiểu giao diện'",
+      "Câu hướng dẫn 'Chọn kiểu hợp với {tên}. Người đó có thể tự đổi lại trong Cá nhân.'",
+      "3 thẻ chọn: 'Tiêu chuẩn', 'Người lớn tuổi', 'Trẻ em' (mỗi thẻ có mô tả)"
+    ],
+    "buttons": [
+      {
+        "label": "Tiêu chuẩn / Người lớn tuổi / Trẻ em",
+        "en": "Standard / Senior / Kids (style cards)",
+        "does": "Đổi kiểu của người này tại chỗ",
+        "inPlace": true
+      }
+    ],
+    "states": [
+      "Khi memberId là chính mình: dùng chung với /settings/mode, đổi ngay giao diện của máy này",
+      "Chưa tải xong thành viên: vẫn hiện và dùng 'người này'"
+    ],
+    "notes": "Cùng màn ModeScreen dùng cho 'settings-mode'. Trên màn không có xác nhận hay thông báo sau khi đổi."
+  },
+  {
+    "key": "member-add",
+    "title": "Thêm thành viên (G03)",
+    "route": "/admin/members/add",
+    "who": "Chủ nhóm và Người giám hộ. Người khác bị chuyển về /admin/members.",
+    "purpose": "Thêm một người vào gia đình bằng tên, số điện thoại, vai trò và kiểu giao diện.",
+    "elements": [
+      "Thanh tiêu đề 'Thêm thành viên'",
+      "Ô 'Tên gọi'",
+      "Ô 'Số điện thoại' (10 số, bắt đầu 0)",
+      "Mục 'Vai trò': 5 thẻ chọn (mặc định Thành viên)",
+      "Mục 'Kiểu giao diện': 3 thẻ (mặc định Tiêu chuẩn)",
+      "Nút 'Thêm' ở đáy"
+    ],
+    "buttons": [
+      {
+        "label": "Thẻ vai trò",
+        "en": "Role cards",
+        "does": "Chọn vai trò (chỉ đánh dấu)",
+        "inPlace": true
+      },
+      {
+        "label": "Thẻ kiểu giao diện",
+        "en": "Style cards",
+        "does": "Chọn kiểu (chỉ đánh dấu)",
+        "inPlace": true
+      },
+      {
+        "label": "Thêm",
+        "en": "Add",
+        "does": "Kiểm tra rồi thêm; thành công thì quay về /admin/members và hiện 'Đã thêm {tên}'; lỗi thì hiện thông báo nhỏ",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Lỗi tên: 'Nhập tên (ít nhất 2 ký tự)'",
+      "Lỗi số: 'Số điện thoại gồm 10 số, bắt đầu bằng 0'",
+      "Đang thêm (vòng quay trên nút)",
+      "Lỗi từ máy chủ hiện bằng thông báo nhỏ"
+    ],
+    "notes": "Người giám hộ cũng chọn được vai trò Chủ nhóm cho người mới (code không giới hạn danh sách vai trò theo người thêm). Thêm trực tiếp không gửi lời mời; người đó chưa có tài khoản."
+  },
+  {
+    "key": "invite",
+    "title": "Mời thành viên (gia đình đã có, C03)",
+    "route": "/admin/invite",
+    "who": "Chủ nhóm và Người giám hộ (mở từ Cài đặt > Mời thành viên). Người khác bị chuyển về /admin/members.",
+    "purpose": "Lấy mã mời và mã QR của gia đình hiện tại để gửi người thân; có thể sao chép, chia sẻ, thu hồi hoặc tạo mã mới.",
+    "elements": [
+      "Thanh tiêu đề 'Mời thành viên'",
+      "Thẻ: tên gia đình, mã QR, mã chữ lớn, nhãn thời hạn",
+      "Hai nút 'Sao chép mã' và 'Chia sẻ'",
+      "Hàng 'Thu hồi mã này'"
+    ],
+    "buttons": [
+      {
+        "label": "Sao chép mã",
+        "en": "Copy code",
+        "does": "Chép mã vào clipboard, thông báo nhỏ 'Đã sao chép'",
+        "inPlace": true
+      },
+      {
+        "label": "Chia sẻ",
+        "en": "Share",
+        "does": "Chép câu mời + liên kết + mã vào clipboard, thông báo 'Đã sao chép' (không mở bảng chia sẻ hệ điều hành)",
+        "inPlace": true
+      },
+      {
+        "label": "Thu hồi mã này",
+        "en": "Revoke this code",
+        "does": "Thu hồi ngay, không xác nhận; thẻ mờ, nhãn 'Đã thu hồi'",
+        "inPlace": true
+      },
+      {
+        "label": "Tạo mã mới",
+        "en": "Create a new code",
+        "does": "Chỉ hiện khi mã hết hạn hoặc bị thu hồi; tạo mã mới tại chỗ",
+        "inPlace": true
+      }
+    ],
+    "states": [
+      "Mã còn hiệu lực",
+      "Hết hạn hoặc thu hồi (QR mờ, nhãn đỏ)",
+      "Mở màn lần đầu tạo mã tự động (dựa vào tên gia đình hiện tại, mặc định 'Gia đình')"
+    ],
+    "notes": "Cùng màn InviteScreen với 'setup-invite' nhưng không có nút 'Tiếp tục'. Mã được tạo mới mỗi khi tên gia đình khác với mã đang giữ, không phải mỗi lần mở. 'Chia sẻ' chỉ là sao chép."
+  },
+  {
+    "key": "inbox",
+    "title": "Thông báo (I01)",
+    "route": "/inbox",
+    "who": "Mọi người đã vào gia đình. Bên gia đình thấy mọi sự kiện của gia đình; Thành viên chỉ thấy sự kiện của mình và mọi tin SOS. Không có thanh tab (mở từ chuông ở đầu Home).",
+    "purpose": "Danh sách sự kiện theo ngày (xác nhận, nhắc, quá hạn, SOS...), có chấm đỏ cho tin chưa đọc, lọc theo loại; mở từng tin để xem và hành động.",
+    "elements": [
+      "Thanh tiêu đề 'Thông báo' + nút 'Đọc hết'",
+      "Hàng cảnh báo 'N người quá hạn xác nhận / Gọi hoặc nhắc ngay' (chỉ bên gia đình khi có người quá hạn)",
+      "Bộ lọc chip: 'Tất cả', 'Cần giúp', 'Quá hạn'",
+      "Tiêu đề ngày ('Hôm nay', 'Hôm qua' hoặc dd/mm) và các hàng sự kiện: biểu tượng, tiêu đề, giờ, chấm đỏ nếu chưa đọc hoặc mũi tên"
+    ],
+    "buttons": [
+      {
+        "label": "Đọc hết",
+        "en": "Mark all read",
+        "does": "Đánh dấu mọi tin đã đọc tại chỗ (số trên chuông về 0)",
+        "inPlace": true
+      },
+      {
+        "label": "N người quá hạn xác nhận",
+        "en": "N people overdue",
+        "does": "Mở /inbox/overdue",
+        "inPlace": false
+      },
+      {
+        "label": "Tất cả / Cần giúp / Quá hạn",
+        "en": "All / SOS / Overdue (filter chips)",
+        "does": "Lọc danh sách tại chỗ",
+        "inPlace": true
+      },
+      {
+        "label": "Hàng một sự kiện",
+        "en": "Event row",
+        "does": "Mở /inbox/{id}",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Đang tải / lỗi 'Thử lại'",
+      "Trống: 'Chưa có hoạt động nào / Khi có người xác nhận hoặc cần giúp, bạn sẽ thấy ở đây.'",
+      "Chưa đọc (chấm đỏ) / đã đọc (mũi tên)",
+      "Thành viên: lọc theo quyền (chỉ của mình + SOS)"
+    ],
+    "notes": "Tiêu đề trống trong bộ lọc dùng chung câu 'Chưa có hoạt động nào'. Tin SOS vẫn mở ra màn chi tiết thường (I02) chứ không phải màn SOS đến (J04)."
+  },
+  {
+    "key": "inbox-detail",
+    "title": "Chi tiết thông báo (I02) và biến thể SOS",
+    "route": "/inbox/e5",
+    "who": "Mọi người đã vào gia đình (router không kiểm quyền theo từng tin). Nút 'Xem lịch sử' chỉ hiện cho bên gia đình hoặc tin của chính mình.",
+    "purpose": "Xem một tin và làm việc ngay tại chỗ: gọi người đó, nhắc (nếu quá hạn/chưa xác nhận), hoặc với SOS thì gọi và bấm 'Tôi đã nhận tin'. Mở tin sẽ tự đánh dấu đã đọc.",
+    "elements": [
+      "Thanh tiêu đề 'Thông báo'",
+      "Thẻ tin: biểu tượng, tiêu đề, 'Hôm nay · giờ', mô tả (thẻ đỏ nếu là SOS)",
+      "Các nút hành động theo loại tin (bên dưới)",
+      "Hàng 'Xem lịch sử' (khi được phép)",
+      "Hàng 'Chi tiết kỹ thuật'"
+    ],
+    "buttons": [
+      {
+        "label": "Gọi {tên}",
+        "en": "Call {name}",
+        "does": "Mở trình quay số; có ở mọi tin của người khác. Ở tin SOS nút màu đỏ",
+        "inPlace": true
+      },
+      {
+        "label": "Nhắc nhở",
+        "en": "Remind",
+        "does": "Chỉ cho bên gia đình, khi người đó chưa xác nhận (không phải tin SOS). Nhắc tại chỗ: 'Đang gửi…' -> 'Đã nhắc lúc hh:mm', lỗi 'Chưa nhắc được. Thử lại'",
+        "inPlace": true
+      },
+      {
+        "label": "Tôi đã nhận tin",
+        "en": "I got the message",
+        "does": "Chỉ ở tin SOS: ghi nhận đã nhận ngay tại chỗ; sau đó nút xám và đổi thành 'Bạn đã nhận lúc hh:mm' (có tích)",
+        "inPlace": true
+      },
+      {
+        "label": "Xem lịch sử",
+        "en": "View history",
+        "does": "Mở /history/member/{id}",
+        "inPlace": false
+      },
+      {
+        "label": "Chi tiết kỹ thuật",
+        "en": "Technical details",
+        "does": "Mở /history/event/{id}",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Biến thể /inbox/e5 (tin Quá hạn của Bé Bin): thẻ xanh, 'Gọi Bé Bin', 'Nhắc nhở', 'Xem lịch sử', 'Chi tiết kỹ thuật'",
+      "Biến thể SOS (ví dụ /inbox/e1 của Bà Lan): thẻ đỏ, 'Gọi Bà Lan' (đỏ), 'Tôi đã nhận tin', không có nút Nhắc; nếu mình đã nhận thì nút hiện 'Bạn đã nhận lúc ...' và bị khóa",
+      "SOS do chính mình gửi: không có nút Gọi",
+      "Tin không gọi được (không có người): chỉ còn các hàng cuối",
+      "Không tìm thấy: 'Không tìm thấy thông báo'"
+    ],
+    "notes": "Dữ liệu demo e1 đã có xác nhận của 'me' nên mở /inbox/e1 sẽ thấy sẵn 'Bạn đã nhận lúc 21:13' đã khóa. Người xem vẫn bấm được Nhắc nhở và 'Tôi đã nhận tin' ở đây (không kiểm quyền), trong khi ở D02 nút Nhắc bị khóa."
+  },
+  {
+    "key": "inbox-overdue",
+    "title": "Cảnh báo quá hạn (I03)",
+    "route": "/inbox/overdue",
+    "who": "Bên gia đình. Thành viên bị chuyển về /inbox.",
+    "purpose": "Xem những người đang quá hạn với nút Gọi và Nhắc ngay trên từng thẻ.",
+    "elements": [
+      "Thanh tiêu đề 'Cảnh báo quá hạn'",
+      "Thẻ ghi chú 'Chưa xác nhận không có nghĩa là có sự cố. Hãy gọi để hỏi thăm.'",
+      "Mỗi người một thẻ: ảnh, tên, 'giờ · câu hỏi', nhãn 'Quá hạn', hai nút 'Gọi' và Nhắc"
+    ],
+    "buttons": [
+      {
+        "label": "Gọi",
+        "en": "Call",
+        "does": "Mở trình quay số với số người đó",
+        "inPlace": true
+      },
+      {
+        "label": "Nhắc",
+        "en": "Remind",
+        "does": "Nhắc tại chỗ; nhãn đổi 'Đang gửi…' -> 'Đã nhắc hh:mm' (có tích), lỗi 'Thử lại'",
+        "inPlace": true
+      }
+    ],
+    "states": [
+      "Không ai quá hạn: 'Không có ai quá hạn / Mọi người đã xác nhận hoặc chưa đến giờ.'",
+      "Đang tải: danh sách rỗng (không có vòng quay riêng, đọc dữ liệu hiện có)"
+    ],
+    "notes": "Mở được bằng hàng cảnh báo trong Thông báo. Không dùng thứ tự 'lâu nhất trước' và không hiện mức Nhẹ/Vừa/Nặng như D01/D03. Người xem vẫn bấm được Nhắc."
+  },
+  {
+    "key": "sos-incoming",
+    "title": "SOS đến (J04)",
+    "route": "/sos/incoming/e1",
+    "who": "Mọi người đã vào gia đình. Không có nút nào trong app dẫn tới đây (chỉ đường dẫn/thông báo đẩy); trong ứng dụng, chạm tin SOS trong Thông báo mở màn I02 chứ không mở màn này.",
+    "purpose": "Khi người thân gửi Cần giúp: xem ai gửi, lúc nào, gọi ngay, bấm 'Tôi đã nhận tin' và xem ai đã nhận.",
+    "elements": [
+      "Thanh tiêu đề 'Cần giúp'",
+      "Thẻ đỏ: biểu tượng SOS, '{tên} cần giúp', 'Gửi lúc hh:mm (giờ máy chủ)'",
+      "Nút 'Gọi {tên}' (đỏ)",
+      "Nút 'Tôi đã nhận tin'",
+      "Mục 'Ai đã nhận' (danh sách hoặc thẻ 'Chưa ai xác nhận đã nhận tin. Hãy gọi ngay nếu cần.')",
+      "Thẻ 'Nếu người thân đang gặp nguy hiểm, hãy gọi 115 ngay.'",
+      "Nút 'Gọi 115'"
+    ],
+    "buttons": [
+      {
+        "label": "Gọi {tên} (ví dụ 'Gọi Bà Lan')",
+        "en": "Call {name}",
+        "does": "Mở trình quay số; ẩn nếu tin SOS là của chính mình",
+        "inPlace": true
+      },
+      {
+        "label": "Tôi đã nhận tin",
+        "en": "I got the message",
+        "does": "Ghi nhận đã nhận tại chỗ; sau đó nút khóa và đổi thành 'Bạn đã nhận lúc hh:mm' (có tích) và tên mình hiện trong 'Ai đã nhận'",
+        "inPlace": true
+      },
+      {
+        "label": "Gọi 115",
+        "en": "Call 115",
+        "does": "Mở trình quay số với số 115",
+        "inPlace": true
+      }
+    ],
+    "states": [
+      "Chưa ai nhận / đã có người nhận (danh sách 'Ai đã nhận')",
+      "Mình đã nhận: nút khóa 'Bạn đã nhận lúc ...'",
+      "Không tìm thấy hoặc không phải tin SOS: 'Không tìm thấy tin cần giúp'"
+    ],
+    "notes": "Dữ liệu demo e1 đã được 'me' nhận. Tin gửi lúc 'giờ máy chủ' nhưng đó chỉ là chữ cố định, giờ lấy từ dữ liệu giả. Phải đối chiếu với thiết kế vì màn I02 cũng có biến thể SOS gần như trùng chức năng (hai màn cho cùng một việc)."
+  },
+  {
+    "key": "history",
+    "title": "Lịch sử (K01)",
+    "route": "/history",
+    "who": "Mọi người đã vào gia đình. Bên gia đình thấy mọi sự kiện; Thành viên thấy sự kiện của mình và mọi SOS. Là tab 'Lịch sử' của Thành viên Standard; bên gia đình vào từ Trang chủ ('Xem lịch sử') hoặc Cài đặt.",
+    "purpose": "Dòng thời gian các sự kiện nhóm theo ngày, lọc Tất cả / Cần giúp / Quá hạn; mở sự kiện để xem chi tiết kiểm tra.",
+    "elements": [
+      "Thanh tiêu đề 'Lịch sử'",
+      "Bộ lọc chip 'Tất cả', 'Cần giúp', 'Quá hạn'",
+      "Tiêu đề ngày và các hàng sự kiện (biểu tượng, tiêu đề, giờ, chấm đỏ nếu chưa đọc)",
+      "Thanh tab dưới (Thành viên Standard)"
+    ],
+    "buttons": [
+      {
+        "label": "Tất cả / Cần giúp / Quá hạn",
+        "en": "All / SOS / Overdue (filter chips)",
+        "does": "Lọc tại chỗ",
+        "inPlace": true
+      },
+      {
+        "label": "Hàng một sự kiện",
+        "en": "Event row",
+        "does": "Mở /history/event/{id}",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Đang tải / lỗi 'Thử lại'",
+      "Trống: 'Chưa có hoạt động nào / Khi có người xác nhận hoặc cần giúp, bạn sẽ thấy ở đây.'"
+    ],
+    "notes": "Hàng sự kiện ở đây mở thẳng 'Chi tiết sự kiện' (kỹ thuật), khác với Thông báo mở chi tiết có hành động. Bên gia đình dùng Senior/Kids chỉ vào qua Cài đặt > Lịch sử."
+  },
+  {
+    "key": "history-event",
+    "title": "Chi tiết sự kiện (K03)",
+    "route": "/history/event/e3",
+    "who": "Mọi người đã vào gia đình (router không kiểm quyền theo từng sự kiện).",
+    "purpose": "Xem thông tin kiểm tra của một sự kiện: mô tả, giờ máy chủ, mã sự kiện và (với SOS) ai đã nhận.",
+    "elements": [
+      "Thanh tiêu đề 'Chi tiết sự kiện'",
+      "Hàng mô tả sự kiện (ví dụ 'Ông Hải đã xác nhận')",
+      "Hàng 'Giờ máy chủ'",
+      "Hàng 'Mã sự kiện'",
+      "Với SOS: mục 'Đã nhận bởi' (danh sách hoặc 'Chưa ai xác nhận đã nhận.')",
+      "Thẻ 'Giờ do máy chủ ghi nhận, không phụ thuộc đồng hồ điện thoại.'"
+    ],
+    "buttons": [],
+    "states": [
+      "Không tìm thấy: 'Không tìm thấy sự kiện'",
+      "Biến thể SOS có thêm mục 'Đã nhận bởi'"
+    ],
+    "notes": "Màn chỉ để đọc, không có nút nào. Một Thành viên có thể mở sự kiện của người khác bằng đường dẫn."
+  },
+  {
+    "key": "history-member",
+    "title": "Lịch sử của một người (K02)",
+    "route": "/history/member/kid",
+    "who": "Bên gia đình xem của bất kỳ ai. Thành viên chỉ xem được của chính mình (đường dẫn khác bị chuyển về /history).",
+    "purpose": "Xem các sự kiện của một người, kèm số lần xác nhận và số lần quá hạn.",
+    "elements": [
+      "Thanh tiêu đề 'Lịch sử · {tên}' ('Bạn' nếu là mình)",
+      "2 chip tổng hợp: 'N lần xác nhận', 'N lần quá hạn'",
+      "Danh sách sự kiện theo ngày"
+    ],
+    "buttons": [
+      {
+        "label": "Hàng một sự kiện",
+        "en": "Event row",
+        "does": "Mở /history/event/{id}",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Đang tải / lỗi 'Thử lại'",
+      "Trống: 'Chưa có hoạt động của {tên}'",
+      "Chip quá hạn đổi sang xám khi bằng 0"
+    ],
+    "notes": "Không có bộ lọc ở màn này. Danh sách đi qua cùng bộ lọc quyền với Lịch sử."
+  },
+  {
+    "key": "profile",
+    "title": "Cá nhân / Cài đặt (L01)",
+    "route": "/profile",
+    "who": "Mọi người đã vào gia đình. Mục 'Quản lý gia đình' chỉ bên gia đình; 'Mời thành viên' chỉ Chủ nhóm và Người giám hộ. Là tab 'Cài đặt' trong thanh tab (tiêu đề màn là 'Cá nhân').",
+    "purpose": "Trung tâm cá nhân: sửa hồ sơ, đổi giao diện, trợ năng, thông báo, liên hệ khẩn cấp, quyền riêng tư, xem lịch sử, quản lý gia đình và đăng xuất.",
+    "elements": [
+      "Thanh tiêu đề 'Cá nhân'",
+      "Thẻ hồ sơ: ảnh, tên, tên gia đình, chip vai trò",
+      "Mục 'Của tôi': 'Chỉnh sửa hồ sơ', 'Kiểu giao diện', 'Trợ năng', 'Cài đặt thông báo', 'Liên hệ khẩn cấp', 'Trợ giúp khẩn cấp', 'Quyền riêng tư', 'Lịch sử'",
+      "Mục 'Quản lý gia đình' (bên gia đình): 'Thành viên và phân quyền', 'Chuyển gia đình', 'Mời thành viên' (chỉ Chủ nhóm, Người giám hộ)",
+      "Hàng 'Đăng xuất' (đỏ)",
+      "Thanh tab dưới (Standard)"
+    ],
+    "buttons": [
+      {
+        "label": "Chỉnh sửa hồ sơ",
+        "en": "Edit profile",
+        "does": "Mở /profile/edit",
+        "inPlace": false
+      },
+      {
+        "label": "Kiểu giao diện",
+        "en": "Interface style",
+        "does": "Mở /settings/mode",
+        "inPlace": false
+      },
+      {
+        "label": "Trợ năng",
+        "en": "Accessibility",
+        "does": "Mở /settings/accessibility",
+        "inPlace": false
+      },
+      {
+        "label": "Cài đặt thông báo",
+        "en": "Notification settings",
+        "does": "Mở /settings/notifications",
+        "inPlace": false
+      },
+      {
+        "label": "Liên hệ khẩn cấp",
+        "en": "Emergency contacts",
+        "does": "Mở /settings/contacts",
+        "inPlace": false
+      },
+      {
+        "label": "Trợ giúp khẩn cấp",
+        "en": "Emergency help",
+        "does": "Mở /emergency",
+        "inPlace": false
+      },
+      {
+        "label": "Quyền riêng tư",
+        "en": "Privacy",
+        "does": "Mở /settings/privacy",
+        "inPlace": false
+      },
+      {
+        "label": "Lịch sử",
+        "en": "History",
+        "does": "Mở /history",
+        "inPlace": false
+      },
+      {
+        "label": "Thành viên và phân quyền",
+        "en": "Members and permissions",
+        "does": "Mở /admin/members",
+        "inPlace": false
+      },
+      {
+        "label": "Chuyển gia đình",
+        "en": "Switch family",
+        "does": "Mở /admin/switch",
+        "inPlace": false
+      },
+      {
+        "label": "Mời thành viên",
+        "en": "Invite members",
+        "does": "Mở /admin/invite",
+        "inPlace": false
+      },
+      {
+        "label": "Đăng xuất",
+        "en": "Sign out",
+        "does": "Đăng xuất ngay không hỏi lại; router đưa về /splash",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Thành viên: không có mục 'Quản lý gia đình'",
+      "Người chăm sóc/Người xem: có mục nhưng không có 'Mời thành viên'",
+      "Tên gia đình có thể trống (ẩn dòng) khi chưa tải"
+    ],
+    "notes": "Đăng xuất không có xác nhận. Không có mục nào dẫn tới /schedules. Đây là đường duy nhất tới Lịch sử và Trợ giúp khẩn cấp cho người bên gia đình dùng Senior/Kids."
+  },
+  {
+    "key": "profile-edit",
+    "title": "Chỉnh sửa hồ sơ (L02)",
+    "route": "/profile/edit",
+    "who": "Mọi người đã vào gia đình",
+    "purpose": "Sửa tên gọi và số điện thoại (không bắt buộc) của chính mình.",
+    "elements": [
+      "Thanh tiêu đề 'Chỉnh sửa hồ sơ'",
+      "Ảnh đại diện chữ cái đầu (đổi theo tên đang gõ)",
+      "Ô 'Tên gọi'",
+      "Ô 'Số điện thoại (không bắt buộc)'",
+      "Nút 'Lưu' ở đáy"
+    ],
+    "buttons": [
+      {
+        "label": "Lưu",
+        "en": "Save",
+        "does": "Kiểm tra rồi lưu, quay lại màn trước và hiện 'Đã lưu hồ sơ'",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Lỗi tên: 'Nhập tên (ít nhất 2 ký tự)'",
+      "Lỗi số: 'Số điện thoại gồm 10 số, bắt đầu bằng 0' (để trống thì hợp lệ)"
+    ],
+    "notes": "Không đổi ảnh đại diện (chỉ chữ cái đầu). Không cảnh báo khi rời với thay đổi chưa lưu."
+  },
+  {
+    "key": "settings-accessibility",
+    "title": "Trợ năng (L03)",
+    "route": "/settings/accessibility",
+    "who": "Mọi người đã vào gia đình",
+    "purpose": "Chọn giao diện sáng/tối, ngôn ngữ, cỡ chữ, rung khi hoàn tất, giảm chuyển động và vào chọn kiểu giao diện. Mọi thay đổi áp dụng ngay.",
+    "elements": [
+      "Thanh tiêu đề 'Trợ năng'",
+      "Mục 'Giao diện': chip 'Theo máy', 'Sáng', 'Tối'",
+      "Mục 'Ngôn ngữ': chip 'Tiếng Việt', 'English'",
+      "Mục 'Cỡ chữ': chip 'Mặc định', 'Lớn', 'Rất lớn', 'Lớn nhất' (1.0 / 1.15 / 1.3 / 1.5)",
+      "Thẻ xem trước chữ 'Chữ xem trước: Hôm nay bà có khỏe không?'",
+      "Công tắc 'Rung khi hoàn tất'",
+      "Công tắc 'Giảm chuyển động'",
+      "Hàng 'Kiểu giao diện'"
+    ],
+    "buttons": [
+      {
+        "label": "Theo máy / Sáng / Tối",
+        "en": "System / Light / Dark",
+        "does": "Đổi giao diện ngay",
+        "inPlace": true
+      },
+      {
+        "label": "Tiếng Việt / English",
+        "en": "Vietnamese / English",
+        "does": "Đổi ngôn ngữ cho cả app ngay",
+        "inPlace": true
+      },
+      {
+        "label": "Mặc định / Lớn / Rất lớn / Lớn nhất",
+        "en": "Default / Large / Very large / Largest (text size)",
+        "does": "Đổi cỡ chữ cho cả app ngay",
+        "inPlace": true
+      },
+      {
+        "label": "Rung khi hoàn tất",
+        "en": "Haptics on completion",
+        "does": "Bật/tắt rung nhẹ sau khi xác nhận hoặc gửi Cần giúp",
+        "inPlace": true
+      },
+      {
+        "label": "Giảm chuyển động",
+        "en": "Reduce motion",
+        "does": "Bật/tắt hiệu ứng chuyển cảnh",
+        "inPlace": true
+      },
+      {
+        "label": "Kiểu giao diện",
+        "en": "Interface style",
+        "does": "Mở /settings/mode",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Từ 1.3 trở lên nút check-in tròn chuyển thành hình chữ nhật bo góc",
+      "Tiếng Anh: chữ không có trong từ điển rơi về tiếng Việt, tên người demo không dịch"
+    ],
+    "notes": "Mục 'Giao diện' trong code chỉ có nhãn 'Giao diện' (sáng/tối), trong khi hàng cuối cũng gọi là 'Kiểu giao diện' (Tiêu chuẩn, Người lớn tuổi, Trẻ em): dễ nhầm hai khái niệm."
+  },
+  {
+    "key": "settings-notifications",
+    "title": "Cài đặt thông báo (L04)",
+    "route": "/settings/notifications",
+    "who": "Mọi người đã vào gia đình (chỉnh thông báo của chính mình)",
+    "purpose": "Chọn kiểu thông báo Peace of Mind hoặc Stay Connected, bật tắt từng loại nhắc, và xin quyền thông báo của máy.",
+    "elements": [
+      "Thanh tiêu đề 'Cài đặt thông báo'",
+      "2 thẻ 'Peace of Mind' (chỉ báo khi cần chú ý và khi có SOS, khuyên dùng) / 'Stay Connected' (báo thêm mỗi khi có người xác nhận)",
+      "Công tắc 'Nhắc xác nhận', 'Cảnh báo quá hạn'",
+      "Công tắc 'Cảnh báo Cần giúp (SOS)' luôn bật, khóa",
+      "Công tắc 'Âm thanh và rung', 'Giờ yên tĩnh 22:00 - 06:00'",
+      "Nút 'Bật thông báo trên máy này'"
+    ],
+    "buttons": [
+      {
+        "label": "Peace of Mind / Stay Connected",
+        "en": "Notification style cards",
+        "does": "Đổi kiểu tại chỗ",
+        "inPlace": true
+      },
+      {
+        "label": "Nhắc xác nhận / Cảnh báo quá hạn / Âm thanh và rung / Giờ yên tĩnh 22:00 - 06:00",
+        "en": "Reminders / Overdue alerts / Sound and vibration / Quiet hours",
+        "does": "Bật/tắt tại chỗ",
+        "inPlace": true
+      },
+      {
+        "label": "Cảnh báo Cần giúp (SOS)",
+        "en": "SOS alerts (locked on)",
+        "does": "Không đổi được, luôn bật",
+        "inPlace": true
+      },
+      {
+        "label": "Bật thông báo trên máy này",
+        "en": "Enable notifications on this device",
+        "does": "Hiện hộp xin quyền của hệ điều hành; kết quả hiện bằng thông báo nhỏ 'Đã bật thông báo' hoặc 'Chưa được cấp quyền. Mở Cài đặt của máy để bật.'",
+        "inPlace": true
+      }
+    ],
+    "states": [
+      "Đang tải: 'Đang tải…'",
+      "Giờ yên tĩnh: tắt nhắc/quá hạn từ 22:00 đến 06:00, SOS vẫn báo"
+    ],
+    "notes": "Tên màn 'Peace of Mind / Stay Connected' là tiếng Anh giữ nguyên trong nhãn tiếng Việt. Hiện chưa có đẩy thông báo thật (cần máy chủ)."
+  },
+  {
+    "key": "settings-contacts",
+    "title": "Liên hệ khẩn cấp (L05)",
+    "route": "/settings/contacts",
+    "who": "Mọi người đã vào gia đình",
+    "purpose": "Quản lý tối đa 5 số điện thoại khẩn cấp. Số đầu tiên là số chính, là số mà nút 'Gọi' trên Home gọi.",
+    "elements": [
+      "Thanh tiêu đề 'Liên hệ khẩn cấp'",
+      "Dòng giải thích 'Số đầu tiên là số chính: nút Gọi ở màn hình chính sẽ gọi số này.'",
+      "Thẻ 'Chưa có liên hệ nào...' khi trống",
+      "Mỗi liên hệ một hàng: ảnh, tên, 'số điện thoại · Số chính', nút ghim và nút xóa",
+      "Mục 'Thêm liên hệ': ô 'Tên', ô 'Số điện thoại', nút 'Thêm liên hệ'"
+    ],
+    "buttons": [
+      {
+        "label": "Đặt làm số chính (biểu tượng ghim, chỉ từ liên hệ thứ 2)",
+        "en": "Make primary",
+        "does": "Đưa liên hệ lên đầu, thành số chính tại chỗ",
+        "inPlace": true
+      },
+      {
+        "label": "Xóa (biểu tượng thùng rác)",
+        "en": "Delete",
+        "does": "Xóa ngay không hỏi, hiện 'Đã xóa {tên}' kèm 'Hoàn tác'",
+        "inPlace": true
+      },
+      {
+        "label": "Thêm liên hệ",
+        "en": "Add contact",
+        "does": "Kiểm tra rồi thêm tại chỗ, xóa các ô",
+        "inPlace": true
+      }
+    ],
+    "states": [
+      "Trống (thẻ cảnh báo, nút Gọi trên Home đổi thành 'Thêm số')",
+      "Lỗi tên/số",
+      "Lỗi: 'Tối đa 5 liên hệ khẩn cấp.' hoặc 'Số này đã có trong danh sách.'"
+    ],
+    "notes": "Mặc định có sẵn 2 liên hệ (Hà, Minh). Xóa có Hoàn tác (đúng R1). Hai nút biểu tượng chỉ có chú thích (tooltip), không có chữ."
+  },
+  {
+    "key": "settings-privacy",
+    "title": "Quyền riêng tư (L06)",
+    "route": "/settings/privacy",
+    "who": "Mọi người đã vào gia đình. Hàng 'Chuyển quyền quản trị' chỉ cho Chủ nhóm.",
+    "purpose": "Ẩn nội dung thông báo trên màn hình khóa, quyết định chia sẻ đã đọc, chuyển quyền quản trị, xuất dữ liệu cá nhân, rời gia đình hoặc xóa tài khoản.",
+    "elements": [
+      "Thanh tiêu đề 'Quyền riêng tư'",
+      "Công tắc 'Ẩn nội dung trên màn hình khóa'",
+      "Công tắc 'Cho người nhà biết tôi đã đọc tin'",
+      "Mục 'Dữ liệu': 'Chuyển quyền quản trị' (chỉ Chủ nhóm), 'Xuất dữ liệu của tôi', 'Rời gia đình' (đỏ), 'Xóa tài khoản' (đỏ)"
+    ],
+    "buttons": [
+      {
+        "label": "Ẩn nội dung trên màn hình khóa",
+        "en": "Hide content on lock screen",
+        "does": "Bật/tắt tại chỗ",
+        "inPlace": true
+      },
+      {
+        "label": "Cho người nhà biết tôi đã đọc tin",
+        "en": "Let family know I read messages",
+        "does": "Bật/tắt tại chỗ (tin Cần giúp luôn gửi xác nhận đã nhận)",
+        "inPlace": true
+      },
+      {
+        "label": "Chuyển quyền quản trị",
+        "en": "Transfer ownership",
+        "does": "Mở /settings/transfer",
+        "inPlace": false
+      },
+      {
+        "label": "Xuất dữ liệu của tôi",
+        "en": "Export my data",
+        "does": "Chép hồ sơ, liên hệ và lịch sử của mình (JSON) vào clipboard, thông báo 'Đã sao chép dữ liệu của bạn'",
+        "inPlace": true
+      },
+      {
+        "label": "Rời gia đình",
+        "en": "Leave family",
+        "does": "Quản trị viên cuối bị chặn bằng thông báo nhỏ; ngược lại hiện hộp xác nhận 'Rời gia đình?' (Hủy / Rời gia đình); đồng ý thì rời và router đưa về /family/setup/start",
+        "inPlace": false
+      },
+      {
+        "label": "Xóa tài khoản",
+        "en": "Delete account",
+        "does": "Hiện hộp xác nhận 'Xóa tài khoản?' (Hủy / Xóa tài khoản); đồng ý thì xóa hồ sơ và cài đặt trên máy, đăng xuất, về /splash",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Bị chặn rời: 'Hãy chuyển quyền quản trị cho người khác trước khi rời.'",
+      "Hộp thoại xác nhận cho cả Rời gia đình và Xóa tài khoản"
+    ],
+    "notes": "'Xóa tài khoản' chỉ xóa dữ liệu trên máy này ('Không thể hoàn tác'), chưa xóa phía máy chủ vì chưa có máy chủ. Rời gia đình và Xóa tài khoản không có Hoàn tác (chỉ hộp xác nhận, R1 cho phép)."
+  },
+  {
+    "key": "settings-mode",
+    "title": "Kiểu giao diện của tôi (G05 cho chính mình)",
+    "route": "/settings/mode",
+    "who": "Mọi người đã vào gia đình",
+    "purpose": "Chọn kiểu giao diện cho chính mình: Tiêu chuẩn, Người lớn tuổi hoặc Trẻ em. Đổi ngay, không cần khởi động lại. Kiểu chỉ đổi cách hiển thị, không đổi quyền.",
+    "elements": [
+      "Thanh tiêu đề 'Kiểu giao diện'",
+      "Câu 'Chọn kiểu hợp với bạn. Đổi ngay, không cần khởi động lại.'",
+      "3 thẻ chọn: 'Tiêu chuẩn', 'Người lớn tuổi', 'Trẻ em' (mỗi thẻ có mô tả)"
+    ],
+    "buttons": [
+      {
+        "label": "Tiêu chuẩn / Người lớn tuổi / Trẻ em",
+        "en": "Standard / Senior / Kids (style cards)",
+        "does": "Đổi giao diện của mình ngay tại chỗ",
+        "inPlace": true
+      }
+    ],
+    "states": [
+      "Thẻ đang dùng được đánh dấu chọn"
+    ],
+    "notes": "Cùng màn ModeScreen với 'member-mode' (khi không có memberId). Chọn Senior/Kids sẽ ẩn thanh tab bên dưới ngay lập tức. Mô tả thẻ: Tiêu chuẩn 'Đầy đủ chức năng, thanh điều hướng phía dưới', Người lớn tuổi 'Chữ rất lớn, một nút tròn to ở giữa màn hình', Trẻ em 'Màu tươi, nút lớn, ít chữ'."
+  },
+  {
+    "key": "settings-transfer",
+    "title": "Chuyển quyền quản trị",
+    "route": "/settings/transfer",
+    "who": "Chỉ Chủ nhóm (admin). Vai trò khác bị chuyển về /.",
+    "purpose": "Giao quyền quản trị gia đình cho một người khác. Người mới được đặt làm quản trị trước, bạn thành Thành viên thường, nên gia đình không bao giờ thiếu quản trị.",
+    "elements": [
+      "Thanh tiêu đề 'Chuyển quyền quản trị'",
+      "Câu 'Chọn người sẽ làm quản trị viên. Bạn sẽ trở thành thành viên thường.'",
+      "Danh sách các thành viên khác: ảnh, tên, vai trò"
+    ],
+    "buttons": [
+      {
+        "label": "Hàng một thành viên",
+        "en": "Member row",
+        "does": "Hiện hộp 'Chuyển quyền cho {tên}?' (Hủy / Chuyển quyền); đồng ý thì đổi vai trò hai bên tại chỗ, không đóng màn, không có thông báo",
+        "inPlace": true
+      }
+    ],
+    "states": [
+      "Trống: 'Chưa có ai để chuyển / Hãy mời người thân tham gia trước.'",
+      "Hộp xác nhận 'Bạn sẽ không còn quản lý gia đình. Chỉ quản trị viên mới đổi lại được.'"
+    ],
+    "notes": "Sau khi chuyển, màn không đóng và không báo thành công; người dùng đã thành Thành viên và router sẽ đưa về / khi vai trò đổi (do bảo vệ đường dẫn)."
+  },
+  {
+    "key": "emergency",
+    "title": "Trợ giúp khẩn cấp (J01)",
+    "route": "/emergency",
+    "who": "Mọi người đã vào gia đình. Mở từ Cài đặt > Trợ giúp khẩn cấp (Thành viên có thêm nút Gọi và Cần giúp ngay trên Home).",
+    "purpose": "Gọi 115, gọi người thân, hoặc gửi yêu cầu 'Cần giúp' cho cả nhà. Gọi và Cần giúp được tách riêng: gọi mở trình quay số, còn Cần giúp gửi tin cho gia đình.",
+    "elements": [
+      "Thanh tiêu đề 'Trợ giúp khẩn cấp'",
+      "Mục 'Gọi': nút 'Gọi 115' (đỏ) + ghi chú 'Không thay thế dịch vụ cấp cứu. Nguy hiểm: gọi 115.'",
+      "Mục 'Gọi người thân': các hàng liên hệ (tên, số, biểu tượng điện thoại) hoặc thẻ trống + nút 'Thêm liên hệ'",
+      "Mục 'Gửi yêu cầu giúp đỡ': mô tả + thanh 'Cần giúp' đỏ",
+      "Dòng 'Chưa ai xác nhận đã đọc. Hãy gọi trực tiếp.' sau khi gửi xong"
+    ],
+    "buttons": [
+      {
+        "label": "Gọi 115",
+        "en": "Call 115",
+        "does": "Mở trình quay số với 115",
+        "inPlace": true
+      },
+      {
+        "label": "Hàng một liên hệ (tên + số)",
+        "en": "Contact row",
+        "does": "Mở trình quay số với số đó",
+        "inPlace": true
+      },
+      {
+        "label": "Thêm liên hệ",
+        "en": "Add contact",
+        "does": "Chỉ hiện khi chưa có liên hệ; mở /settings/contacts",
+        "inPlace": false
+      },
+      {
+        "label": "Cần giúp",
+        "en": "I need help (SOS)",
+        "does": "Gửi SOS ngay một chạm, không xác nhận; nhãn đổi tại chỗ: 'Đang gửi…', 'Thử lại lần n' (tự thử lại sau 1, 2, 3, 5 giây), 'Đã báo gia đình · lúc hh:mm' (có tích), hoặc 'Chưa gửi được · Hãy gọi trực tiếp, hoặc chạm để thử lại'",
+        "inPlace": true
+      }
+    ],
+    "states": [
+      "Sẵn sàng",
+      "Đang gửi / đang thử lại lần n (chạm thêm bị bỏ qua)",
+      "Đã gửi (nhãn 'Đã báo gia đình', kèm giờ)",
+      "Thất bại sau lần thử cuối (nút cho chạm thử lại, không bao giờ gửi SOS cũ sau này)",
+      "Không có liên hệ: thẻ 'Chưa có liên hệ' + nút Thêm"
+    ],
+    "notes": "SOS gửi ngay một chạm, không có bước xác nhận (quyết định sản phẩm, dễ bấm nhầm). Mỗi lần thử chờ tối đa 5 giây. Đây là chỗ DUY NHẤT để người bên gia đình gửi SOS vì Trang chủ gia đình không có nút Cần giúp."
+  },
+  {
+    "key": "member-home-standard",
+    "title": "Trang chủ Thành viên - kiểu Tiêu chuẩn (E01)",
+    "route": "/",
+    "who": "Chỉ Thành viên (member), kiểu giao diện Tiêu chuẩn. Có thanh tab: Trang chủ / Lịch sử / Cài đặt.",
+    "purpose": "Một màn tối giản: chào, một câu hỏi, một nút tròn to để xác nhận (Tôi vẫn khỏe), cùng Gọi và Cần giúp bên dưới. Tất cả một chạm, ngay tại chỗ.",
+    "elements": [
+      "Đầu trang: 'Chào buổi sáng' + tên, nút kiểu giao diện, chuông thông báo",
+      "Băng cảnh báo mạng (chỉ khi có gì chưa gửi được)",
+      "Câu hỏi (ví dụ 'Hôm nay bà có khỏe không?')",
+      "Nút xác nhận tròn lớn (ví dụ 'Tôi vẫn khỏe' / 'Chạm một lần')",
+      "Hàng 2 nút nhỏ: 'Gọi' (kèm tên liên hệ chính) và 'Cần giúp'",
+      "Thanh tab dưới: Trang chủ / Lịch sử / Cài đặt"
+    ],
+    "buttons": [
+      {
+        "label": "Kiểu giao diện",
+        "en": "Interface style (header icon)",
+        "does": "Mở bảng chọn kiểu giao diện (3 thẻ 'Tiêu chuẩn', 'Người lớn tuổi', 'Trẻ em': chạm đổi ngay rồi đóng; hàng 'Hồ sơ và cài đặt' mở /profile)",
+        "inPlace": false
+      },
+      {
+        "label": "Thông báo",
+        "en": "Notifications (bell, unread badge)",
+        "does": "Mở /inbox",
+        "inPlace": false
+      },
+      {
+        "label": "Nút xác nhận (ví dụ 'Tôi vẫn khỏe')",
+        "en": "Check-in button",
+        "does": "Gửi xác nhận tại chỗ: 'Đang gửi…' -> 'Đã xác nhận · lúc hh:mm' (xanh) hoặc 'Chờ kết nối' / 'Thử lại' / 'Không còn cần nữa'; nút giữ nguyên chỗ và kích thước",
+        "inPlace": true
+      },
+      {
+        "label": "Gọi (kèm tên liên hệ chính)",
+        "en": "Call",
+        "does": "Mở trình quay số với số của liên hệ chính",
+        "inPlace": true
+      },
+      {
+        "label": "Thêm số",
+        "en": "Add number",
+        "does": "Thay cho 'Gọi' khi chưa có liên hệ; mở /settings/contacts",
+        "inPlace": false
+      },
+      {
+        "label": "Cần giúp",
+        "en": "I need help (SOS)",
+        "does": "Gửi SOS ngay một chạm, không xác nhận; đổi nhãn tại chỗ: 'Đang gửi…', 'Thử lại lần n', 'Đã báo gia đình' + 'lúc hh:mm', hoặc 'Chưa gửi được' + 'Hãy gọi trực tiếp, hoặc chạm để thử lại'",
+        "inPlace": true
+      }
+    ],
+    "states": [
+      "Đang tải (vòng quay) / lỗi (nút 'Thử lại')",
+      "Nút xác nhận: sẵn sàng / đang gửi / đã xác nhận / chờ kết nối / thất bại / đã xác nhận trước đó / chưa đến giờ / hết hạn",
+      "SOS: sẵn sàng / đang gửi / thử lại lần n / đã gửi / thất bại",
+      "Băng cảnh báo mạng: 'Chưa gửi tới gia đình. Sẽ tự gửi lại khi có mạng.', 'Chưa gửi được xác nhận. Chạm nút để thử lại.' hoặc 'Chưa gửi được Cần giúp. Hãy gọi trực tiếp, hoặc thử lại.'",
+      "Nút tròn chuyển thành hình chữ nhật khi cỡ chữ > 1.3"
+    ],
+    "notes": "Cả ba kiểu (Tiêu chuẩn, Senior, Kids) dùng đúng một bố cục _MemberHome; chỉ khác kích thước theo token (nút xác nhận 220 / 260 / 240) và Kids chào 'Chào {tên}!'. Tài liệu v3-mapping nói Senior có hai thanh và Kids có hai thẻ nhưng code dùng cùng nút QuietAction nhỏ cho cả ba (lệch tài liệu). Home luôn hiển thị lượt xác nhận cố định 'oc-demo', không phải lịch thật của người dùng. Không có nút nào mở /checkin/:id (đúng R1)."
+  },
+  {
+    "key": "member-home-senior",
+    "title": "Trang chủ Thành viên - kiểu Người lớn tuổi (E01)",
+    "route": "/",
+    "who": "Chỉ Thành viên (member), kiểu Người lớn tuổi. Không có thanh tab; nội dung một cột hẹp tối đa 560 trên máy tính bảng.",
+    "purpose": "Giống Trang chủ Thành viên nhưng chữ lớn, nút chạm lớn hơn, không thanh tab để ít bấm nhầm.",
+    "elements": [
+      "Đầu trang: 'Chào buổi sáng' + tên, nút kiểu giao diện, chuông thông báo",
+      "Băng cảnh báo mạng (khi có)",
+      "Câu hỏi cỡ chữ lớn",
+      "Nút xác nhận tròn lớn nhất (token 260, nhường chỗ cho Gọi/Cần giúp)",
+      "Hàng 'Gọi' và 'Cần giúp'"
+    ],
+    "buttons": [
+      {
+        "label": "Kiểu giao diện",
+        "en": "Interface style (header icon)",
+        "does": "Mở bảng chọn kiểu giao diện; có hàng 'Hồ sơ và cài đặt' mở /profile (đường duy nhất tới Cài đặt/Lịch sử vì không có thanh tab)",
+        "inPlace": false
+      },
+      {
+        "label": "Thông báo",
+        "en": "Notifications (bell)",
+        "does": "Mở /inbox",
+        "inPlace": false
+      },
+      {
+        "label": "Nút xác nhận",
+        "en": "Check-in button",
+        "does": "Gửi xác nhận tại chỗ (cùng các trạng thái như Home Tiêu chuẩn)",
+        "inPlace": true
+      },
+      {
+        "label": "Gọi (kèm tên liên hệ chính)",
+        "en": "Call",
+        "does": "Mở trình quay số",
+        "inPlace": true
+      },
+      {
+        "label": "Thêm số",
+        "en": "Add number",
+        "does": "Thay cho 'Gọi' khi chưa có liên hệ; mở /settings/contacts",
+        "inPlace": false
+      },
+      {
+        "label": "Cần giúp",
+        "en": "I need help (SOS)",
+        "does": "Gửi SOS một chạm tại chỗ (cùng các trạng thái)",
+        "inPlace": true
+      }
+    ],
+    "states": [
+      "Giống member-home-standard",
+      "Đường kính nút = chiều cao còn lại trừ 430 (vì chữ lớn) rồi kẹp 120..260 để Gọi/Cần giúp vẫn thấy hết",
+      "Không có thanh tab"
+    ],
+    "notes": "Người dùng Senior không có tab nên mọi nơi khác (Lịch sử, Cài đặt) chỉ tới được qua nút kiểu giao diện > 'Hồ sơ và cài đặt'. Hai nút Gọi/Cần giúp cùng kích thước nhỏ với Home Tiêu chuẩn (code không làm 'hai thanh' như tài liệu mô tả)."
+  },
+  {
+    "key": "member-home-kids",
+    "title": "Trang chủ Thành viên - kiểu Trẻ em (E01)",
+    "route": "/",
+    "who": "Chỉ Thành viên (member), kiểu Trẻ em. Không có thanh tab; một cột tối đa 560 trên máy tính bảng.",
+    "purpose": "Giống Trang chủ Thành viên với lời chào thân thiện cho trẻ, nút to dễ bấm và ít chữ.",
+    "elements": [
+      "Đầu trang: 'Chào buổi sáng' + 'Chào {tên}!', nút kiểu giao diện, chuông thông báo",
+      "Băng cảnh báo mạng (khi có)",
+      "Câu hỏi",
+      "Nút xác nhận tròn lớn (token 240)",
+      "Hàng 'Gọi' và 'Cần giúp'"
+    ],
+    "buttons": [
+      {
+        "label": "Kiểu giao diện",
+        "en": "Interface style (header icon)",
+        "does": "Mở bảng chọn kiểu giao diện; có hàng 'Hồ sơ và cài đặt' mở /profile",
+        "inPlace": false
+      },
+      {
+        "label": "Thông báo",
+        "en": "Notifications (bell)",
+        "does": "Mở /inbox",
+        "inPlace": false
+      },
+      {
+        "label": "Nút xác nhận",
+        "en": "Check-in button",
+        "does": "Gửi xác nhận tại chỗ (cùng các trạng thái)",
+        "inPlace": true
+      },
+      {
+        "label": "Gọi (kèm tên liên hệ chính)",
+        "en": "Call",
+        "does": "Mở trình quay số",
+        "inPlace": true
+      },
+      {
+        "label": "Thêm số",
+        "en": "Add number",
+        "does": "Thay cho 'Gọi' khi chưa có liên hệ; mở /settings/contacts",
+        "inPlace": false
+      },
+      {
+        "label": "Cần giúp",
+        "en": "I need help (SOS)",
+        "does": "Gửi SOS một chạm tại chỗ; khi đã gửi nhãn là 'Đã báo' (ngắn hơn bản người lớn 'Đã báo gia đình')",
+        "inPlace": true
+      }
+    ],
+    "states": [
+      "Giống member-home-standard",
+      "Đường kính nút = chiều cao còn lại trừ 300 rồi kẹp 120..240",
+      "Không có thanh tab"
+    ],
+    "notes": "Một đứa trẻ có nút Cần giúp một chạm không xác nhận (dễ bấm nhầm) và có nút kiểu giao diện cho phép tự đổi kiểu. Tài liệu nói Kids có 'hai thẻ' còn code dùng cùng nút nhỏ (lệch tài liệu). Kids ở màn 667 pt vẫn có thể phải cuộn theo tài liệu."
+  },
+  {
+    "key": "checkin-pending",
+    "title": "Xác nhận tập trung - đang chờ (F01)",
+    "route": "/checkin/oc-demo",
+    "who": "Mọi người đã vào gia đình (mở từ thông báo, widget hoặc link sâu; không có nút nào trong app dẫn tới). Không có thanh tab, không có SOS.",
+    "purpose": "Một câu hỏi, một nút tròn to ở đúng chỗ cho mọi trạng thái, một dòng trạng thái và danh sách người nhận. Chạm một lần để báo cho gia đình.",
+    "elements": [
+      "Thanh tiêu đề 'Xác nhận' với nút quay lại",
+      "Câu hỏi 'Hôm nay bà có khỏe không?'",
+      "Biểu tượng trái tim 72 (chỉ khi còn chỗ: màn cao > 640 và cỡ chữ <= 1.3)",
+      "Nút xác nhận tròn lớn 'Tôi vẫn khỏe' / 'Chạm một lần'",
+      "Dòng trạng thái 'Chạm nút để báo cho gia đình.'",
+      "Dòng 'Người nhận tin: Mẹ Hà, Bố Minh'"
+    ],
+    "buttons": [
+      {
+        "label": "Tôi vẫn khỏe (nút xác nhận, tên đổi theo lịch)",
+        "en": "I am fine (check-in button)",
+        "does": "Gửi xác nhận tại chỗ, nút giữ vị trí và kích thước; không chuyển màn",
+        "inPlace": true
+      },
+      {
+        "label": "Nút quay lại",
+        "en": "Back",
+        "does": "Quay lại, nếu không có màn trước thì về /",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "pending: nút xanh teal 'Tôi vẫn khỏe' + 'Chạm một lần', bấm được; dòng 'Chạm nút để báo cho gia đình.'",
+      "sending: nút giữ nguyên, 'Đang gửi…', có vòng quay, bấm thêm bị bỏ qua; dòng 'Đang gửi tới gia đình…'",
+      "confirmed: nút xanh lá, tích, 'Đã xác nhận' + 'lúc hh:mm'; dòng 'Gia đình đã nhận tin'; khóa",
+      "waiting/queued: nút vàng biểu tượng mất mạng, 'Chờ kết nối' + 'Sẽ gửi khi có mạng'; dòng 'Chưa gửi tới gia đình'; khóa",
+      "failed: nút teal biểu tượng lặp, 'Thử lại'; dòng 'Chưa gửi được. Mã yêu cầu được giữ nguyên, thử lại sẽ không bị gửi trùng.'; bấm lại được",
+      "already confirmed: xem checkin-done",
+      "not due: xem checkin-not-due",
+      "expired: xem checkin-expired",
+      "Đang tải (vòng quay) / lỗi (nút 'Thử lại')"
+    ],
+    "notes": "Chỉ trạng thái pending và failed bấm được. Trạng thái 'chờ kết nối' không có cách thử lại bằng tay và code chưa chạy lệnh gửi lại (syncOutboxProvider có khai báo nhưng chưa có nơi nào gọi), trong khi băng cảnh báo trên Home hứa 'Sẽ tự gửi lại khi có mạng'. Bản demo không có cách bật trạng thái mất mạng (cờ offline chỉ dùng trong test), nên 'chờ kết nối' và 'thất bại' không tái hiện được từ giao diện. Người chưa đăng nhập mở link này bị đưa về /splash."
+  },
+  {
+    "key": "checkin-not-due",
+    "title": "Xác nhận tập trung - chưa đến giờ (F01)",
+    "route": "/checkin/oc-early",
+    "who": "Mọi người đã vào gia đình (mở từ thông báo/widget/link sâu)",
+    "purpose": "Cho biết yêu cầu này chưa mở. Nút ở đúng chỗ nhưng xám và không bấm được.",
+    "elements": [
+      "Thanh tiêu đề 'Xác nhận'",
+      "Câu hỏi 'Con đã đến trường chưa?'",
+      "Nút tròn xám có biểu tượng đồng hồ: 'Chưa đến giờ' + 'Mở lúc 13:00'",
+      "Dòng 'Chưa đến giờ. Chưa cần xác nhận lúc này.'",
+      "Dòng 'Người nhận tin: Mẹ Hà'"
+    ],
+    "buttons": [
+      {
+        "label": "Chưa đến giờ (nút xác nhận, khóa)",
+        "en": "Not due yet (disabled check-in button)",
+        "does": "Không làm gì: nút bị khóa",
+        "inPlace": true
+      },
+      {
+        "label": "Nút quay lại",
+        "en": "Back",
+        "does": "Quay lại, nếu không có màn trước thì về /",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "notDue: nút xám khóa, biểu tượng đồng hồ",
+      "Nếu server từ chối vì chưa đến giờ khi xác nhận thì rơi vào trạng thái thất bại"
+    ],
+    "notes": "Dòng 'Mở lúc 13:00' chỉ hiện khi có giờ mở (dueLabel)."
+  },
+  {
+    "key": "checkin-expired",
+    "title": "Xác nhận tập trung - đã hết hiệu lực (F01)",
+    "route": "/checkin/oc-old",
+    "who": "Mọi người đã vào gia đình (mở từ thông báo/widget/link sâu)",
+    "purpose": "Cho biết yêu cầu này đã kết thúc và không cần xác nhận nữa. Nút khóa.",
+    "elements": [
+      "Thanh tiêu đề 'Xác nhận'",
+      "Câu hỏi 'Bạn đã uống thuốc chưa?'",
+      "Nút tròn xám có dấu X: 'Không còn cần nữa'",
+      "Dòng 'Yêu cầu này đã kết thúc. Mở yêu cầu mới ở Trang chủ.'",
+      "Dòng 'Người nhận tin: Mẹ Hà'"
+    ],
+    "buttons": [
+      {
+        "label": "Không còn cần nữa (nút xác nhận, khóa)",
+        "en": "No longer needed (disabled check-in button)",
+        "does": "Không làm gì: nút bị khóa",
+        "inPlace": true
+      },
+      {
+        "label": "Nút quay lại",
+        "en": "Back",
+        "does": "Quay lại, nếu không có màn trước thì về /",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "expired: nút xám khóa, biểu tượng X",
+      "Cũng đạt được khi bấm xác nhận mà máy chủ báo hết hạn (ExpiredOutcome); lịch bị hủy cũng hiện như hết hạn"
+    ],
+    "notes": "Dòng hướng dẫn 'Mở yêu cầu mới ở Trang chủ' nói về Trang chủ nhưng không có liên kết tới đó (chỉ nút quay lại)."
+  },
+  {
+    "key": "checkin-done",
+    "title": "Xác nhận tập trung - đã xác nhận trước đó (F01)",
+    "route": "/checkin/oc-done",
+    "who": "Mọi người đã vào gia đình (mở từ thông báo/widget/link sâu)",
+    "purpose": "Cho biết yêu cầu này đã được xác nhận, kèm giờ xác nhận, không gửi lại.",
+    "elements": [
+      "Thanh tiêu đề 'Xác nhận'",
+      "Câu hỏi 'Bạn đã ăn cơm chưa?'",
+      "Nút tròn xanh lá có dấu tích: 'Đã xác nhận' + 'lúc 12:05'",
+      "Dòng 'Yêu cầu này đã được xác nhận trước đó. Không gửi lại.'",
+      "Dòng 'Người nhận tin: Mẹ Hà'"
+    ],
+    "buttons": [
+      {
+        "label": "Đã xác nhận (nút xác nhận, khóa)",
+        "en": "Confirmed (disabled check-in button)",
+        "does": "Không làm gì: nút bị khóa",
+        "inPlace": true
+      },
+      {
+        "label": "Nút quay lại",
+        "en": "Back",
+        "does": "Quay lại, nếu không có màn trước thì về /",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "alreadyConfirmed: nút xanh lá khóa, nhãn giống confirmed nhưng dòng trạng thái khác ('Yêu cầu này đã được xác nhận trước đó. Không gửi lại.' thay vì 'Gia đình đã nhận tin')",
+      "Cũng đạt được khi xác nhận từ widget/thông báo/lần thử lại trước đã lên máy chủ"
+    ],
+    "notes": "Giờ 'lúc 12:05' trong demo cố định ngày 04/12/2026."
+  },
+  {
+    "key": "shell-phone-tabs",
+    "title": "Thanh tab dưới trên điện thoại (khung điều hướng)",
+    "route": "(khung bao quanh /, /schedules, /history, /admin/members, /profile)",
+    "who": "Chỉ khi kiểu giao diện là Tiêu chuẩn và màn hình hẹp (< 600). Senior và Kids không có thanh tab ở mọi vai trò.",
+    "purpose": "Chuyển nhanh giữa các màn gốc. Danh sách tab phụ thuộc vai trò: bên gia đình thấy 4 tab, Thành viên thấy 3 tab. Mọi vai trò bên gia đình (Người xem cũng vậy) có cùng thanh.",
+    "elements": [
+      "Bên gia đình (Chủ nhóm, Người chăm sóc, Người giám hộ, Người xem): 'Trang chủ' (/), 'Lịch' (/schedules), 'Gia đình' (/admin/members), 'Cài đặt' (/profile)",
+      "Thành viên Standard: 'Trang chủ' (/), 'Lịch sử' (/history), 'Cài đặt' (/profile)",
+      "Senior và Kids (mọi vai trò): không thanh tab; nội dung một cột tối đa 560 chiều rộng",
+      "Thanh tab chỉ hiện ở 5 màn gốc nằm trong khung; mọi màn đẩy lên trên (thông báo, chi tiết, cài đặt con, thiết lập, đăng nhập) không có thanh"
+    ],
+    "buttons": [
+      {
+        "label": "Trang chủ",
+        "en": "Home",
+        "does": "Đi tới / (Tổng quan cho bên gia đình, Home Thành viên cho Thành viên)",
+        "inPlace": false
+      },
+      {
+        "label": "Lịch",
+        "en": "Schedules",
+        "does": "Đi tới /schedules (chỉ bên gia đình)",
+        "inPlace": false
+      },
+      {
+        "label": "Gia đình",
+        "en": "Family",
+        "does": "Đi tới /admin/members (chỉ bên gia đình)",
+        "inPlace": false
+      },
+      {
+        "label": "Lịch sử",
+        "en": "History",
+        "does": "Đi tới /history (chỉ Thành viên)",
+        "inPlace": false
+      },
+      {
+        "label": "Cài đặt",
+        "en": "Settings",
+        "does": "Đi tới /profile (màn có tiêu đề 'Cá nhân')",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Tab đang chọn tô đậm theo đường dẫn hiện tại; đường dẫn lạ rơi về tab đầu",
+      "Bên gia đình dùng Senior/Kids: không có tab, không có đường tới Lịch từ Cài đặt",
+      "Thành viên Senior/Kids: không có tab, Lịch sử chỉ vào qua Cài đặt > Lịch sử"
+    ],
+    "notes": "Bên gia đình không có tab 'Lịch sử' (vào từ Trang chủ hoặc Cài đặt) và không có tab Thông báo (chuông ở đầu Trang chủ). Tab 'Cài đặt' mở màn có tiêu đề 'Cá nhân' (nhãn khác nhau). Chuyển tab dùng go (không giữ lịch sử), nên nút quay lại của hệ thống thoát app thay vì về tab trước."
+  },
+  {
+    "key": "shell-tablet-rail",
+    "title": "Thanh điều hướng bên và chia hai ô trên máy tính bảng",
+    "route": "(khung bao quanh các màn gốc, rộng >= 600)",
+    "who": "Chỉ khi kiểu giao diện là Tiêu chuẩn và chiều rộng cửa sổ thật >= 600 (quyết định theo chiều rộng, không theo loại máy). Senior/Kids ở mọi cỡ: một cột tối đa 560.",
+    "purpose": "Trên màn rộng, thanh tab dưới được thay bằng thanh bên trái cùng danh sách tab như điện thoại. Trên 3 màn danh sách có thể hiện danh sách bên trái và chi tiết bên phải để không mở màn mới.",
+    "elements": [
+      "Chiều rộng 600-839 (medium): thanh bên thu gọn, nhãn dưới biểu tượng",
+      "Chiều rộng >= 840 (expanded): thanh bên mở rộng, nhãn bên cạnh biểu tượng",
+      "Danh sách tab giống điện thoại: bên gia đình 4 tab, Thành viên 3 tab",
+      "Chia hai ô (master-detail): Tổng quan (/) khi vùng nội dung >= 880 (danh sách 440 + chi tiết, ô trống 'Chọn một người / Chi tiết hiện ở đây.'); Lịch (/schedules) khi >= 760 (ô trống 'Chọn một lịch / Chi tiết lịch hiện ở đây.'); Thành viên (/admin/members) khi >= 760 (ô trống 'Chọn một thành viên / Chi tiết hiện ở đây.')",
+      "Ô chi tiết là cả màn chi tiết (có thanh tiêu đề riêng trong ô)"
+    ],
+    "buttons": [
+      {
+        "label": "Các mục thanh bên (Trang chủ, Lịch, Gia đình / Lịch sử, Cài đặt)",
+        "en": "Rail destinations",
+        "does": "Đi tới đường dẫn tương ứng như thanh tab dưới",
+        "inPlace": false
+      },
+      {
+        "label": "Chọn một hàng trong danh sách (khi chia hai ô)",
+        "en": "Select a row in master-detail",
+        "does": "Hiện chi tiết ở ô bên phải, không đổi đường dẫn",
+        "inPlace": true
+      },
+      {
+        "label": "Chọn hàng khi không đủ rộng",
+        "en": "Select a row when narrow",
+        "does": "Mở chi tiết thành màn mới như điện thoại",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Thanh bên thu gọn / mở rộng theo chiều rộng",
+      "Chia hai ô hoặc một cột theo chiều rộng vùng nội dung (đã trừ thanh bên)",
+      "Các màn không thuộc 3 màn danh sách (Thông báo, chi tiết, cài đặt con) vẫn là màn riêng không có thanh bên"
+    ],
+    "notes": "Tính từ code: thanh bên mở rộng chiếm khoảng 256 nên Tổng quan (cần nội dung >= 880) chỉ chia hai ô khi cửa sổ khoảng 1137 trở lên (vd iPad Pro 12.9 ngang), còn Lịch và Thành viên (>= 760) chia hai ô từ khoảng 1017; iPad 11 inch ngang (1194) chia cả ba, iPad nhỏ ngang (1024) chỉ chia Lịch/Thành viên. Cần xác nhận bằng ảnh chụp thực tế. Tablet và web được ghi là P2 trong v3-mapping."
+  },
+  {
+    "key": "debug-panel",
+    "title": "Nút lỗi / bảng gỡ lỗi (chỉ bản debug)",
+    "route": "-",
+    "who": "Chỉ build debug (kDebugMode) và không đặt --dart-define FH_HIDE_DEBUG. Không bao giờ xuất hiện ở bản phát hành.",
+    "purpose": "Công cụ cho đội làm việc: đổi nhanh kiểu giao diện, vai trò, sáng/tối, ngôn ngữ và cỡ chữ để xem mọi biến thể mà không cần đăng nhập lại. Không phải tính năng của người dùng.",
+    "elements": [
+      "Nút nổi nhỏ hình con bọ, kéo được, đặt ban đầu sát mép phải khoảng 55% chiều cao, nổi trên mọi màn",
+      "Khi mở: bảng tối chữ trắng rộng tối đa 340 với tiêu đề 'DEBUG' và nút đóng (X)",
+      "Nhóm 'Style (mode)': Standard / Senior / Kids",
+      "Nhóm 'Role': admin / caregiver / guardian / viewer / member (tên enum)",
+      "Nhóm 'Appearance': System / Light / Dark",
+      "Nhóm 'Language': VI / EN",
+      "Nhóm 'Text scale': x1.0 / x1.3 / x1.5"
+    ],
+    "buttons": [
+      {
+        "label": "Nút con bọ",
+        "en": "Bug button",
+        "does": "Mở bảng gỡ lỗi (kéo để dời chỗ)",
+        "inPlace": true
+      },
+      {
+        "label": "X (đóng)",
+        "en": "Close",
+        "does": "Thu bảng lại thành nút nổi",
+        "inPlace": true
+      },
+      {
+        "label": "Standard / Senior / Kids",
+        "en": "Style chips",
+        "does": "Đổi kiểu giao diện thật của phiên",
+        "inPlace": true
+      },
+      {
+        "label": "admin / caregiver / guardian / viewer / member",
+        "en": "Role chips",
+        "does": "Đổi vai trò thật của phiên (lưu lại, không cần đăng nhập)",
+        "inPlace": true
+      },
+      {
+        "label": "System / Light / Dark",
+        "en": "Appearance chips",
+        "does": "Đổi sáng/tối",
+        "inPlace": true
+      },
+      {
+        "label": "VI / EN",
+        "en": "Language chips",
+        "does": "Đổi ngôn ngữ",
+        "inPlace": true
+      },
+      {
+        "label": "x1.0 / x1.3 / x1.5",
+        "en": "Text scale chips",
+        "does": "Đổi cỡ chữ",
+        "inPlace": true
+      }
+    ],
+    "states": [
+      "Thu gọn (nút nổi) / mở (bảng)",
+      "Chip đang dùng được tô chọn"
+    ],
+    "notes": "Nhãn tiếng Anh và không dịch. Đổi vai trò trong bảng không qua đăng nhập nên có thể tạo trạng thái người thật không gặp. Chỉ có 3 mức cỡ chữ (1.0/1.3/1.5) trong khi màn Trợ năng có 4 (thêm 1.15). Biến dịch FH_ROLE, FH_MODE, FH_FAMILY=none là công tắc xem trước lúc build, bỏ qua đăng nhập."
+  },
+  {
+    "key": "code-login",
+    "title": "Đăng nhập bằng mã",
+    "route": "/auth/code",
+    "who": "Chưa đăng nhập (người được admin tạo tài khoản)",
+    "purpose": "Nhập 6 số admin đưa, thấy mình sẽ đăng nhập là ai, chạm một lần để vào. Không email, không mật khẩu.",
+    "elements": [
+      "Thanh tiêu đề có nút quay lại",
+      "Ô 'Mã 6 số'",
+      "Lỗi ngay dưới ô (mã sai / hết hạn / đã dùng)",
+      "Thẻ tên người sẽ đăng nhập (hiện khi mã đúng)",
+      "Dòng 'Không phải bạn? Hỏi người quản lý tạo mã khác.'",
+      "Nút 'Đăng nhập là <tên>' ở đáy (chỉ hiện khi mã đúng)"
+    ],
+    "buttons": [
+      {
+        "label": "Đăng nhập là <tên>",
+        "en": "Sign in as <name>",
+        "does": "Đăng nhập, nhận vai trò và kiểu giao diện từ tài khoản admin đã tạo, vào Home",
+        "inPlace": false
+      }
+    ],
+    "states": [
+      "Mã dưới 6 số: chưa có thẻ tên",
+      "Mã đúng: thẻ tên + nút",
+      "Mã sai / hết hạn (5 phút) / đã dùng: một câu báo lỗi"
+    ],
+    "notes": "Bản demo: mã chỉ có hiệu lực trong cùng một lần chạy app (máy chủ giả trong bộ nhớ). Chưa có quét QR."
+  },
+  {
+    "key": "pair-code",
+    "title": "Mã đăng nhập (admin)",
+    "route": "/admin/members/:id/pair",
+    "who": "Admin, Guardian",
+    "purpose": "Tạo mã đăng nhập dùng một lần cho một người thân và quản lý máy của người đó.",
+    "elements": [
+      "Tên người",
+      "Hướng dẫn 1 câu",
+      "Nút 'Tạo mã đăng nhập' (khi chưa có mã)",
+      "Mã QR + 6 số + 'Còn N phút · dùng một lần'",
+      "Nút 'Sao chép mã' (hoặc 'Tạo mã mới' khi hết hạn)",
+      "Mục 'Thiết bị': người đó đang đăng nhập 1 máy hay chưa",
+      "Nút 'Đăng xuất máy của <tên>'"
+    ],
+    "buttons": [
+      {
+        "label": "Tạo mã đăng nhập / Tạo mã mới",
+        "en": "Make a sign-in code / New code",
+        "does": "Tạo mã mới ngay trên màn này, mã cũ chưa dùng mất hiệu lực",
+        "inPlace": true
+      },
+      {
+        "label": "Sao chép mã",
+        "en": "Copy code",
+        "does": "Sao chép 6 số, báo 'Đã sao chép'",
+        "inPlace": true
+      },
+      {
+        "label": "Đăng xuất máy của <tên>",
+        "en": "Sign out <name>'s device",
+        "does": "Thu hồi máy đang đăng nhập, người đó bị đăng xuất khi mở lại app",
+        "inPlace": true
+      }
+    ],
+    "states": [
+      "Chưa có mã",
+      "Mã còn hạn",
+      "Mã hết hạn",
+      "Chưa đăng nhập máy nào / đang đăng nhập 1 máy / đã bị đăng xuất"
+    ],
+    "notes": "Mỗi tài khoản chỉ một máy: đăng nhập máy mới đăng xuất máy cũ. Mở từ Chi tiết thành viên > 'Mã đăng nhập'. Chưa có hộp xác nhận cho nút đăng xuất máy."
+  }
+]

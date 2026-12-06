@@ -1,0 +1,22 @@
+name: watch_bridge
+description: Opaque-string transport between the phone app and Apple Watch / Wear OS companions.
+publish_to: none
+resolution: workspace
+environment:
+  sdk: ^3.10.0
+  flutter: ">=3.38.0"
+dependencies:
+  flutter:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: vn.familyhug.watch_bridge
+        pluginClass: WatchBridgePlugin
+      ios:
+        pluginClass: WatchBridgePlugin

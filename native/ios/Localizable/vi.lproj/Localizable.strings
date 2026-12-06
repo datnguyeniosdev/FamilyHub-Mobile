@@ -1,0 +1,19 @@
+/* Push notification texts. The server sends only these keys (notif_<category>_title / _body): no names, no addresses. */
+"notif_emergency_request_title" = "Có người cần giúp";
+"notif_emergency_request_body" = "Một người thân vừa gửi yêu cầu giúp đỡ. Mở để xem và xác nhận đã nhận tin.";
+"notif_emergency_nearby_title" = "Có người cần giúp gần bạn";
+"notif_emergency_nearby_body" = "Một gia đình nhờ bạn là người hỗ trợ gần. Mở để xem ai cần giúp và xác nhận.";
+"notif_emergency_cancelled_title" = "Yêu cầu giúp đã được hủy";
+"notif_emergency_cancelled_body" = "Không cần giúp nữa. Bạn không cần làm gì thêm.";
+"notif_emergency_acknowledged_title" = "Có người đã nhận tin";
+"notif_emergency_acknowledged_body" = "Một người thân đã nhận được yêu cầu của bạn.";
+"notif_emergency_unanswered_title" = "Chưa ai nhận tin";
+"notif_emergency_unanswered_body" = "Hãy gọi trực tiếp cho người thân hoặc gọi 115.";
+"notif_checkin_overdue_title" = "Chưa nhận được xác nhận";
+"notif_checkin_overdue_body" = "Một người thân chưa xác nhận đúng giờ. Mở để xem.";
+"notif_routine_reminder_title" = "Đến giờ xác nhận";
+"notif_routine_reminder_body" = "Chạm để xác nhận.";
+"notif_caregiver_nudge_title" = "Người thân nhắc bạn";
+"notif_caregiver_nudge_body" = "Mở để xác nhận.";
+"notif_checkin_confirmed_title" = "Đã xác nhận";
+"notif_checkin_confirmed_body" = "Một người thân đã xác nhận.";

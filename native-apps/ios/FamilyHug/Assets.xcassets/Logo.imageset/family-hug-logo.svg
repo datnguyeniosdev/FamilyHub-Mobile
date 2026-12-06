@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title">
+  <title id="title">Family Hug — Vòng ôm dưới mái nhà</title>
+  <defs>
+    <radialGradient id="field" cx=".28" cy=".15" r="1.05">
+      <stop stop-color="#208578"/>
+      <stop offset=".62" stop-color="#005b55"/>
+      <stop offset="1" stop-color="#053631"/>
+    </radialGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#e1f2d9"/>
+      <stop offset="1" stop-color="#90c9a9"/>
+    </linearGradient>
+    <linearGradient id="peach" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffe4ba"/>
+      <stop offset="1" stop-color="#f5b086"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#field)" d="M0 0h1024v1024H0z"/>
+  <path d="M254 451 474 253q38-34 76 0l220 198" fill="none" stroke="#fff1d7" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="418" cy="446" r="57" fill="url(#mint)"/>
+  <circle cx="604" cy="472" r="49" fill="url(#peach)"/>
+  <path fill="url(#mint)" d="M500 577c-44-44-109-68-162-33-56 37-62 112-27 167 37 58 106 97 201 125 44-15 79-29 110-48-106-28-178-64-225-111-19-19-18-45 2-59 22-15 49-4 70 17z"/>
+  <path fill="url(#peach)" d="M478 662c40-79 117-147 185-105 60 37 61 110 26 165-18 28-40 50-67 66-36-11-68-21-96-33 50-19 85-44 104-74 13-20 12-44-8-54-25-13-64 19-88 61-17-5-37-14-56-26z"/>
+</svg>

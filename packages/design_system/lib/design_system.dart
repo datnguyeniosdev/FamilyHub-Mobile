@@ -1,0 +1,32 @@
+/// Family Hug design system. Presentation-only: no domain, no networking.
+library;
+
+export 'src/components/app_avatar.dart';
+export 'src/components/app_card.dart';
+export 'src/components/big_round_button.dart';
+export 'src/components/check_in_button.dart';
+export 'src/components/emergency_button.dart';
+export 'src/components/family_call_button.dart';
+export 'src/components/form_kit.dart';
+export 'src/components/icon_tile.dart';
+export 'src/components/hero_check_in_button.dart';
+export 'src/components/primary_button.dart';
+export 'src/components/quiet_action.dart';
+export 'src/components/status_bar.dart';
+export 'src/components/status_chip.dart';
+export 'src/components/text_link.dart';
+export 'src/components/tonal_action.dart';
+export 'src/icons/app_icon.dart';
+export 'src/icons/semantic_icons.dart';
+export 'src/theme/app_theme.dart';
+export 'src/theme/app_theme_mode.dart';
+export 'src/theme/app_tokens.dart';
+export 'src/tokens/app_colors.dart';
+export 'src/components/app_text.dart';
+export 'src/l10n/translate.dart';
+export 'src/navigation/app_navigation_bar.dart';
+export 'src/navigation/app_navigation_button.dart';
+export 'src/navigation/app_navigation_tokens.dart';
+export 'src/navigation/app_toolbar.dart';
+export 'src/adaptive/adaptive_geometry.dart';
+export 'src/controls/app_controls.dart';

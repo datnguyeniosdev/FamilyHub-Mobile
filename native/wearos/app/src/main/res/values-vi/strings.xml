@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Family Hug</string>
+    <string name="tile_label">Family Hug</string>
+    <string name="complication_label">Family Hug</string>
+</resources>
